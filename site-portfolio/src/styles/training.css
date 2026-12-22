@@ -1,0 +1,170 @@
+.training {
+  container-type: inline-size;
+  --training-pad: clamp(1.1rem, 2.6cqi, 2rem);
+  --training-ink: #1b5044;
+}
+[data-theme='dark'] .training {
+  --training-ink: #8bcab8;
+}
+.training-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
+  gap: clamp(1.5rem, 4.2cqi, 3rem);
+  margin-top: 1.6rem;
+  text-align: start;
+}
+.training-feature {
+  padding: var(--training-pad);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border: var(--atlas-rule);
+  border-top: 2px solid var(--accent);
+  background: color-mix(in srgb, var(--surface) 74%, var(--bg));
+  border-radius: 5px;
+}
+.training-brand {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  min-height: 3.15rem;
+  width: 100%;
+}
+.training-brand strong {
+  font-size: 1.06rem;
+  letter-spacing: -0.025em;
+  font-weight: 630;
+}
+.training-cycle {
+  width: 5.2rem;
+  height: auto;
+  color: var(--accent);
+}
+.training-iteration {
+  stroke: var(--training-ink);
+}
+
+.training-finance li > svg,
+.training-finance strong {
+  color: var(--training-ink);
+}
+.training-feature .eyebrow {
+  margin: 1.4rem 0 0.55rem;
+}
+.training h4,
+.training h5 {
+  margin: 0;
+  line-height: 1.22;
+  text-wrap: balance;
+}
+.training h4 {
+  font-size: clamp(1.35rem, 2.2cqi, 1.55rem);
+  letter-spacing: -0.036em;
+  font-weight: 640;
+}
+.training-feature h4 {
+  font-size: clamp(1.55rem, 2.82cqi, 2rem);
+  letter-spacing: -0.045em;
+}
+.training-meta,
+.training-meta span {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.training-meta,
+.training-finance time {
+  color: var(--muted);
+  font-size: 0.85rem;
+  line-height: 1.45;
+}
+.training-feature .training-meta {
+  width: 100%;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.6rem 1.25rem;
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: var(--atlas-rule);
+}
+.training-feature .training-meta svg {
+  color: var(--accent);
+}
+.training-grid p {
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+.training-feature p {
+  margin-block: 1rem 1.5rem;
+  max-width: 49ch;
+}
+.training-finance {
+  padding-top: calc(var(--training-pad) + 2px);
+}
+.training-brand img {
+  width: min(10.8rem, 73%);
+  height: auto;
+}
+[data-theme='dark'] .training-brand img {
+  background: #f6f7f7;
+  padding: 5px 8px;
+  border-radius: 3px;
+}
+.training-finance h4 {
+  margin: 1.25rem 0 0.35rem;
+}
+.training-finance ul {
+  list-style: none;
+  padding: 0;
+  margin: 1.15rem 0 0;
+}
+.training-finance li {
+  border-top: var(--atlas-rule);
+  padding-block: 0.88rem;
+  display: grid;
+  align-items: center;
+  gap: 0.4rem 1rem;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+}
+.training-finance h5 {
+  font-weight: 610;
+  letter-spacing: -0.015em;
+  font-size: 1rem;
+  text-wrap: pretty;
+}
+.training-finance time {
+  display: block;
+  margin-top: 0.23rem;
+}
+.training-hours {
+  font-size: 0.9rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+@container (max-width: 53rem) {
+  .training-grid {
+    grid-template-columns: 1fr;
+    gap: 1.8rem;
+  }
+  .training-finance {
+    padding-top: 0;
+  }
+  .training-finance li:last-child {
+    padding-bottom: 0;
+  }
+  .training-feature h4,
+  .training-feature p {
+    max-width: 32rem;
+  }
+  .training-feature {
+    padding: clamp(1rem, 5cqi, 1.7rem);
+  }
+}
+@container (max-width: 29rem) {
+  .training-finance li {
+    gap: 0.7rem;
+  }
+}

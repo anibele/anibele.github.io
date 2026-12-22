@@ -1,0 +1,37 @@
+<!doctype html>
+<html data-theme="dark" lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Gustavo Schopf Anibele · Portfólio</title>
+    <meta name="description" content="Portfólio profissional de Gustavo Schopf Anibele." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="" />
+    <meta property="og:description" content="" />
+    <meta property="og:locale" content="pt_BR" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script>
+      (function () {
+        let stored, lang;
+        try {
+          stored = localStorage.getItem('gsa-theme');
+          lang = localStorage.getItem('gsa-language');
+          const explicit = location.pathname.split('/')[1];
+          if (['pt', 'es', 'en'].includes(explicit)) localStorage.setItem('gsa-language', explicit);
+        } catch {}
+        document.documentElement.dataset.theme = stored === 'light' ? 'light' : 'dark';
+        if (location.pathname === '/')
+          location.replace(
+            '/' +
+              (['pt', 'es', 'en'].includes(lang) ? lang : 'pt') +
+              location.search +
+              location.hash,
+          );
+      })();
+    </script>
+  </head>
+  <body id="top">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

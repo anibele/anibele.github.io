@@ -1,0 +1,54 @@
+{
+  "title": "Por dentro de los proyectos",
+  "intro": "Sigue una operación desde la interfaz hasta los datos. Cada paso destaca una conexión entre capas.",
+  "notice": "Demostración ilustrativa",
+  "local": "No se ejecutan operaciones reales.",
+  "label": "Arquitectura",
+  "transcript": "Leer todos los flujos",
+  "play": "Reproducir",
+  "pause": "Pausar",
+  "restart": "Reiniciar",
+  "back": "Paso anterior",
+  "next": "Paso siguiente",
+  "order": "Atención en sala",
+  "catalog": "Catálogo público",
+  "admin": "Administración",
+  "views": "Mesa · Cocina · Caja · Gerencia",
+  "site": "Sitio público · Administración",
+  "host": "Frontend alojado en Cloudflare Pages",
+  "adminNote": "Flujo documentado en el código y el SQL. La revisión no incluyó navegación autenticada.",
+  "layers": "Capas de la aplicación",
+  "identity": "Identidad y sesión",
+  "files": "Fotos y documentos",
+  "visitor": "Visitante · Catálogo público",
+  "staff": "Equipo autenticado · Administración",
+  "transactions": "Transacciones · Bloqueos pesimistas",
+  "steps": {
+    "order": [
+      "La mesa consulta la carta y la cuenta actual. Solo se abre una cuenta si la mesa está activa y libre.",
+      "Axios envía la selección. El controlador pasa las cantidades al servicio.",
+      "El servicio valida existencias y cantidades en una transacción con bloqueos pesimistas. La clave opcional de idempotencia corresponde al usuario y al pedido.",
+      "La vista de cocina consulta los artículos pendientes a través de la misma API.",
+      "La cocina comunica el cambio de preparación. El servicio valida la transición de cada artículo.",
+      "La mesa solicita el pago cuando todos los artículos están listos.",
+      "Caja o gerencia confirma el cobro. El servicio registra el medio y la fecha del pago.",
+      "La API devuelve a gerencia los indicadores calculados en el servidor con los cobros confirmados."
+    ],
+    "catalog": [
+      "El visitante selecciona filtros en la interfaz pública.",
+      "El servicio prepara los filtros y la paginación de la consulta.",
+      "El frontend llama a la función pública del catálogo mediante Supabase.",
+      "PostgreSQL aplica los filtros y devuelve los registros de la página solicitada.",
+      "El catálogo presenta los inmuebles publicados.",
+      "La ficha consulta las vistas públicas y resuelve las rutas de las imágenes de Storage."
+    ],
+    "admin": [
+      "El área administrativa solicita autenticación.",
+      "Auth identifica al usuario y devuelve la sesión a la aplicación.",
+      "La aplicación consulta el perfil vinculado a la identidad autenticada.",
+      "La base de datos evalúa permisos y políticas de fila según el recurso y la operación.",
+      "Una operación autorizada puede consultar o guardar datos.",
+      "El frontend envía archivos a Storage. El acceso depende del bucket y de las políticas de los objetos."
+    ]
+  }
+}

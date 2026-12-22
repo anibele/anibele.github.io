@@ -1,0 +1,21 @@
+Continuous learning — local artwork and editorial sources
+
+OpenAI Blossom (Codex) © OpenAI. Original black and white SVGs, including clear space.
+https://openai.com/brand/ — OpenAI-logos.zip, SVGs/OAI_OpenAI-Blossom_{Black,White}.svg
+Cursor © Anysphere, Inc. Original light and dark cube SVGs.
+https://cursor.com/brand — cursor-brand-assets.zip, General Logos/Cube/SVG/CUBE_2D_{LIGHT,DARK}.svg
+The marks identify tools used by the portfolio owner. No affiliation or endorsement is implied.
+The pre-existing TypeScript SVG is from the local developer logo collection (see LICENSE.txt).
+
+Plain text product references only:
+https://www.anthropic.com/legal/trademark-guidelines
+https://partnermarketinghub.withgoogle.com/brands/google/branding-guidelines/how-to-show-googles-brand/
+https://brand.github.com/brand-identity/copilot
+https://brand.github.com/foundations/logo
+
+Course and public outline: https://curso.dev/ia
+The four topic summaries, circuit traces and simulated code example are original editorial material.
+
+The repertoire also uses the OpenAI Blossom for ChatGPT (GPT).
+Grok is referenced in plain text. The official SVG pack contained only corporate marks.
+https://spacexsi.com/legal/brand-guidelines

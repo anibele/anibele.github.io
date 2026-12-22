@@ -1,0 +1,899 @@
+.maua {
+  --honey: #82390e;
+  --pad: clamp(16px, 2.5vw, 32px);
+  --columns: clamp(24px, 2.5vw, 32px);
+  --rows: clamp(32px, 3vw, 42px);
+  --lead: 32px;
+  --panorama: 900px;
+  --rim: clamp(7px, 1vw, 14px);
+  --edge: calc(2 * (var(--rim) + 2px));
+  --corner: 10px;
+  --caption: 12px;
+}
+.maua > section {
+  padding-block: clamp(38px, 4vw, 48px);
+}
+.maua :is(.dg-context, .dg-grid, .dg-related, .dg-results, .ma-stills, .ma-rules) {
+  column-gap: var(--columns);
+}
+.maua :is(.dg-grid, .ma-stills) {
+  row-gap: var(--rows);
+  margin-top: var(--lead);
+}
+.maua :is(.dg-results, .dg-related, .dg-principles) {
+  margin-top: var(--lead);
+}
+.maua .dg-context h2 {
+  margin-top: 0;
+}
+.maua .dg-grid h3 {
+  margin-bottom: 0;
+}
+.maua .dg-grid h3 + p {
+  margin-top: 6px;
+}
+.maua .dg-related h3 {
+  margin-top: var(--caption);
+  align-items: flex-start;
+}
+.maua .dg-related svg {
+  width: 20px;
+  height: 1.25em;
+}
+.maua .dg-related img {
+  border-radius: var(--corner);
+  height: auto;
+}
+.maua .project-reflection {
+  margin-block: var(--rows) 0;
+}
+.maua .dg-window {
+  align-self: end;
+}
+/* Keep inter-row gutters outside the caption tracks. */
+.maua .dg-grid figure {
+  align-items: start;
+  align-content: start;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: none;
+  grid-row: auto;
+}
+[data-theme='dark'] .maua {
+  --honey: #ffba7e;
+}
+.maua
+  :is(
+    .eyebrow,
+    .dg-hero em,
+    .ma-road small,
+    .ma-flow b,
+    .ma-flow code,
+    .ma-sub li svg,
+    .ma-stills figcaption svg,
+    .ma-retry strong
+  ) {
+  color: var(--honey);
+}
+.maua .dg-progress {
+  background: var(--honey);
+}
+.maua .dg-hero em {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  font-style: italic;
+}
+.maua .dg-hero h1 {
+  letter-spacing: -0.052em;
+}
+.ma-hero {
+  position: relative;
+  isolation: isolate;
+}
+.ma-hero:before {
+  content: '';
+  position: absolute;
+  inset: -14% 0;
+  background: radial-gradient(ellipse, #db792335, transparent 70%);
+  z-index: -1;
+}
+.ma-device,
+.maua .ma-tablet .dg-window {
+  position: relative;
+  padding: var(--rim);
+  border-radius: clamp(14px, 2vw, 28px);
+  border: 2px solid #4a5055;
+  background: #111518;
+  box-shadow:
+    inset 0 0 0 1px #ffffff22,
+    0 12px 24px var(--shadow);
+}
+.ma-device:before,
+.maua .ma-tablet .dg-window:before {
+  content: '';
+  position: absolute;
+  left: calc(50% - 2px);
+  top: clamp(2px, 0.34vw, 5px);
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #414c57;
+}
+.ma-device img,
+.maua .ma-tablet .dg-frame {
+  width: 100%;
+  height: auto;
+  border-radius: clamp(5px, 1vw, 14px);
+}
+.ma-hero figcaption {
+  text-align: center;
+  font:
+    0.82rem ui-monospace,
+    monospace;
+  color: var(--muted);
+  margin-top: var(--caption);
+}
+.maua .ma-tablet .dg-bezel {
+  display: none;
+}
+
+/* Reserve the frame even while the poster and video have no intrinsic size. */
+.maua .dg-frame {
+  aspect-ratio: 8 / 5;
+  background: var(--media-bed);
+}
+.maua .dg-frame video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.ma-orders figure:first-child .dg-frame {
+  aspect-ratio: 4 / 3;
+}
+.ma-devices figure:nth-child(2) .dg-frame {
+  aspect-ratio: 3 / 4;
+}
+.ma-devices .dg-handset .dg-frame {
+  aspect-ratio: 390 / 844;
+}
+.ma-retry .ma-tablet .dg-frame {
+  aspect-ratio: 5 / 8;
+}
+.maua .dg-library figure:nth-child(n + 3) .dg-frame {
+  aspect-ratio: 16 / 9;
+}
+.maua .ma-wide {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: var(--panorama);
+  margin-inline: auto;
+}
+.maua .ma-wide h3 {
+  font-size: 1.08rem;
+}
+.maua .dg-controls {
+  width: 100%;
+  flex-wrap: wrap;
+  margin: 2px 0 var(--caption);
+  font-variant-numeric: tabular-nums;
+}
+.maua #cashier .dg-window {
+  padding: 6px;
+  border: 1px solid var(--line);
+  border-radius: var(--corner);
+  background: var(--frame);
+  box-shadow: 0 6px 15px var(--shadow);
+}
+.maua #cashier .dg-window:before,
+.maua #cashier .dg-bezel {
+  display: none;
+}
+.maua #cashier .dg-frame {
+  border-radius: 5px;
+}
+@media (min-width: 761px) {
+  .maua :is(.ma-orders, .ma-devices, .ma-retry .ma-wide) figure {
+    grid-row: span 4;
+    grid-template-rows: subgrid;
+  }
+  .maua :is(.ma-orders, .ma-devices) {
+    row-gap: 0;
+  }
+  /* Add back each bezel after distributing the screens in the ratio 4:3 to 8:5. */
+  .maua .ma-orders {
+    --screen: calc((100% - var(--columns) - 2 * var(--edge)) * 5 / 11);
+    grid-template-columns: calc(var(--screen) + var(--edge)) minmax(0, 1fr);
+  }
+  .maua .ma-devices {
+    /* The phone has a 5px rim and 1px border. Equal outer heights require
+       a taller display inside that thinner frame. */
+    --phone-edge: 12px;
+    --phone-extra: calc(var(--phone-edge) + (var(--edge) - var(--phone-edge)) * 390 / 844);
+    --height: calc(
+      (100% - 2 * var(--columns) - 2 * var(--edge) - var(--phone-extra)) / (1.6 + 0.75 + 390 / 844)
+    );
+    grid-template-columns:
+      calc(1.6 * var(--height) + var(--edge)) calc(0.75 * var(--height) + var(--edge))
+      minmax(0, 1fr);
+  }
+  .maua .ma-devices .dg-handset .dg-window {
+    max-width: none;
+  }
+}
+@media (min-width: 951px) {
+  /* One track for seeking and one for the four controls, even on the narrowest phone. */
+  .ma-devices .dg-controls {
+    gap: 0;
+  }
+  .ma-devices .dg-controls input {
+    flex: 1 0 calc(100% - 10px);
+    order: -1;
+    height: 22px;
+  }
+  .ma-devices .dg-controls :is(button, a) {
+    min-width: 32px;
+  }
+  .ma-devices .dg-controls time {
+    margin-inline: 0 auto;
+  }
+}
+.ma-sub {
+  margin-top: var(--rows);
+  padding-top: var(--lead);
+  border-top: 1px solid var(--line);
+}
+.ma-sub > h3,
+.ma-lane h3,
+.ma-layers h3 {
+  font-size: clamp(1.3rem, 2vw, 1.65rem);
+  letter-spacing: -0.035em;
+  margin: 0 0 10px;
+}
+.ma-sub ul,
+.ma-layers ul,
+.ma-road,
+.ma-flow ol,
+.ma-lane ol {
+  margin: 0;
+  list-style: none;
+  padding: 0;
+}
+.ma-road,
+.ma-flow ol {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.ma-road li,
+.ma-sub li,
+.ma-stills figcaption,
+.ma-layers li,
+.ma-bottom button,
+.ma-flow li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.ma-road li {
+  position: relative;
+  font-size: clamp(1rem, 1.45vw, 1.26rem);
+  font-weight: 600;
+}
+.ma-road {
+  max-width: var(--panorama);
+  margin: var(--lead) auto;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) max-content;
+  column-gap: 16px;
+}
+.ma-road li:last-child:before {
+  position: absolute;
+  right: calc(100% + 16px);
+  width: 20px;
+}
+.ma-road li:nth-child(3) {
+  padding-right: 20px;
+}
+.ma-road li:last-child:before,
+.ma-road li:not(:last-child):after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+}
+.ma-road small,
+.ma-flow b {
+  font:
+    0.84rem ui-monospace,
+    monospace;
+}
+.ma-road svg {
+  stroke-width: 1.5;
+  color: var(--honey);
+}
+.ma-board {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: var(--pad);
+  margin: var(--lead) 0;
+}
+.ma-clock,
+.ma-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.ma-clock {
+  font-size: 0.93rem;
+  color: var(--muted);
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--line);
+}
+.ma-clock strong,
+.ma-lane strong {
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-size: 0.8rem;
+  color: var(--honey);
+}
+.ma-clock div {
+  display: grid;
+}
+.ma-clock span {
+  grid-area: 1/1;
+}
+.ma-first {
+  opacity: 0;
+}
+.ma-queues,
+.ma-stills,
+.ma-retry {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--pad);
+  margin: var(--lead) 0 0;
+}
+.ma-queues {
+  margin-block: 24px;
+  column-gap: var(--columns);
+}
+.ma-clock {
+  font-variant-numeric: tabular-nums;
+}
+.ma-lane h3 {
+  margin-bottom: 4px;
+}
+.ma-lane > span {
+  color: var(--honey);
+  font-size: 0.95rem;
+}
+.ma-lane ol {
+  display: grid;
+  gap: 12px;
+  margin-top: 20px;
+}
+.ma-lane li {
+  padding: clamp(12px, 1.5vw, 21px);
+  border-radius: 3px var(--corner) var(--corner) 3px;
+  background: var(--bg);
+  border-left: 4px solid var(--honey);
+}
+.ma-lane li[data-table='1'] {
+  border-color: var(--accent);
+}
+.ma-lane li[data-table='1'] strong {
+  color: var(--accent);
+}
+.ma-lane li div {
+  margin-top: 8px;
+  display: grid;
+  align-items: center;
+  grid-template-columns: auto 1fr auto;
+  gap: 8px;
+  line-height: 1.4;
+}
+.ma-lane svg {
+  color: var(--muted);
+}
+.ma-lane b,
+.ma-ticket dd {
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.ma-bottom {
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+}
+.ma-bottom p {
+  color: var(--fg);
+  flex: 1 1 380px;
+}
+.ma-bottom button {
+  padding: 9px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  color: var(--fg);
+  font-size: 0.88rem;
+  min-height: 42px;
+}
+.ma-bottom button:hover {
+  border-color: var(--honey);
+}
+.ma-rules {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--pad);
+  margin-block: var(--rows) 0;
+}
+.ma-rules h3 {
+  font-size: 1.2rem;
+  margin: 0 0 9px;
+}
+.ma-rules p,
+.ma-layers p {
+  font-size: 0.96rem;
+}
+.ma-sub ul,
+.ma-money {
+  display: flex;
+  gap: 14px 30px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+  font-weight: 600;
+  font-size: 0.96rem;
+}
+.ma-stills a {
+  display: block;
+  position: relative;
+  aspect-ratio: 8/5;
+  border-radius: var(--corner);
+  border: 1px solid var(--line);
+  background: var(--media-bed);
+  overflow: hidden;
+}
+.ma-stills a img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.ma-stills a svg {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  padding: 8px;
+  box-sizing: content-box;
+  color: white;
+  border-radius: 6px;
+  background: #111820d9;
+}
+.ma-stills figcaption {
+  margin-top: var(--caption);
+  font-weight: 600;
+}
+.ma-photo {
+  border: 0;
+  background: var(--bg);
+  padding: 10px;
+  border-radius: 12px;
+  width: min(96vw, 1450px);
+}
+.ma-photo::backdrop {
+  background: var(--backdrop);
+}
+.ma-photo button {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  margin-left: auto;
+  color: var(--fg);
+}
+.ma-photo img {
+  width: 100%;
+  max-height: 80dvh;
+  object-fit: contain;
+}
+.ma-money strong {
+  display: block;
+  font-size: 1.6rem;
+  color: var(--honey);
+}
+.ma-money > div:first-child strong {
+  color: var(--accent);
+}
+.ma-retry {
+  grid-template-columns: minmax(0, 36fr) minmax(0, 64fr);
+  max-width: var(--panorama);
+  align-items: center;
+  margin-inline: auto;
+  gap: var(--columns);
+}
+.maua .ma-retry .ma-wide {
+  margin: 0;
+  width: 100%;
+}
+.ma-ticket {
+  padding: var(--pad);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--corner);
+  margin-bottom: 20px;
+}
+.ma-ticket h3 {
+  margin: 0 0 16px;
+}
+.ma-ticket dl,
+.ma-ticket dd {
+  margin: 0;
+}
+.ma-ticket dl div {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 12px;
+}
+.ma-ticket dl div:last-child {
+  border-top: 1px dashed var(--muted);
+  padding-top: 16px;
+  font-size: 1.15rem;
+  font-weight: 650;
+}
+.ma-retry p {
+  margin-bottom: 12px;
+}
+.ma-retry small {
+  color: var(--muted);
+}
+.ma-layers {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  --link: clamp(56px, 6vw, 80px);
+  column-gap: var(--link);
+  padding-block: 36px;
+  border-block: 1px solid var(--line);
+  margin-top: var(--lead);
+}
+.ma-layers > div {
+  position: relative;
+}
+.ma-layers ul {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+.ma-layers li {
+  font-size: 0.9rem;
+  gap: 6px;
+  font-weight: 600;
+}
+.ma-layers img {
+  object-fit: contain;
+}
+.ma-wire {
+  position: absolute;
+  top: calc(50% - 26px);
+  left: calc(100% + 8px);
+  width: calc(var(--link) - 16px);
+  height: 52px;
+  color: var(--honey);
+  stroke: var(--honey);
+  fill: none;
+  overflow: visible;
+}
+.ma-wire path {
+  opacity: 0.35;
+  vector-effect: non-scaling-stroke;
+}
+.ma-wire path:nth-last-child(-n + 2) {
+  stroke-width: 3;
+  stroke-dasharray: 20 125;
+  stroke-linecap: round;
+  stroke-dashoffset: 22;
+  opacity: 0;
+}
+.ma-flow ol {
+  margin-block: var(--lead);
+  font-weight: 550;
+  font-size: 0.94rem;
+  gap: 22px;
+}
+.ma-flow code {
+  font-size: 0.96rem;
+  overflow-wrap: anywhere;
+}
+.ma-flow ol li {
+  align-items: baseline;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .ma-hero {
+    animation: ma-enter 0.65s ease-out;
+  }
+  .ma-road[data-entered] li:not(:last-child):after,
+  .ma-road[data-entered] li:last-child:before {
+    background: linear-gradient(90deg, var(--line) 30%, var(--honey) 50%, var(--line) 70%) 100%
+      0/300% 100%;
+    animation: ma-light 1s linear both;
+  }
+
+  .ma-road[data-entered] li:nth-child(2):after {
+    animation-delay: 0.8s;
+  }
+  .ma-road[data-entered] li:nth-child(3):after {
+    animation-delay: 1.6s;
+  }
+  .ma-road[data-entered] li:last-child:before {
+    animation-delay: 2.4s;
+  }
+  .ma-flow[data-entered] .ma-wire :is(.ma-signal, .ma-return) {
+    animation: ma-pulse 0.75s linear 0.65s;
+  }
+  .ma-flow[data-entered] div:nth-child(2) > .ma-wire .ma-signal {
+    animation-delay: 2.6s;
+  }
+  .ma-flow[data-entered] div:nth-child(2) > .ma-wire .ma-return {
+    animation-delay: 3.45s;
+  }
+  .ma-flow[data-entered] div:first-child > .ma-wire .ma-return {
+    animation-delay: 4s;
+  }
+  .ma-flow[data-entered] ol li {
+    animation: ma-step 1s ease;
+  }
+}
+@keyframes ma-step {
+  50% {
+    color: var(--honey);
+  }
+}
+@keyframes ma-pulse {
+  0% {
+    opacity: 0;
+  }
+  15%,
+  85% {
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: -101;
+    opacity: 0;
+  }
+}
+@keyframes ma-light {
+  to {
+    background-position: 0 0;
+  }
+}
+@media (max-width: 950px) {
+  .ma-rules,
+  .ma-layers {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .ma-layers {
+    gap: 70px;
+  }
+  .ma-wire {
+    left: calc(50% - 30px);
+    top: calc(100% + 11px);
+    width: 60px;
+    height: 48px;
+    transform: rotate(90deg);
+  }
+  .ma-flow ol {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .maua .ma-devices {
+    --height: calc((100% - var(--columns) - var(--edge) - var(--phone-extra)) / (0.75 + 390 / 844));
+    grid-template-columns: calc(0.75 * var(--height) + var(--edge)) minmax(0, 1fr);
+  }
+  .maua .ma-devices figure:first-child {
+    grid-column: 1/-1;
+  }
+}
+@media (max-width: 760px) {
+  .maua {
+    --lead: 22px;
+    --rows: 32px;
+  }
+  .maua > section {
+    padding-block: 28px;
+  }
+  .ma-road li:nth-child(3) {
+    padding: 13px 0;
+  }
+  .ma-road {
+    grid-template-columns: 1fr;
+    gap: 0;
+    margin: 22px 0;
+  }
+  .ma-road li {
+    padding-block: 13px;
+  }
+  .ma-road li:last-child {
+    justify-content: start;
+  }
+  .ma-road li:last-child:before {
+    display: none;
+  }
+  .ma-road li:not(:last-child):after {
+    position: absolute;
+    left: 12px;
+    bottom: -10px;
+    width: 1px;
+    height: 20px;
+  }
+  .ma-queues,
+  .ma-retry,
+  .ma-stills,
+  .maua .ma-orders,
+  .maua .ma-devices {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ma-board {
+    margin: 22px 0;
+  }
+  .ma-lane li div {
+    font-size: 0.92rem;
+  }
+  .ma-rules {
+    margin: 28px 0;
+  }
+  .maua .ma-stills {
+    row-gap: 24px;
+  }
+  .maua .ma-devices figure:not(:first-child),
+  .maua .ma-retry .ma-wide {
+    width: min(100%, 300px);
+    margin-inline: auto;
+  }
+  .ma-hero {
+    width: min(100%, 550px);
+    margin-inline: auto;
+  }
+  .ma-flow ol {
+    gap: 16px;
+  }
+  .ma-money {
+    gap: 12px 20px;
+  }
+}
+@media (max-width: 520px), (min-width: 761px) and (max-width: 840px) {
+  .ma-lane li div {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .ma-lane svg {
+    display: none;
+  }
+}
+@media (max-width: 520px) {
+  .ma-flow ol {
+    grid-template-columns: 1fr;
+  }
+
+  .ma-ticket {
+    font-size: 0.94rem;
+  }
+  .ma-road li {
+    gap: 14px;
+  }
+}
+@media (scripting: none), (prefers-reduced-motion: reduce) {
+  .ma-bottom button {
+    display: none;
+  }
+}
+
+@keyframes ma-enter {
+  from {
+    opacity: 0.78;
+    transform: translateY(8px);
+  }
+}
+
+@media (min-width: 761px) {
+  .ma-queues {
+    row-gap: 0;
+  }
+  .ma-lane {
+    display: grid;
+    grid-row: span 4;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+  }
+  .ma-lane ol {
+    grid-row: span 2;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+  }
+  .ma-lane li:last-child {
+    align-self: start;
+    margin-top: 12px;
+  }
+  .maua .dg-context > div {
+    display: grid;
+    grid-row: span 2;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+  }
+  /* The receipt shares the display track, independent of the controls and title. */
+  .ma-retry {
+    row-gap: 0;
+  }
+  .ma-retry .ma-wide {
+    grid-row: 1 / span 4;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+  }
+  .ma-retry .ma-wide .dg-window {
+    align-self: center;
+  }
+  .ma-retry > div:last-child {
+    grid-area: 1 / 2;
+  }
+}
+@media (min-width: 761px) and (max-width: 950px) {
+  .maua .ma-devices figure:first-child {
+    margin-bottom: var(--rows);
+  }
+  .ma-retry {
+    grid-template-columns: minmax(0, 41fr) minmax(0, 59fr);
+  }
+}
+@media (min-width: 781px) {
+  .maua .dg-results > div {
+    display: grid;
+    grid-row: span 2;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+  }
+}
+@media (min-width: 951px) {
+  .ma-rules > div {
+    display: grid;
+    grid-row: span 2;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+  }
+  .maua .dg-principles {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .dg-study.maua .dg-principles > li {
+    display: grid;
+    grid-row: span 5;
+    grid-template-rows: subgrid;
+    padding-inline: calc(var(--columns) * 0.7);
+    border: 0;
+  }
+  .maua .dg-principles > li + li {
+    box-shadow: inset 1px 0 var(--line);
+  }
+}
+@media (min-width: 951px) {
+  .ma-layers > div {
+    display: grid;
+    grid-row: span 3;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+  }
+  .ma-layers ul {
+    align-content: center;
+    align-self: stretch;
+    margin-block: 14px 24px;
+  }
+  .ma-layers > div:last-child li {
+    gap: 8px;
+  }
+  .ma-layers > div:last-child img {
+    width: 34px;
+    height: 34px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) and (max-width: 760px) {
+  .ma-road[data-entered] li:not(:last-child):after {
+    background: linear-gradient(var(--line) 30%, var(--honey) 50%, var(--line) 70%) 0 100%/100% 300%;
+  }
+}

@@ -1,0 +1,501 @@
+#learning {
+  container-type: inline-size;
+  position: relative;
+  --learn-green: #256650;
+  --wire: #695590;
+  --learn-spacing: clamp(2rem, 4.3cqi, 3rem);
+  --learn-play: paused;
+}
+[data-theme='dark'] #learning {
+  --learn-green: #94d5b8;
+  --wire: #b6a1db;
+}
+#learning [data-running] {
+  --learn-play: running;
+}
+#learning-title {
+  margin-top: 12px;
+  text-wrap: balance;
+}
+.learn-sr,
+.learn-pause:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.learn-pause:focus {
+  position: absolute;
+  z-index: 2;
+  background: var(--accent);
+  color: var(--on);
+  border-radius: 4px;
+  padding: 0.45rem 0.8rem;
+}
+.learn-pause[aria-pressed='false'] span + span,
+.learn-pause[aria-pressed='true'] span:first-child {
+  display: none;
+}
+.learn-focus {
+  margin-top: var(--learn-spacing);
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  align-items: center;
+  gap: clamp(1.6rem, 5.1cqi, 4rem);
+}
+.learn-intro h3 {
+  font-size: clamp(1.85rem, 3.4cqi, 2.4rem);
+  line-height: 1.13;
+  letter-spacing: -0.046em;
+  margin-bottom: 1.25rem;
+  text-wrap: balance;
+}
+.learn-intro em {
+  font-style: normal;
+  color: var(--accent);
+  white-space: nowrap;
+}
+.learn-intro p {
+  font-size: clamp(1rem, 1.55cqi, 1.085rem);
+  line-height: 1.7;
+  color: color-mix(in srgb, var(--fg) 65%, var(--muted));
+  text-wrap: pretty;
+}
+.learn-intro p + p {
+  margin-top: 1rem;
+}
+.learn-tools {
+  display: flex;
+  align-items: center;
+  gap: clamp(1rem, 4cqi, 3rem);
+  margin-block: var(--learn-spacing);
+  border-block: 1px solid var(--line);
+  padding-block: 1.45rem;
+}
+.learn-tools h3 {
+  font-size: 0.94rem;
+  font-weight: 560;
+  color: var(--muted);
+  letter-spacing: -0.014em;
+}
+.learn-tools ul {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  flex: 1;
+  justify-content: space-between;
+  gap: 0.7rem 1.2rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.learn-tools li {
+  --tool-light: var(--accent);
+  display: flex;
+  align-items: center;
+  position: relative;
+  min-height: 2.3rem;
+  font-size: clamp(1rem, 1.8cqi, 1.23rem);
+  line-height: 1.2;
+  font-weight: 610;
+  letter-spacing: -0.035em;
+}
+.learn-tools li::before {
+  content: '';
+  position: absolute;
+  inset: -0.3rem 0;
+  background: radial-gradient(closest-side, var(--tool-light), transparent);
+  opacity: 0;
+  pointer-events: none;
+}
+.learn-tools li span {
+  position: relative;
+}
+.learn-tools img {
+  width: 1.32em;
+  height: 1.32em;
+  object-fit: contain;
+  margin-right: 0.43em;
+}
+.learn-tools .learn-dark,
+[data-theme='dark'] .learn-tools .learn-light {
+  display: none;
+}
+[data-theme='dark'] .learn-tools .learn-dark {
+  display: block;
+}
+.learn-tools [data-tool='codex'] img {
+  width: 2.85em;
+  height: 2.85em;
+  margin: -0.5em -0.32em -0.5em -0.7em;
+}
+.learn-tools [data-tool='claude'] {
+  --tool-light: #cf785a;
+  font-family: Georgia, serif;
+  font-size: clamp(1.16rem, 2.02cqi, 1.4rem);
+  font-weight: 500;
+  color: #913f26;
+}
+[data-theme='dark'] [data-tool='claude'] {
+  color: #edaa90;
+}
+.learn-tools [data-tool='gemini'] {
+  --tool-light: #759aea;
+  color: var(--accent);
+  font-size: clamp(1.1rem, 2cqi, 1.38rem);
+  font-weight: 540;
+}
+.learn-tools [data-tool='copilot'] {
+  --tool-light: var(--wire);
+}
+.learn-course {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(0, 37fr) minmax(0, 63fr);
+  gap: 1rem;
+  padding: clamp(1.35rem, 3.6cqi, 2.6rem);
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: linear-gradient(
+    113deg,
+    color-mix(in srgb, var(--surface) 60%, var(--bg)),
+    color-mix(in srgb, var(--accent) 5%, var(--bg)) 55%,
+    color-mix(in srgb, var(--wire) 7%, var(--bg))
+  );
+}
+.learn-course + .learn-course {
+  margin-top: 1.25rem;
+}
+.learn-course-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 1.35rem;
+}
+.learn-course-meta strong {
+  font:
+    600 1.08rem/1.3 ui-monospace,
+    Consolas,
+    monospace;
+  letter-spacing: -0.065em;
+}
+.learn-course-meta span {
+  display: flex;
+  align-items: center;
+  gap: 0.48rem;
+  font-size: 0.84rem;
+  font-weight: 560;
+  color: var(--learn-green);
+}
+.learn-course-meta span::before {
+  content: '';
+  width: 0.43rem;
+  height: 0.43rem;
+  border-radius: 50%;
+  background: currentColor;
+}
+.learn-course h3 {
+  margin: 1.2rem 0 0.7rem;
+  font-size: clamp(1.5rem, 2.85cqi, 2rem);
+  line-height: 1.16;
+  text-wrap: balance;
+}
+.learn-course p {
+  color: var(--muted);
+  font-size: 0.97rem;
+}
+.learn-board {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(17rem, 48%);
+}
+.learn-board ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-rows: repeat(4, 1fr);
+}
+.learn-board li {
+  display: flex;
+  position: relative;
+  align-items: center;
+  gap: 0.88rem;
+  padding: 0.32rem 0 0.32rem 1.35rem;
+  min-height: 3rem;
+  font-weight: 520;
+  font-size: clamp(0.95rem, 1.53cqi, 1.06rem);
+  letter-spacing: -0.015em;
+  line-height: 1.4;
+}
+.learn-board li span {
+  color: var(--accent);
+  font:
+    600 0.84rem/1.45 ui-monospace,
+    Consolas,
+    monospace;
+}
+.learn-board li:nth-child(even) span {
+  color: var(--wire);
+}
+.learn-board li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 0.41rem;
+  height: 0.41rem;
+  background: var(--bg);
+  border-radius: 50%;
+  border: 1.5px solid var(--accent);
+}
+.learn-tracks {
+  position: relative;
+  color: var(--accent);
+  background: radial-gradient(
+    ellipse at 58% 50%,
+    color-mix(in srgb, var(--wire) 10%, transparent),
+    transparent 68%
+  );
+}
+.learn-tracks svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.learn-tracks path {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.learn-etching {
+  opacity: 0.38;
+  stroke-width: 1;
+}
+.learn-etching path {
+  vector-effect: non-scaling-stroke;
+}
+#learning[data-paused] .learn-board li {
+  opacity: 1 !important;
+  transform: none !important;
+}
+.learn-trace {
+  stroke-width: 1.45;
+}
+.learn-signal {
+  opacity: 0;
+  stroke: var(--accent);
+  stroke-width: 2.4;
+}
+.learn-trace:nth-of-type(even) .learn-signal {
+  stroke: var(--wire);
+}
+.learn-narrow {
+  display: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  #learning[data-animated] .learn-tools li {
+    animation: learn-lift 12s ease-in-out infinite var(--learn-play);
+    animation-delay: var(--tool-delay, 0s);
+  }
+  #learning[data-animated] .learn-tools li::before {
+    animation: learn-aura 12s ease-in-out infinite var(--learn-play);
+    animation-delay: var(--tool-delay, 0s);
+  }
+  .learn-tools li:nth-child(2) {
+    --tool-delay: 2.4s;
+  }
+  .learn-tools li:nth-child(3) {
+    --tool-delay: 4.8s;
+  }
+  .learn-tools li:nth-child(4) {
+    --tool-delay: 7.2s;
+  }
+  .learn-tools li:nth-child(5) {
+    --tool-delay: 9.6s;
+  }
+  .learn-board :is(li, .learn-trace) {
+    --delay: 0s;
+    --pulse: 2.1s;
+  }
+  .learn-board li:nth-child(2),
+  .learn-trace:nth-of-type(3) {
+    --delay: 0.19s;
+    --pulse: 5.4s;
+  }
+  .learn-board li:nth-child(3),
+  .learn-trace:nth-of-type(4) {
+    --delay: 0.38s;
+    --pulse: 3.8s;
+  }
+  .learn-board li:nth-child(4),
+  .learn-trace:nth-of-type(5) {
+    --delay: 0.57s;
+    --pulse: 7.1s;
+  }
+  #learning[data-animated] .learn-etching {
+    animation: learn-etch 1.25s 0.25s both var(--learn-play);
+  }
+  #learning[data-animated] .learn-metal {
+    stroke-dasharray: 100;
+    animation: learn-trace 1.03s ease-in-out var(--delay) both var(--learn-play);
+  }
+  #learning[data-animated] .learn-board li {
+    animation: learn-label 0.48s ease-out calc(var(--delay) + 0.87s) both var(--learn-play);
+  }
+  #learning[data-animated] .learn-signal {
+    stroke-dasharray: 7 100;
+    animation: learn-current 7s linear var(--pulse) infinite var(--learn-play);
+  }
+  #learning[data-animated] .learn-board li::before {
+    animation: learn-pin 7s ease-in-out calc(var(--pulse) + 1.35s) infinite var(--learn-play);
+  }
+}
+@keyframes learn-lift {
+  0%,
+  21%,
+  100% {
+    transform: none;
+  }
+  10% {
+    transform: translateY(-3px) scale(1.035);
+  }
+}
+@keyframes learn-aura {
+  0%,
+  21%,
+  100% {
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.18;
+  }
+}
+@keyframes learn-etch {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 0.38;
+  }
+}
+@keyframes learn-trace {
+  from {
+    stroke-dashoffset: 100;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes learn-label {
+  from {
+    opacity: 0;
+    transform: translateY(3px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes learn-current {
+  0% {
+    stroke-dashoffset: 7;
+    opacity: 0;
+  }
+  4%,
+  19% {
+    opacity: 1;
+  }
+  23%,
+  100% {
+    stroke-dashoffset: -100;
+    opacity: 0;
+  }
+}
+@keyframes learn-pin {
+  0%,
+  12%,
+  100% {
+    background: var(--bg);
+    box-shadow: 0 0 0 0 transparent;
+  }
+  5% {
+    background: var(--accent);
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 15%, transparent);
+  }
+}
+@container (max-width:55rem) {
+  .learn-focus {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.6rem;
+  }
+  .learn-intro h3 {
+    margin-bottom: 0.95rem;
+  }
+  .learn-tools {
+    display: block;
+    padding-block: 1.3rem;
+  }
+  .learn-tools h3 {
+    margin-bottom: 1rem;
+  }
+  .learn-course {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.55rem;
+  }
+  .learn-course h3 {
+    margin: 0.8rem 0 0.5rem;
+  }
+}
+@container (max-width:39rem) {
+  .learn-tools h3 {
+    text-align: center;
+  }
+  .learn-tools ul {
+    justify-content: center;
+    gap: 0.65rem 1.6rem;
+  }
+  .learn-tools li {
+    min-height: 2.1rem;
+  }
+  .learn-wide {
+    display: none;
+  }
+  .learn-narrow {
+    display: block;
+  }
+  .learn-board {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 76%);
+  }
+  .learn-board li {
+    font-size: 0.93rem;
+    gap: 0.65rem;
+    padding-left: 1rem;
+    min-height: 3.25rem;
+  }
+}
+@container (max-width:25rem) {
+  .learn-course {
+    padding: 1.2rem 1rem;
+  }
+  .learn-board {
+    grid-template-columns: 19% minmax(0, 1fr);
+  }
+  .learn-board li {
+    font-size: 0.91rem;
+    gap: 0.45rem;
+    padding-left: 0.8rem;
+    min-height: 3.4rem;
+  }
+  .learn-board li span {
+    font-size: 0.8rem;
+  }
+  .learn-tools ul {
+    gap: 0.6rem 1.3rem;
+  }
+}

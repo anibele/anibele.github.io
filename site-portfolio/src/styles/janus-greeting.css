@@ -1,0 +1,183 @@
+.janus-welcome {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(42px, 5vw, 80px);
+  margin: 42px auto 0;
+  padding: clamp(32px, 6svh, 70px) 0 clamp(72px, 12svh, 132px);
+  text-align: left;
+  perspective: 900px;
+}
+
+.janus-stack {
+  position: relative;
+  width: clamp(182px, 16.8vw, 237px);
+  flex: none;
+  perspective: 950px;
+  isolation: isolate;
+  transform-style: flat;
+}
+.janus-stack::before {
+  content: '';
+  position: absolute;
+  inset: 5% -5% 0 2%;
+  z-index: -1;
+  pointer-events: none;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #b1d2e8, #668eae 42%, #2b455f);
+  transform: translate3d(var(--bx, 0px), var(--by, 0px), -8px) rotate(6deg);
+  opacity: 0.78;
+}
+/* Include the rotated corners without moving the hit area on hover. */
+.janus-stack::after {
+  content: '';
+  position: absolute;
+  inset: -6%;
+}
+.janus-mount {
+  pointer-events: none;
+  backface-visibility: hidden;
+  position: relative;
+  padding: 4% 4% 9%;
+  border-radius: 6px;
+  background: linear-gradient(120deg, #e0e5e6, transparent, #c6cfd4) var(--paper, #f1f2ef);
+  transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) rotateZ(-5deg);
+  box-shadow:
+    var(--bx, 0px) 16px 35px #09162144,
+    0 2px 4px #09162140,
+    inset 0 1px 0 #ffffff90;
+}
+.janus-film {
+  position: relative;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: #13181c;
+  border-radius: 2px;
+}
+.janus-film img {
+  width: 100%;
+  height: 100%;
+}
+.janus-hello {
+  width: clamp(340px, 32vw, 466px);
+  max-width: 100%;
+}
+.janus-reveal {
+  overflow: hidden;
+  padding: 0 0 0.15em;
+}
+.janus-title {
+  font:
+    500 clamp(32px, 3.05vw, 45px)/1.18 Arial,
+    Helvetica,
+    sans-serif;
+  letter-spacing: -0.048em;
+  margin: 0;
+}
+.janus-hello span {
+  display: block;
+  color: var(--accent);
+}
+.janus-ink {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 14px 0 0;
+  transform: rotate(-1.6deg);
+  overflow: visible;
+}
+
+@media (max-width: 760px) {
+  .janus-welcome {
+    flex-direction: column;
+    text-align: center;
+    gap: 39px;
+    margin-top: 44px;
+    padding: 32px 0 72px;
+  }
+  .janus-stack {
+    width: clamp(156px, 45vw, 205px);
+  }
+  .janus-hello {
+    width: min(82vw, 345px);
+  }
+  .janus-title {
+    font-size: clamp(26px, 7vw, 34px);
+  }
+  .janus-ink {
+    margin-top: 10px;
+  }
+}
+/* Wait for the first scroll measurement before showing the prerendered card. */
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  @media (width > 768px) and (hover: hover), (width > 768px) and (pointer: fine) {
+    .janus-welcome:not(.janus-scrolling) {
+      opacity: 0;
+    }
+  }
+  .janus-welcome:not(.janus-scrolling) .janus-hello {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .janus-hello {
+    --janus-name-duration: 470ms;
+  }
+  @media (width > 768px) and (hover: hover), (width > 768px) and (pointer: fine) {
+    .janus-scrolling .janus-stack {
+      opacity: var(--appear, 1);
+      transform: translate3d(0, var(--lift, 0px), 0) rotateY(var(--yaw, 0deg))
+        rotateZ(var(--tilt, 0deg)) scale(var(--size-card, 1));
+    }
+  }
+  .janus-scrolling .janus-hello:not(.janus-visible) {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  .janus-hello.janus-visible {
+    transition:
+      opacity var(--janus-name-duration) ease-out,
+      transform var(--janus-name-duration) ease-out;
+  }
+  .janus-underline {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 0;
+  }
+  .janus-scrolling .janus-hello:not(.janus-visible) .janus-underline {
+    stroke-dashoffset: 1;
+  }
+  .janus-hello.janus-visible .janus-underline {
+    transition: stroke-dashoffset 580ms cubic-bezier(0.3, 0.08, 0.32, 1)
+      calc(var(--janus-name-duration) + 150ms);
+  }
+  .janus-stack::before {
+    transition: transform 0.42s ease-out;
+  }
+  .janus-mount {
+    transition:
+      transform 0.24s ease-out,
+      box-shadow 0.3s,
+      background-color 0.24s ease-out;
+  }
+  .janus-film::before,
+  .janus-film::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+  .janus-film::before {
+    z-index: 1;
+    background: #9aafc1;
+    opacity: var(--veil, 0);
+  }
+  .janus-scrolling .janus-film img {
+    filter: var(--develop, none);
+  }
+  .janus-film::after {
+    z-index: 2;
+    background: linear-gradient(107deg, transparent 28%, #ffffff18 50%, transparent 72%);
+    transform: translateX(var(--sweep, -110%));
+    opacity: var(--glow, 0);
+  }
+}

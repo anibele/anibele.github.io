@@ -1,0 +1,308 @@
+{
+  "janus": {
+    "identity": "Gustavo Anibele · Full Stack Developer",
+    "greeting": "Behind the code,",
+    "caption": "Janus, the Roman god of transitions and new beginnings. Here, his two faces represent the meeting of software fundamentals and a future shaped by AI.",
+    "quote": "“We should learn from the past to make the most of the present and live better in the future.”",
+    "author": "-William Wordsworth",
+    "reflection": "I believe the future of software development lies in combining the fundamentals of software engineering with the new possibilities of artificial intelligence. I draw on my knowledge of logic, architecture, digital security and good practices to make the most of these technologies and build better products.",
+    "welcome": "Welcome to my portfolio. Make yourself at home!",
+    "projects": "Explore my projects",
+    "contact": "Get in touch",
+    "alt": "Marble sculpture of Janus with an older face and a younger face traced by digital connections."
+  },
+  "navWork": "Work",
+  "navAbout": "About",
+  "navContact": "Contact",
+  "role": "Full Stack\nDeveloper.",
+  "intro": "I build web applications and business management systems for real-world needs. Freelancing since 2024 and studying Information Systems.",
+  "cta": "Explore my work",
+  "workLabel": "01 / SELECTED WORK",
+  "workTitle": "Selected projects",
+  "study": {
+    "nav": [
+      "Overview",
+      "Features",
+      "Demos",
+      "Engineering",
+      "Quality"
+    ],
+    "features": {
+      "dg7": "Search combines filters and pagination across published listings. Each listing brings together photos, property details and offer terms. On mobile, visitors can open the filters and return to the results.",
+      "pizzaria": "Diners select products and track their table order. The kitchen works through preparation queues. The cashier reviews the order and records payment once the items are ready. Managers maintain the menu and review operating figures."
+    },
+    "environment": {
+      "dg7": "Local checkout and published public catalogue",
+      "pizzaria": "Isolated frontend and backend copies, including tests against local MySQL"
+    }
+  },
+  "showMedia": {
+    "scrollBack": "Scroll thumbnails backward",
+    "scrollForward": "Scroll thumbnails forward",
+    "watch": "Demo",
+    "preview": "Preview",
+    "play": "Play preview",
+    "pause": "Pause preview",
+    "photos": {
+      "dg7": [
+        "Catalogue",
+        "Filters",
+        "Listing",
+        "Mobile"
+      ],
+      "pizzaria": [
+        "Menu",
+        "Table order",
+        "Kitchen",
+        "Cash desk",
+        "Management",
+        "Mobile"
+      ]
+    },
+    "films": {
+      "dg7": [
+        "Browsing the catalogue",
+        "Mobile filters"
+      ],
+      "pizzaria": [
+        "Table · Tablet",
+        "Table · Desktop",
+        "Kitchen",
+        "Checkout",
+        "Management"
+      ]
+    }
+  },
+  "complementary": {
+    "privateTitle": "Other professional work",
+    "privateBody": "I develop local applications in Java or Python for store management, till integration and PDF document automation.",
+    "subtitle": "Physiotherapy practice website"
+  },
+  "showcase": {
+    "updatesSoon": "More updates coming soon",
+    "detailsSoon": "More details coming soon",
+    "contribution": "My contribution",
+    "dg7": {
+      "description": "A real estate platform with public listings and internal tools for managing properties.",
+      "role": "I worked across the stack to connect the public property search with the records maintained by the team.",
+      "features": [
+        "Listing filters and property details",
+        "Property records and photo processing",
+        "Role-based database permissions"
+      ],
+      "caption": "Published catalogue. The internal tools are documented in the code and SQL."
+    },
+    "pizzaria": {
+      "description": "An academic ordering and management system for a fictional pizzeria.",
+      "role": "I worked on connecting the interfaces to the API and on the rules that keep orders and stock consistent.",
+      "features": [
+        "Digital menu and table orders",
+        "Kitchen queue and preparation status",
+        "Payment recording and management reports"
+      ],
+      "caption": "Digital menu as seen by a diner."
+    },
+    "adogte": "I lead the team and planning for a responsible pet adoption platform. We are documenting requirements and have yet to implement the software.",
+    "gabriel": "Responsive web development for a physiotherapist’s practice and services."
+  },
+  "commercial": "COMMERCIAL · LIVE",
+  "academic": "ACADEMIC · COMPLETED",
+  "dg": "Real estate platform with a public catalog and business management. React, TypeScript and Supabase.",
+  "pizza": "Integrated restaurant system for ordering, kitchen, checkout and management. Java, Spring Boot, React and MySQL.",
+  "visit": "Visit website",
+  "social": "SOCIAL PROJECT",
+  "ongoing": "In development",
+  "adogte": "Leading and planning a platform for responsible animal adoption. MVP targeted for March 2027.",
+  "landing": "Gabriel Conterato · Physiotherapy",
+  "landingDesc": "Professional website presenting services and practice information.",
+  "aboutLabel": "04 / ABOUT ME",
+  "skills": "Skills",
+  "languages": "Languages",
+  "contactLabel": "06 / CONTACT",
+  "contactTitle": "Let’s talk.",
+  "contactDesc": "Open to remote development opportunities and freelance projects.",
+  "theme": "Toggle theme",
+  "dgAlt": "Actual screenshot of DG7 property catalog",
+  "pizzaAlt": "Actual screenshot of Pizzaria Mauá menu",
+  "pizzaEngineering": {
+    "labels": {
+      "simulation": "Local technical simulation",
+      "back": "Back to decisions",
+      "next": "Next decision",
+      "explore": "Explore scenario",
+      "account": "Account linked to table",
+      "hypothetical": "Without protection (hypothetical)",
+      "keyed": "With the same key",
+      "items": "Items",
+      "solution": "System design",
+      "state": "Item state"
+    },
+    "layers": [
+      "Operational views",
+      "Communication",
+      "Security",
+      "Application layers",
+      "Persistence"
+    ],
+    "cards": {
+      "replay": [
+        "Idempotency",
+        "What if the response is lost after adding an item?",
+        "Submit the same addition twice with enough stock. Compare the quantities recorded.",
+        "The key is scoped to the user and order and checked against the payload. Replaying the same intent returns the response stored in the transaction. The legacy path without a key lacks this guarantee."
+      ],
+      "contention": [
+        "Concurrency",
+        "Two orders want the last unit.",
+        "Start the contention and release the lock to see what the second stock check finds.",
+        "The service coordinates writes with pessimistic locks. After the first commit the second operation checks stock again. Either order can acquire the lock first."
+      ],
+      "access": [
+        "Resource authorization",
+        "Can a table account read another table’s bill?",
+        "Choose a table account, then try to read the order for table A or B.",
+        "The service checks the stored association between the authenticated user and the order’s table. Access to a frontend view alone cannot authorize the request."
+      ],
+      "transaction": [
+        "Transactions and integrity",
+        "What happens if adding an item fails after stock changes?",
+        "Start with one unit in stock and an empty bill. Stage an addition, then commit it or trigger a failure.",
+        "Adding an item and reducing stock share a transaction. A failure that triggers rollback reverses both changes."
+      ],
+      "preparation": [
+        "Item states",
+        "Can the kitchen undo a completed item?",
+        "Choose the next state of a pending item on an open order. Try repeating a state or moving backwards.",
+        "The service accepts completion directly or after preparation starts. Repeating the current state on an open order has no effect. Closed orders block updates, including repeats."
+      ],
+      "checkout": [
+        "Closing the bill",
+        "Does requesting payment record a receipt?",
+        "Start with an open order, one pending item and a valid payment method. Try requesting and confirming payment at different points.",
+        "All items must be ready. A request leaves the table occupied. Only a cashier or manager confirms receipt, records the date and releases the table. No bank transaction takes place."
+      ]
+    },
+    "actions": {
+      "send": "Send one item",
+      "reserve": "Compete for the unit",
+      "release": "Commit and release",
+      "tableA": "Read table A",
+      "tableB": "Read table B",
+      "stage": "Stage addition",
+      "commit": "Commit transaction",
+      "fail": "Trigger failure",
+      "pending": "Pending",
+      "cooking": "In preparation",
+      "ready": "Ready",
+      "finish": "Finish item",
+      "request": "Table: request payment",
+      "receive": "Cashier: confirm receipt"
+    },
+    "results": {
+      "first": "First addition recorded in both scenarios.",
+      "repeat": "The key identifies the replay. Only the hypothetical scenario duplicates the item.",
+      "locked": "One order acquired the lock. The other waits while the change remains uncommitted.",
+      "sold": "One addition committed. The second order finds zero stock. Neither order was designated the winner.",
+      "allowed": "Access granted: this table belongs to the selected account.",
+      "denied": "Access denied: the account is linked to another table.",
+      "staged": "Staged changes: stock 1 → 0 and items 0 → 1. Still uncommitted.",
+      "committed": "Committed: zero stock and one item on the bill.",
+      "rolledBack": "Rolled back: one unit in stock and an empty bill.",
+      "unchanged": "Repeated state. The item stays as it was.",
+      "invalid": "Transition refused. The item keeps its state.",
+      "updated": "Transition accepted.",
+      "itemReady": "Item ready. The order is still open.",
+      "waiting": "Awaiting payment. The table remains occupied.",
+      "cannotRequest": "Request refused: an open order and ready items are required.",
+      "paid": "Receipt recorded and table released.",
+      "cannotReceive": "Receipt refused: the order must be awaiting payment."
+    }
+  },
+  "pizzaClosing": {"title": "Explore other projects", "contact": "Get in touch", "home": "Back to the homepage", "email": "Email"},
+  "dg7Study": {
+    "mobile": "Smartphone",
+    "note": "The recordings show staff navigating properties, leads, contracts and administration. Code and SQL document the access rules. How regularly staff use the system remains unverified.",
+    "context": "A commercial full-stack project for a small team, combining a public catalogue with internal property, lead, contract and media management."
+  },
+  "pizzaMedia": {
+    "intro": "Explore how the Table, Kitchen, Checkout and Management views keep track of orders.",
+    "previousFeature": "Previous feature",
+    "nextFeature": "Next feature",
+    "library": {"title": "System demonstrations", "intro": "Follow the guest experience on tablet and desktop, then see how the kitchen, cashier and management work with orders.", "tablet": "Emulated tablet", "desktop": "Desktop"},
+    "explore": {
+      "headings": [
+        "From selection to order",
+        "From order to preparation",
+        "From the bill to payment",
+        "Across the restaurant"
+      ],
+      "introductions": [
+        "At the table, guests browse the menu, track their order and request payment.",
+        "On the kitchen display, each incoming item has its own preparation time.",
+        "Cashiers check each table’s bill and look up recorded payments.",
+        "Managers monitor the dining room, review sales and maintain the menu."
+      ],
+      "walkthrough": [
+        "Guests open a product on the tablet to check its ingredients and price before choosing a quantity. The selection stays in the browser until submitted, so guests can review their choices.",
+        "The bill distinguishes items still editable in the basket from those already sent for preparation. Guests can follow the items received by the kitchen.",
+        "Once the items are ready, guests can request their bill. This desktop clip shows the request that leaves the order awaiting payment confirmation.",
+        "The queue groups items by estimated preparation time. Staff check the order and update each item as it becomes ready, even while other items for the same table remain in the queue.",
+        "The cashier’s archive lists completed bills and amounts received by day. The clip shows a history lookup using test data.",
+        "Managers use the indicators and charts to compare how sales are distributed over the period. The amounts shown come from the test session.",
+        "The product grid opens individual records. Staff can review prices, categories, stock and availability in the form to keep the guest menu up to date.",
+        "The map brings together tables and their operating status. Staff can locate a table and inspect its management options without opening each bill."
+      ],
+      "documented": [
+        "On submission, the API checks for positive whole quantities, availability and stock.",
+        "Order and stock changes share one transaction. When supplied, an idempotency key lets the API recognize a repeated submission.",
+        "A cashier or manager confirms payment separately. Requesting the bill and recording receipt are distinct operations.",
+        "Completing an item leaves the bill open. Closed orders block further preparation updates.",
+        "Confirming receipt records the payment date, which determines where the sale appears in the financial history.",
+        "Revenue uses completed orders and their payment confirmation dates. The business day follows São Paulo time.",
+        "Menu availability guides the guest’s choice. The API checks stock again when adding an item to the order.",
+        "Opening a bill requires an active, available table. Deactivation preserves its history, and linked records prevent deletion."
+      ],
+      "ruleLabel": "Documented rule"
+    },
+    "roleTopics": ["Full-stack development", "Interface integration", "Data consistency", "Business rules"],
+    "rooms": [
+      "Table",
+      "Kitchen",
+      "Checkout",
+      "Management"
+    ],
+    "captions": [
+      "Menu and product details in the emulated tablet layout.",
+      "Incoming items in the preparation queues.",
+      "Reviewing a tab and the amount due.",
+      "Indicators and charts using test data."
+    ],
+    "operations": [
+      "Choosing from the menu",
+      "Items on the tab",
+      "Requesting payment",
+      "Preparation status",
+      "Payment history",
+      "Indicators and charts",
+      "Menu maintenance",
+      "Table map"
+    ],
+    "descriptions": [
+      "Customers inspect a product before adding it to their selection.",
+      "The table interface distinguishes a local selection from items being prepared.",
+      "On desktop, ready items allow the table to request payment. Checkout confirms receipt separately.",
+      "Kitchen staff track items and update their preparation status.",
+      "Checkout reviews tabs and their amounts. All payments shown are fictitious.",
+      "Management compares indicators and the distribution of test sales.",
+      "The product form and grid show how the menu is maintained.",
+      "The table map shows table status and management options."
+    ],
+    "note": "Separate sessions with fictitious data. The table uses an emulated tablet layout; kitchen, checkout and management use desktop views.",
+    "rules": [
+      "A selection becomes part of the order after API confirmation. The documented implementation updates stock and order items within one transaction.",
+      "Preparation status belongs to each item. Completing an item leaves the tab open.",
+      "The table requests payment. Checkout or management confirms receipt without processing a bank transaction.",
+      "Indicators use the payment confirmation date. The figures shown here are fictitious."
+    ]
+  }
+}

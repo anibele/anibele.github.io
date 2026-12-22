@@ -1,0 +1,222 @@
+.ado-study {
+  --clay: #893917;
+  --panel: #efeae2;
+  --ink: #514944;
+  --rule: #b5aaa2;
+}
+[data-theme='dark'] .ado-study {
+  --clay: #ffb38c;
+  --panel: #24292d;
+  --ink: #c2c6c8;
+  --rule: #383e41;
+}
+.ado-study > section {
+  padding-block: clamp(46px, 6vw, 80px);
+}
+.ado-hero,
+.ado-list {
+  display: grid;
+  gap: clamp(24px, 4vw, 58px);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.ado-hero {
+  align-items: center;
+  border: 0;
+}
+.ado-hero h1 {
+  font-size: clamp(62px, 8.2vw, 112px);
+  letter-spacing: -0.08em;
+  line-height: 1.1;
+}
+.ado-study .ado-section h2 {
+  font-size: clamp(31px, 4vw, 48px);
+  line-height: 1.1;
+  letter-spacing: -0.05em;
+  margin: 0;
+}
+.ado-list h3 {
+  font-size: 22px;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+}
+.ado-section > p,
+.ado-list p,
+.ado-hero p {
+  color: var(--ink);
+  max-width: 65ch;
+  margin-top: 14px;
+  text-wrap: pretty;
+  line-height: 1.62;
+}
+.ado-study small {
+  font: 12px/1.5 monospace;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  display: block;
+  color: var(--clay);
+  margin-bottom: 16px;
+}
+.ado-tag {
+  font:
+    italic clamp(23px, 2.5vw, 32px)/1.25 Georgia,
+    serif;
+  color: var(--clay);
+  margin-top: 12px;
+}
+.ado-hero p {
+  max-width: 41ch;
+}
+.ado-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 26px;
+  font-size: 14px;
+  color: var(--clay);
+}
+.ado-status:before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+  box-shadow: 0 0 0 5px #d67e531f;
+}
+.ado-list {
+  margin: 34px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.ado-list:not(.ado-example) {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 26px;
+  font-size: 15px;
+}
+.ado-flow {
+  background: var(--panel);
+  padding: clamp(20px, 3vw, 40px);
+  border-radius: 12px;
+}
+.ado-flow li + li {
+  border-left: 1px solid var(--rule);
+  padding-left: 24px;
+}
+.ado-work li {
+  border-top: 1px solid var(--rule);
+  padding-top: 20px;
+}
+.ado-work strong {
+  display: block;
+  font:
+    italic 32px Georgia,
+    serif;
+  color: var(--clay);
+  margin-bottom: 15px;
+}
+.ado-line {
+  margin-top: 46px;
+  --start: scaleX(0);
+}
+.ado-line li {
+  position: relative;
+  padding-top: 24px;
+}
+.ado-line li:before,
+.ado-line li:not(:last-child):after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.ado-line li:not(:last-child):after {
+  width: calc(100% + 26px);
+  height: 1px;
+  background: var(--rule);
+  transform-origin: top left;
+}
+.ado-line li:first-child:after {
+  background: var(--clay);
+}
+.ado-line li:before {
+  z-index: 1;
+  top: -5px;
+  width: 10px;
+  height: 10px;
+  border: 1px solid var(--clay);
+  border-radius: 50%;
+  background: var(--bg);
+}
+.ado-line li[aria-current]:before {
+  background: var(--clay);
+  box-shadow: 0 0 0 6px #d67e5322;
+}
+.ado-study .ado-section .project-reflection {
+  --paper: var(--panel);
+  --edge: var(--rule);
+  --accent: var(--clay);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .ado-hero .ado-heart {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: ado-beat 6s ease-in-out infinite;
+  }
+  .ado-line[data-entered] li:first-child:after {
+    animation: ado-fill 0.9s ease-out;
+  }
+}
+@keyframes ado-beat {
+  0%,
+  10%,
+  22%,
+  100% {
+    transform: scale(1);
+  }
+  5% {
+    transform: scale(1.12);
+  }
+  15% {
+    transform: scale(1.07);
+  }
+}
+@keyframes ado-fill {
+  from {
+    transform: var(--start);
+  }
+}
+@media (max-width: 800px) {
+  .ado-hero,
+  .ado-list,
+  .ado-list:not(.ado-example) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ado-art {
+    max-width: 520px;
+    justify-self: center;
+  }
+  .ado-flow li + li {
+    padding: 22px 0 0;
+    border: 0;
+    border-top: 1px solid var(--rule);
+  }
+  .ado-list.ado-line {
+    gap: 0;
+    --start: scaleY(0);
+    margin-top: 34px;
+  }
+  .ado-line li {
+    padding: 0 0 28px 28px;
+  }
+  .ado-line li:last-child {
+    padding-bottom: 0;
+  }
+  .ado-line li:before {
+    top: 3px;
+  }
+  .ado-line li:not(:last-child):after {
+    left: 5px;
+    top: 9px;
+    width: 1px;
+    height: 100%;
+  }
+}

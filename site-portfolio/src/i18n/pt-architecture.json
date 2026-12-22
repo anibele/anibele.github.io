@@ -1,0 +1,54 @@
+{
+  "title": "Por dentro dos projetos",
+  "intro": "Acompanhe uma operação da interface até os dados. Cada etapa destaca a conexão entre duas camadas.",
+  "notice": "Demonstração ilustrativa",
+  "local": "Nenhuma operação real é executada.",
+  "label": "Arquitetura",
+  "transcript": "Ler todos os fluxos",
+  "play": "Reproduzir",
+  "pause": "Pausar",
+  "restart": "Reiniciar",
+  "back": "Etapa anterior",
+  "next": "Próxima etapa",
+  "order": "Atendimento",
+  "catalog": "Catálogo público",
+  "admin": "Área administrativa",
+  "views": "Mesa · Cozinha · Caixa · Gerente",
+  "site": "Site público · Administração",
+  "host": "Frontend hospedado no Cloudflare Pages",
+  "adminNote": "Fluxo identificado no código e no SQL, sem navegação autenticada no levantamento.",
+  "layers": "Camadas da aplicação",
+  "identity": "Identidade e sessão",
+  "files": "Fotos e documentos",
+  "visitor": "Visitante · Catálogo público",
+  "staff": "Equipe autenticada · Administração",
+  "transactions": "Transações · Bloqueios pessimistas",
+  "steps": {
+    "order": [
+      "A mesa consulta o cardápio e a comanda atual. A abertura exige mesa ativa e livre.",
+      "Axios envia a seleção. O controller recebe as quantidades e encaminha a operação ao serviço.",
+      "O serviço valida estoque e quantidades numa transação com bloqueios pessimistas. Quando fornecida, a chave de idempotência tem escopo de usuário e pedido.",
+      "A visão da cozinha consulta os itens da fila pela mesma API.",
+      "A cozinha informa a mudança de preparo. O serviço valida a transição de cada item.",
+      "A mesa solicita o pagamento quando todos os itens estão prontos.",
+      "Caixa ou gerente confirma o recebimento. O serviço registra a forma e a data do pagamento.",
+      "A API retorna à gerência os indicadores calculados no servidor com os recebimentos confirmados."
+    ],
+    "catalog": [
+      "O visitante seleciona filtros na interface pública.",
+      "O serviço prepara os filtros e a paginação para a consulta.",
+      "O frontend chama a função pública de catálogo via Supabase.",
+      "PostgreSQL aplica os filtros e devolve os registros da página solicitada.",
+      "O catálogo apresenta os imóveis publicados.",
+      "A ficha consulta as views públicas e resolve os caminhos das imagens do Storage."
+    ],
+    "admin": [
+      "A área administrativa solicita autenticação.",
+      "Auth identifica o usuário e devolve a sessão à aplicação.",
+      "A aplicação consulta o perfil vinculado à identidade autenticada.",
+      "O banco avalia permissões e políticas de linha conforme o recurso e a operação.",
+      "A operação autorizada pode consultar ou persistir dados.",
+      "O frontend envia arquivos ao Storage. O acesso depende do bucket e das regras específicas dos objetos."
+    ]
+  }
+}

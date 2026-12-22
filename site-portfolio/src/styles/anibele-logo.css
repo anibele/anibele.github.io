@@ -1,0 +1,35 @@
+.anibele-logo {
+  display: block;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 301.26401 / 44.5;
+  --anibele-art: url('/brand/anibele/anibele-claro.svg');
+}
+[data-theme='dark'] .anibele-logo {
+  --anibele-art: url('/brand/anibele/anibele-escuro.svg');
+}
+.anibele-logo::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--anibele-art) center / contain no-repeat;
+}
+.anibele-logo > svg {
+  position: absolute;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Each panel contains a 392 × 58 mark at (44, 71). Keep four pixels
+     of clear space on each side for subpixel rounding at small sizes. */
+  .anibele-logo--animated::before {
+    inset: calc(-400% / 58) calc(-400% / 392);
+    background-image: url('/brand/anibele/anibele.gif');
+    background-size: 240% auto;
+    background-position: calc(100% * 40 / 560) center;
+    filter: url(#anibele-on-light);
+  }
+  [data-theme='dark'] .anibele-logo--animated::before {
+    background-position: calc(100% * 520 / 560) center;
+    filter: url(#anibele-on-dark);
+  }
+}

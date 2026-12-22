@@ -1,0 +1,72 @@
+{
+  "dg7": {
+    "context": "DG7 Imóveis needed a public property catalog and a way to manage the information behind each listing. The project connects visitors’ searches with the team’s acquisition, registration and publishing workflows.",
+    "solution": "The React interface queries Supabase through TypeScript services. Visitors filter listings and open property details by public code. Internally, the model connects people, owners, media, negotiations, offers, contracts and documents.",
+    "decisions": [
+      [
+        "Role-based access",
+        "PostgreSQL row-level policies and object privileges control access. The catalog reads public projections, while private documents use temporary signed URLs."
+      ],
+      [
+        "One approval per property",
+        "A partial unique index allows several open negotiations while enforcing a single active, approved negotiation per property, even under concurrent access."
+      ],
+      [
+        "Photos and documents",
+        "Photos are resized, converted to WebP and watermarked before upload. Document uploads have preparation and confirmation stages to handle interrupted transfers."
+      ]
+    ],
+    "quality": "On 24 November 2026, type checking and lint passed. The review identified 42 SQL test files and an integration script; database suites were not executed. The public catalog was observed live. Internal workflows were examined in code and SQL. The deployed revision and regular operational use were not verified.",
+    "images": [
+      "Home page with search, categories and featured properties.",
+      "Public catalog with sidebar filters, property photos and prices.",
+      "Property details with a gallery and offer terms.",
+      "Listing card and search on the mobile catalog.",
+      "Advanced filters open on a phone.",
+      "Property gallery and features in a single column."
+    ],
+    "videos": [
+      "Scrolling through the public catalog, from search to property cards.",
+      "Opening and closing filters on mobile and returning to listings."
+    ]
+  },
+  "pizzaria": {
+    "context": "An academic project for a fictional pizzeria. I built the system around a shared order: guests choose products, the kitchen prepares the items, the cashier confirms payment and management monitors the dining room.",
+    "solution": "React and TypeScript provide a dedicated interface for each role. Axios connects the browser to a Java and Spring Boot REST API. Transactional services validate order state and stock and persist orders using JPA and MySQL.",
+    "decisions": [
+      [
+        "Table ownership",
+        "The API identifies a table through the user’s stored association. Authorization is checked again when an order is read or changed."
+      ],
+      [
+        "Stock and concurrency",
+        "Transactions and consistently ordered locks coordinate order and product updates. A failed business condition can roll back the operation."
+      ],
+      [
+        "Lost responses",
+        "When adding items, the client retains the intended change and its idempotency key. The server stores the payload association and result to recognize retries."
+      ],
+      [
+        "Revenue on receipt",
+        "Items must be ready before checkout. Cashier confirmation records the payment date used in financial reporting."
+      ]
+    ],
+    "quality": "On 24 November 2026, 345/345 frontend tests and 663/671 backend tests passed. The backend had eight assertion failures, zero errors and zero skipped tests. Six authorization cases expected HTTP 200 but received 409 at checkout; two replay cases failed before reaching their replay assertions. The ready-items rule may be related; the root cause remains unconfirmed. Build, type checking and lint passed. Browser fixtures passed responsiveness and routing checks; accessibility failed during DOM evaluation and the dashboard failed a Tokyo time-zone date assertion.",
+    "images": [
+      "Digital menu with the first pizzas on offer.",
+      "Manager overview of sales, tables and kitchen activity.",
+      "Product grid used to maintain the menu.",
+      "Mobile pizza details with price and ingredients.",
+      "A pizza and a drink split across two preparation queues.",
+      "A table order awaiting payment confirmation at checkout.",
+      "A table order with items sent to the kitchen."
+    ],
+    "videos": [
+      "Customers inspect a product before adding it to their selection. The table interface distinguishes a local selection from items being prepared.",
+      "Customers inspect a product before adding it to their selection.",
+      "Kitchen staff track items and update their preparation status.",
+      "Checkout reviews tabs and their amounts. All payments shown are fictitious.",
+      "Management compares indicators and the distribution of test sales. The table map shows table status and management options."
+    ]
+  }
+}

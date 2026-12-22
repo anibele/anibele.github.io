@@ -1,0 +1,107 @@
+{
+  "skip": "Skip to content",
+  "nav": "Main navigation",
+  "lang": "Language",
+  "caseLink": "View details",
+  "read": "Explore the project",
+  "back": "Back to projects",
+  "profile": {
+    "intro": "I’m from Jaguari, in the Brazilian state of Rio Grande do Sul. I now live in Santa Maria, where I study Information Systems at Universidade Franciscana. Since 2024, I’ve worked as a freelance developer building web applications and business management software.",
+    "story": "As a freelancer, I learned that developing a system starts long before the first line of code. Talking to clients about the challenges they face every day taught me to identify needs, gather requirements and turn real problems into software solutions. I also learned to balance technical decisions with each business’s priorities.",
+    "location": "Santa Maria, RS · Brazil",
+    "work": "Available for remote work",
+    "career": "Professional experience",
+    "jobs": {
+      "freelance": {
+        "title": "Full Stack Developer",
+        "org": "Freelance",
+        "period": "2024 – present",
+        "text": "I build web and desktop applications, from gathering requirements to implementation. My projects include Java and Python software for retail management, checkout integration and PDF processing."
+      },
+      "monitor": {
+        "title": "Algorithms A and B Tutor",
+        "org": "Universidade Franciscana",
+        "period": "2026",
+        "text": "As a university tutor, I helped students work through the logic behind algorithms and answered their programming questions."
+      },
+      "support": {
+        "title": "Technical Support Intern",
+        "org": "Sistemas & Informação",
+        "period": "Oct 2025 – Mar 2026",
+        "text": "I assisted customers by phone and through support tickets. I diagnosed issues, fixed errors and documented cases for the development team."
+      },
+      "success": {
+        "title": "Customer Success Intern",
+        "org": "Get Commerce",
+        "period": "Apr – Sep 2025",
+        "text": "I guided merchants through onboarding and helped them use the e-commerce platform. I reviewed store performance, suggested improvements and provided support via WhatsApp."
+      }
+    },
+    "education": "Education",
+    "degree": "Bachelor’s degree in Information Systems",
+    "expected": "Expected graduation in 2028",
+    "since": "Started in 2024",
+    "languages": {
+      "pt": "Portuguese",
+      "es": "Spanish",
+      "en": "English"
+    },
+    "native": "Native",
+    "intermediate": "Intermediate"
+  },
+  "groups": [
+    "Frontend",
+    "Backend",
+    "Data",
+    "Engineering and quality"
+  ],
+  "connect": "Connect on LinkedIn",
+  "notFound": "Page not found.",
+  "missing": "There’s no portfolio page at this address.",
+  "home": "Home",
+  "next": "Next project",
+  "switchLight": "Switch to light theme",
+  "switchDark": "Switch to dark theme",
+  "sections": [
+    "Context and contribution",
+    "Solution and architecture",
+    "Engineering decisions",
+    "Interface gallery",
+    "Verification and limitations",
+    "Video walkthroughs"
+  ],
+  "languageNote": "The videos show the interface in Portuguese.",
+  "galleryVideoOpen": "Enlarge video",
+  "galleryOpen": "Enlarge image",
+  "close": "Close",
+  "previous": "Previous",
+  "following": "Next",
+  "demo": "Isolated demo · fictional data",
+  "videoLink": "Open video",
+  "socialBody": "I lead the team developing a platform to connect animal rescuers with people looking to adopt in Santa Maria.",
+  "stage": "Documentation and requirements",
+  "projectMeta": "Professional portfolio",
+  "domains": [
+    "Databases",
+    "Software engineering",
+    "Security and quality",
+    "Tools and infrastructure",
+    "AI-assisted software development"
+  ],
+  "descriptions": [
+    "OOP · Data structures · Requirements · UML · Documentation",
+    "Role-based authorization · Transactions · Idempotency · Automated testing · Code review",
+    "Studying software engineering and using AI to support development."
+  ],
+  "homeContact": {
+    "title": "Let’s build",
+    "accent": "something together.",
+    "description": "Whether you’re looking for someone to join your team, build a project or just talk about technology, I’d love to hear from you.",
+    "send": "Send email",
+    "copy": "Copy email address",
+    "copied": "Email address copied",
+    "failed": "Please copy the email address manually.",
+    "top": "Back to top",
+    "art": "The younger face of Janus looking to the right and the signature of Gustavo Anibele."
+  }
+}

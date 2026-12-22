@@ -1,0 +1,72 @@
+{
+  "dg7": {
+    "context": "DG7 Imóveis necesitaba presentar inmuebles al público y organizar la información de cada anuncio. El proyecto conecta la búsqueda del visitante con la captación, el registro y la publicación de inmuebles.",
+    "solution": "La interfaz React consulta Supabase mediante servicios TypeScript. El visitante filtra ofertas y abre la ficha por su código público. El sistema interno relaciona personas, propietarios, archivos multimedia, negociaciones, propuestas, contratos y documentos.",
+    "decisions": [
+      [
+        "Acceso por perfil",
+        "Las políticas por fila y los permisos de objetos en PostgreSQL delimitan el acceso. El catálogo consulta proyecciones públicas y los documentos privados utilizan enlaces firmados temporales."
+      ],
+      [
+        "Una aprobación por inmueble",
+        "Un índice único parcial admite varias negociaciones abiertas y garantiza una sola negociación activa y aprobada por inmueble, incluso con accesos concurrentes."
+      ],
+      [
+        "Fotos y documentos",
+        "Las fotos se redimensionan, se convierten a WebP y reciben una marca de agua antes de la carga. La preparación y confirmación de documentos permiten gestionar envíos interrumpidos."
+      ]
+    ],
+    "quality": "En la revisión del 24/11/2026 se aprobaron la comprobación de tipos y el lint. Se identificaron 42 archivos SQL de pruebas y un guion de integración. Las pruebas de base de datos no se ejecutaron. El catálogo se observó en el sitio publicado y el área interna se examinó en el código y el SQL. No se confirmaron la revisión desplegada ni el uso operativo habitual.",
+    "images": [
+      "Inicio con búsqueda, categorías e inmuebles destacados.",
+      "Catálogo público con filtros laterales, fotografías y precios.",
+      "Ficha del inmueble con galería y condiciones de la oferta.",
+      "Tarjeta de oferta y búsqueda en el catálogo móvil.",
+      "Filtros avanzados abiertos en el móvil.",
+      "Galería y características del inmueble en una columna."
+    ],
+    "videos": [
+      "Recorrido por el catálogo público desde la búsqueda hasta las tarjetas de oferta.",
+      "Apertura y cierre de filtros en el móvil y regreso a los inmuebles."
+    ]
+  },
+  "pizzaria": {
+    "context": "Proyecto académico para una pizzería ficticia. Desarrollé el sistema alrededor de una comanda compartida: la mesa selecciona productos, la cocina prepara los artículos, la caja confirma el cobro y la gerencia supervisa la sala.",
+    "solution": "React y TypeScript proporcionan una interfaz por perfil. Axios conecta el navegador con una API REST en Java y Spring Boot. Los servicios transaccionales validan estado y existencias y guardan los pedidos con JPA y MySQL.",
+    "decisions": [
+      [
+        "Titularidad de la mesa",
+        "La API identifica la mesa mediante el vínculo persistido del usuario. La autorización se vuelve a comprobar al consultar o cambiar la comanda."
+      ],
+      [
+        "Existencias y concurrencia",
+        "Las transacciones y los bloqueos en un orden estable coordinan pedidos y productos. Si falla una condición de negocio, se puede revertir la operación."
+      ],
+      [
+        "Respuesta perdida",
+        "Al añadir artículos, el cliente conserva la intención y la clave de idempotencia. El servidor asocia el contenido y la respuesta con la operación para reconocer reintentos."
+      ],
+      [
+        "Ingresos por cobro",
+        "Los artículos deben estar listos antes de cobrar. La confirmación en caja registra la fecha de pago utilizada en los indicadores financieros."
+      ]
+    ],
+    "quality": "En la revisión del 24/11/2026 pasaron 345/345 pruebas del frontend y 663/671 del backend. El backend registró ocho fallos de aserción, cero errores y cero pruebas omitidas. Seis casos de autorización esperaban HTTP 200 y recibieron 409 al cerrar; dos casos de repetición fallaron antes de comprobar el reintento. La regla que exige artículos listos podría estar relacionada; la causa final sigue sin confirmarse. La compilación, la comprobación de tipos y el lint pasaron. En el navegador con fixtures pasaron las pruebas de adaptabilidad y rutas; la de accesibilidad falló al evaluar el DOM y el panel falló en la aserción de fecha para Tokio.",
+    "images": [
+      "Inicio del menú digital con las primeras pizzas.",
+      "Vista general de gerencia con ventas, sala y producción.",
+      "Cuadrícula de productos para gestionar el menú.",
+      "Ficha móvil de pizza con precio e ingredientes.",
+      "Una pizza y una bebida repartidas entre dos colas de preparación.",
+      "Comanda pendiente de confirmación de cobro en caja.",
+      "Comanda de la mesa con artículos enviados a cocina."
+    ],
+    "videos": [
+      "El cliente consulta la ficha antes de añadir el producto a su selección. La vista de mesa distingue la selección local de los artículos en preparación.",
+      "El cliente consulta la ficha antes de añadir el producto a su selección.",
+      "Cocina consulta los artículos y actualiza sus estados de preparación.",
+      "Caja consulta cuentas e importes. Los cobros mostrados son ficticios.",
+      "Gerencia compara indicadores y la distribución de las ventas de prueba. El mapa reúne el estado de las mesas y las opciones de administración."
+    ]
+  }
+}

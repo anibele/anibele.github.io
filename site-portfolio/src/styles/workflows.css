@@ -1,0 +1,143 @@
+.wf-launch,
+.wf-back,
+.wf-bar button {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+}
+.arch-bottom {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.arch-bottom .wf-fallback {
+  width: 100%;
+}
+.wf-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 16px;
+}
+.wf-launch {
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  padding: 6px 15px;
+  border-radius: 6px;
+  font: inherit;
+  font-weight: 600;
+  min-width: min(11rem, 100%);
+  text-decoration: none;
+}
+.wf-launch:hover,
+.wf-back:hover {
+  background: var(--surface);
+}
+.wf-dialog {
+  width: min(94vw, 900px);
+  max-height: 88dvh;
+  padding: clamp(16px, 3vw, 32px);
+  border-radius: 10px;
+  scrollbar-gutter: stable;
+  overflow: auto;
+}
+body:has(.wf-dialog[open]) {
+  overflow: hidden;
+}
+.wf-bar,
+.wf-icons {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.wf-bar button {
+  min-width: 42px;
+}
+.wf-dialog h3 {
+  font-size: clamp(1.6rem, 3vw, 2.3rem);
+  margin: 8px 0;
+}
+.wf-dialog > p,
+.wf-detail small {
+  color: var(--muted);
+}
+.wf-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 20px;
+}
+.wf-grid button {
+  display: flex;
+  flex-direction: column;
+  text-align: start;
+  gap: 8px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  line-height: 1.4;
+}
+.wf-grid button:hover,
+.wf-grid button:focus-visible {
+  border-color: var(--accent);
+  background: var(--surface);
+}
+.wf-icons {
+  width: 100%;
+  color: var(--accent);
+}
+.wf-grid strong {
+  font-size: 1.06rem;
+}
+.wf-grid small,
+.wf-tech {
+  color: var(--accent);
+  font-family: ui-monospace, monospace;
+}
+.wf-grid small {
+  margin-top: auto;
+}
+.wf-detail ol {
+  padding-inline-start: 1.6rem;
+}
+.wf-detail li {
+  margin: 14px 0;
+  padding-inline-start: 4px;
+}
+.wf-detail code {
+  display: block;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: var(--surface);
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+.wf-detail small {
+  display: block;
+}
+.wf-back {
+  margin-top: 18px;
+  color: var(--accent);
+}
+.wf-tech {
+  margin-top: 8px;
+}
+.wf-fallback summary {
+  cursor: pointer;
+}
+@media (max-width: 800px) {
+  .wf-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 540px) {
+  .wf-grid {
+    grid-template-columns: 1fr;
+  }
+  .wf-dialog {
+    max-height: 90dvh;
+  }
+}

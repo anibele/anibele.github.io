@@ -1,0 +1,51 @@
+The MIT License (MIT)
+
+Copyright (c) 2015 konpa
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+ 
+Additional Devicon artwork for the competency ecosystem:
+https://github.com/devicons/devicon/tree/master/icons
+JavaScript, C, React Router, Microsoft SQL Server, Playwright and Cloudflare.
+
+Technology network additions from Devicon v2.17.0 (MIT):
+https://github.com/devicons/devicon/tree/v2.17.0/icons
+Axios, Chart.js, CSS3, Docker, ESLint, Figma, GitHub, GitHub Actions, HTML5,
+JUnit, Maven, Node.js, npm, pandas, Portainer, Postman, Thymeleaf, Trello,
+Unified Modeling Language and Vite.
+
+Additional Devicon v2.17.0 icons (MIT): C++, C#, Linux, Bash, PowerShell, VS Code, IntelliJ IDEA, JSON, XML and Markdown.
+
+Simple Icons, CC0-1.0. Paths are stored locally using each catalogued brand color.
+https://github.com/simple-icons/simple-icons/tree/11.15.0/icons
+springboot, springsecurity, cloudflarepages, githubpages, reactquery (TanStack Query).
+https://github.com/simple-icons/simple-icons/tree/14.15.0/icons
+primereact, langchain. Brand names and marks belong to their respective owners.
+
+svg.svg — W3C SVG Logo, designed by Harvey Rayner. Unmodified standalone symbol.
+Source: https://www.w3.org/Icons/SVG/svg-logo.svg
+Usage: https://www.w3.org/2009/08/svg-logos (section 3, standalone SVG logo).
+W3C Document License option, with attribution via original embedded metadata.
+
+LinkedIn [in] Logo © LinkedIn Corporation. Official InBug-Black.png and InBug-White.png, unmodified. Used solely for the link to the member profile.
+https://brand.linkedin.com/downloads
+https://brand.linkedin.com/in-logo
+
+Architecture diagrams — Devicon (MIT, license above)
+https://github.com/devicons/devicon/blob/master/icons/hibernate/hibernate-original.svg
+https://github.com/devicons/devicon/blob/master/icons/jwt/jwt-original.svg

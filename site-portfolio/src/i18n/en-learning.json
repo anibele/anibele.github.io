@@ -1,0 +1,35 @@
+{
+  "title": "What I'm learning now",
+  "label": "Continuous learning",
+  "heading": "Software engineering",
+  "accent": "with AI",
+  "intro": "I’m studying how to use AI throughout the software development cycle, from defining requirements and making architectural decisions to writing, testing and reviewing code.",
+  "extra": "I’m also exploring how to integrate language models and intelligent agents into the applications I build.",
+  "tools": "Tools I use",
+  "pause": "Pause learning animations",
+  "resume": "Resume learning animations",
+  "editor": {
+    "demo": "Simulation",
+    "agent": "AI agent",
+    "prompt": "Prevent users from closing an empty tab.",
+    "states": [
+      "Receiving instructions",
+      "Analyzing context",
+      "Applying changes",
+      "Running tests",
+      "3 tests passed",
+      "Awaiting review",
+      "Change approved"
+    ],
+    "checks": ["Empty tab", "Payment pending", "Paid in full"]
+  },
+  "inProgress": "In progress",
+  "courses": {
+    "dev": [
+      "Foundations and agents",
+      "Automation and quality",
+      "Context and orchestration",
+      "Autonomous development"
+    ]
+  }
+}

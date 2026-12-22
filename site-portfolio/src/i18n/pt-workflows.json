@@ -1,0 +1,74 @@
+{
+  "open": "Explorar fluxos",
+  "title": "Fluxos operacionais",
+  "intro": "Selecione um processo para consultar suas regras e operações.",
+  "next": "Próximo fluxo",
+  "back": "Voltar aos processos",
+  "evidence": {
+    "order": "Fluxo documentado no backend e no frontend. O ciclo de atendimento foi demonstrado em ambiente isolado.",
+    "catalog": "Catálogo e ficha observados no site público. Os detalhes de implementação vêm do código e do SQL."
+  },
+  "cards": {
+    "menu": [
+      "Cardápio e abertura",
+      "Consultar a mesa antes de abrir a comanda.",
+      "Após uma resposta incerta, a interface consulta a comanda antes de tentar abri-la novamente."
+    ],
+    "items": [
+      "Adição de itens",
+      "Enviar a seleção e recuperar uma adição incerta pela chave de idempotência.",
+      "A repetição com a mesma chave e o mesmo conteúdo recupera o resultado anterior. Conteúdo incompatível gera conflito."
+    ],
+    "stock": [
+      "Concorrência e estoque",
+      "Coordenar alterações simultâneas na comanda e no estoque.",
+      "A ordem de bloqueio começa pela mesa, segue pelo pedido ou item e alcança os produtos por ID crescente."
+    ],
+    "kitchen": [
+      "Operação da cozinha",
+      "Da fila de preparo à atualização de cada item.",
+      "Uma comanda encerrada bloqueia novas transições de preparo."
+    ],
+    "payment": [
+      "Pagamento e encerramento",
+      "Separar a solicitação da mesa da confirmação do recebimento.",
+      "O pedido só entra na receita recebida após a confirmação."
+    ],
+    "management": [
+      "Gestão e indicadores",
+      "Consultar os indicadores apurados no servidor.",
+      "A apuração usa a data de recebimento em UTC e o dia comercial de São Paulo."
+    ],
+    "catalog": [
+      "Catálogo público",
+      "Buscar imóveis publicados por critérios e página.",
+      "O catálogo consulta uma projeção pública dos imóveis disponibilizados para publicação."
+    ],
+    "listing": [
+      "Detalhes do imóvel",
+      "Reunir dados públicos do anúncio e referências de imagens.",
+      "O código público do anúncio vincula a consulta da ficha às mídias do imóvel."
+    ],
+    "auth": [
+      "Autenticação",
+      "Identificar a pessoa que solicita acesso interno.",
+      "A sessão identifica a pessoa; o acesso interno também exige vínculo e perfil ativos."
+    ],
+    "access": [
+      "Controle de acesso",
+      "Relacionar o perfil autenticado às permissões do recurso.",
+      "As proteções de rota orientam a navegação; o banco verifica permissões e políticas da operação."
+    ],
+    "property": [
+      "Gestão de imóveis",
+      "Consultar e manter registros conforme as permissões da equipe.",
+      "O modelo relaciona imóvel, proprietário, negócio e características por registros vinculados."
+    ],
+    "media": [
+      "Gerenciamento de mídias",
+      "Preparar fotos e controlar o acesso aos arquivos.",
+      "O frontend prepara fotos em WebP com marca d’água. Fotos públicas e documentos privados seguem regras de acesso distintas."
+    ]
+  },
+  "decision": "Decisão técnica"
+}

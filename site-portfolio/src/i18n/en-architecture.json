@@ -1,0 +1,54 @@
+{
+  "title": "Inside the projects",
+  "intro": "Follow an operation from the interface to the data. Each step highlights a connection between layers.",
+  "notice": "Illustrative demonstration",
+  "local": "No real operations are executed.",
+  "label": "Architecture",
+  "transcript": "Read all flows",
+  "play": "Play",
+  "pause": "Pause",
+  "restart": "Restart",
+  "back": "Previous step",
+  "next": "Next step",
+  "order": "Order service",
+  "catalog": "Public catalogue",
+  "admin": "Administration",
+  "views": "Table · Kitchen · Till · Manager",
+  "site": "Public site · Administration",
+  "host": "Frontend hosted on Cloudflare Pages",
+  "adminNote": "This flow is documented in code and SQL. The review did not include authenticated browsing.",
+  "layers": "Application layers",
+  "identity": "Identity and session",
+  "files": "Photos and documents",
+  "visitor": "Visitor · Public catalogue",
+  "staff": "Authenticated team · Administration",
+  "transactions": "Transactions · Pessimistic locks",
+  "steps": {
+    "order": [
+      "The table checks the menu and its current order. Opening an order requires an active, available table.",
+      "Axios sends the selection. The controller passes the quantities to the service.",
+      "The service checks stock and quantities in a transaction with pessimistic locks. An optional idempotency key is scoped to the user and order.",
+      "The kitchen view requests queued items through the same API.",
+      "The kitchen reports a preparation update. The service validates each item’s transition.",
+      "The table requests payment once all items are ready.",
+      "The cashier or manager confirms receipt. The service records the payment method and time.",
+      "The API returns server-calculated indicators based on confirmed receipts to the manager."
+    ],
+    "catalog": [
+      "The visitor selects filters in the public interface.",
+      "The service prepares the filters and pagination for the query.",
+      "The frontend calls the public catalogue function through Supabase.",
+      "PostgreSQL applies the filters and returns the requested page of records.",
+      "The catalogue displays published listings.",
+      "The listing reads public views and resolves Storage image paths."
+    ],
+    "admin": [
+      "The administrative interface requests authentication.",
+      "Auth identifies the user and returns the session to the application.",
+      "The application requests the profile linked to the authenticated identity.",
+      "The database evaluates permissions and row policies for the resource and operation.",
+      "An authorized operation can read or persist data.",
+      "The frontend sends files to Storage. Access depends on the bucket and object-specific policies."
+    ]
+  }
+}

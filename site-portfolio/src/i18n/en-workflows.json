@@ -1,0 +1,74 @@
+{
+  "open": "Explore workflows",
+  "title": "Operational workflows",
+  "intro": "Choose a process to inspect its rules and operations.",
+  "next": "Next workflow",
+  "back": "Back to processes",
+  "evidence": {
+    "order": "Documented in the backend and frontend. The order lifecycle was demonstrated in an isolated environment.",
+    "catalog": "The catalogue and listing were observed on the public site. Implementation details come from code and SQL."
+  },
+  "cards": {
+    "menu": [
+      "Menu and order opening",
+      "Check the table before opening an order.",
+      "After an uncertain response, the interface checks for an open order before trying again."
+    ],
+    "items": [
+      "Adding items",
+      "Submit the selection and recover an uncertain addition with its idempotency key.",
+      "Repeating the same key and payload recovers the earlier result. A conflicting payload is rejected."
+    ],
+    "stock": [
+      "Concurrency and stock",
+      "Coordinate concurrent updates to orders and inventory.",
+      "Locks are acquired on the table, then the order or item, then products in ascending ID order."
+    ],
+    "kitchen": [
+      "Kitchen operations",
+      "Follow each item from the kitchen queue through preparation.",
+      "A closed order prevents further preparation transitions."
+    ],
+    "payment": [
+      "Payment and closure",
+      "Separate the table’s request from confirmation of receipt.",
+      "Revenue includes the order only after receipt is confirmed."
+    ],
+    "management": [
+      "Management and reporting",
+      "Read operational indicators calculated on the server.",
+      "Reports use the UTC receipt time and the São Paulo business day."
+    ],
+    "catalog": [
+      "Public catalogue",
+      "Find published listings by filter and page.",
+      "The public catalogue reads properties made available for publication."
+    ],
+    "listing": [
+      "Listing details",
+      "Combine public listing data with image references.",
+      "The public listing code connects the detail query to the property’s media."
+    ],
+    "auth": [
+      "Authentication",
+      "Identify the person requesting internal access.",
+      "The session identifies the user. Internal access also requires an active link and profile."
+    ],
+    "access": [
+      "Access control",
+      "Match the authenticated profile to resource permissions.",
+      "Route guards guide navigation. The database checks the permissions and policies for each operation."
+    ],
+    "property": [
+      "Property management",
+      "Read and maintain records within the team’s permissions.",
+      "Linked records relate properties to owners, transactions and features."
+    ],
+    "media": [
+      "Media management",
+      "Prepare listing photos and control access to files.",
+      "The frontend prepares watermarked WebP photos. Public photos and private documents have distinct access rules."
+    ]
+  },
+  "decision": "Engineering decision"
+}

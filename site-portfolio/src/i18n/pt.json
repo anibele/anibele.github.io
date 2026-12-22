@@ -1,0 +1,308 @@
+{
+  "janus": {
+    "identity": "Gustavo Anibele · Desenvolvedor Full Stack",
+    "greeting": "Por trás do código,",
+    "caption": "Jano (Janus), deus romano das passagens e dos novos começos. Suas duas faces representam, aqui, o encontro entre os fundamentos do software e o futuro com IA.",
+    "quote": "“Devemos aprender com o passado para tirar proveito do presente e viver melhor no futuro.”",
+    "author": "-William Wordsworth",
+    "reflection": "Eu acredito que o futuro do desenvolvimento de sistemas está na união entre os fundamentos da engenharia de software e as novas possibilidades da inteligência artificial. É a partir do conhecimento em lógica, arquitetura, segurança digital e boas práticas que busco utilizar essas tecnologias com excelência e construir produtos cada vez melhores.",
+    "welcome": "Boas-vindas ao meu portfólio. Sinta-se em casa!",
+    "projects": "Conhecer meus projetos",
+    "contact": "Entre em contato",
+    "alt": "Escultura de Jano com um rosto idoso e um jovem, onde surgem conexões digitais."
+  },
+  "navWork": "Projetos",
+  "navAbout": "Sobre",
+  "navContact": "Contato",
+  "role": "Desenvolvedor\nFull Stack.",
+  "intro": "Desenvolvo aplicações web e sistemas de gestão para necessidades reais. Freelancer desde 2024 e estudante de Sistemas de Informação.",
+  "cta": "Conhecer meus projetos",
+  "workLabel": "01 / TRABALHOS SELECIONADOS",
+  "workTitle": "Projetos selecionados",
+  "study": {
+    "nav": [
+      "Visão geral",
+      "Funcionalidades",
+      "Demonstrações",
+      "Engenharia",
+      "Qualidade"
+    ],
+    "features": {
+      "dg7": "A busca combina filtros e paginação para explorar os imóveis publicados. Cada ficha reúne fotos, características e condições da oferta. No celular, o visitante abre os filtros e retorna à lista.",
+      "pizzaria": "A mesa escolhe os produtos e acompanha a comanda. Na cozinha, os itens aparecem nas filas de preparo. O caixa confere a comanda e confirma o recebimento depois que os itens ficam prontos. A gerência mantém o cardápio e consulta os indicadores."
+    },
+    "environment": {
+      "dg7": "Checkout local e catálogo público publicado",
+      "pizzaria": "Cópias isoladas do frontend e backend, com ensaios em MySQL local"
+    }
+  },
+  "showMedia": {
+    "scrollBack": "Rolar miniaturas para trás",
+    "scrollForward": "Rolar miniaturas para frente",
+    "watch": "Demonstração",
+    "preview": "Prévia",
+    "play": "Reproduzir prévia",
+    "pause": "Pausar prévia",
+    "photos": {
+      "dg7": [
+        "Catálogo",
+        "Filtros",
+        "Ficha",
+        "No celular"
+      ],
+      "pizzaria": [
+        "Cardápio",
+        "Comanda",
+        "Cozinha",
+        "Caixa",
+        "Gerência",
+        "No celular"
+      ]
+    },
+    "films": {
+      "dg7": [
+        "Navegação no catálogo",
+        "Filtros no celular"
+      ],
+      "pizzaria": [
+        "Mesa · Tablet",
+        "Mesa · Desktop",
+        "Cozinha",
+        "Caixa",
+        "Gerência"
+      ]
+    }
+  },
+  "complementary": {
+    "privateTitle": "Outros trabalhos profissionais",
+    "privateBody": "Desenvolvo aplicações locais em Java ou Python para gestão de lojas, integração de operações de caixa e automação de documentos PDF.",
+    "subtitle": "Site institucional de fisioterapia"
+  },
+  "showcase": {
+    "updatesSoon": "Mais atualizações em breve",
+    "detailsSoon": "Mais detalhes em breve",
+    "contribution": "Minha contribuição",
+    "dg7": {
+      "description": "Catálogo público e gestão comercial em uma plataforma imobiliária.",
+      "role": "Atuei no desenvolvimento full stack, conectando a pesquisa pública de imóveis às informações mantidas pela equipe.",
+      "features": [
+        "Busca por filtros e fichas de imóveis",
+        "Cadastro de imóveis e tratamento de fotos",
+        "Permissões por perfil no banco de dados"
+      ],
+      "caption": "Catálogo publicado. A gestão interna está documentada no código e no SQL."
+    },
+    "pizzaria": {
+      "description": "Sistema acadêmico de atendimento e gestão para uma pizzaria fictícia.",
+      "role": "Trabalhei na integração das interfaces com a API e nas regras que mantêm pedidos e estoque consistentes.",
+      "features": [
+        "Cardápio digital e comanda da mesa",
+        "Fila da cozinha e estados de preparo",
+        "Recebimentos no caixa e indicadores gerenciais"
+      ],
+      "caption": "Cardápio digital na visão da mesa."
+    },
+    "adogte": "Lidero a equipe e o planejamento de uma plataforma de adoção responsável de animais. O projeto está em fase de requisitos e documentação, sem código implementado.",
+    "gabriel": "Desenvolvimento de um site responsivo para apresentar o fisioterapeuta e seus serviços."
+  },
+  "commercial": "COMERCIAL · PUBLICADO",
+  "academic": "ACADÊMICO · CONCLUÍDO",
+  "dg": "Plataforma imobiliária com catálogo público e gestão comercial. React, TypeScript e Supabase.",
+  "pizza": "Sistema integrado de atendimento, pedidos, cozinha, caixa e gestão. Java, Spring Boot, React e MySQL.",
+  "visit": "Visitar site",
+  "social": "PROJETO SOCIAL",
+  "ongoing": "Em desenvolvimento",
+  "adogte": "Liderança e planejamento de uma plataforma de adoção responsável de animais. MVP previsto para março de 2027.",
+  "landing": "Gabriel Conterato · Fisioterapia",
+  "landingDesc": "Site institucional para apresentação profissional e divulgação de serviços.",
+  "aboutLabel": "04 / SOBRE MIM",
+  "skills": "Competências",
+  "languages": "Idiomas",
+  "contactLabel": "06 / CONTATO",
+  "contactTitle": "Vamos conversar?",
+  "contactDesc": "Aberto a oportunidades remotas em desenvolvimento e projetos freelance.",
+  "theme": "Alternar tema",
+  "dgAlt": "Captura real do catálogo de imóveis DG7",
+  "pizzaAlt": "Captura real do cardápio Pizzaria Mauá",
+  "pizzaEngineering": {
+    "labels": {
+      "simulation": "Simulação técnica local",
+      "back": "Voltar às decisões",
+      "next": "Próxima decisão",
+      "explore": "Explorar cenário",
+      "account": "Conta vinculada à mesa",
+      "hypothetical": "Sem proteção (hipótese)",
+      "keyed": "Com a mesma chave",
+      "items": "Itens",
+      "solution": "Solução no sistema",
+      "state": "Estado do item"
+    },
+    "layers": [
+      "Interfaces operacionais",
+      "Comunicação",
+      "Segurança",
+      "Camadas",
+      "Persistência"
+    ],
+    "cards": {
+      "replay": [
+        "Idempotência",
+        "E se a resposta se perder depois de enviar um item?",
+        "Envie a mesma adição duas vezes, com estoque suficiente. Compare as quantidades registradas.",
+        "A chave é vinculada ao usuário, ao pedido e ao conteúdo. Repetir a mesma intenção recupera a resposta salva na transação. Sem chave, o caminho legado não oferece essa garantia."
+      ],
+      "contention": [
+        "Concorrência",
+        "Dois pedidos disputam a última unidade.",
+        "Inicie a disputa e libere o bloqueio para observar a segunda leitura do estoque.",
+        "O serviço coordena as gravações com bloqueios pessimistas. A segunda operação reavalia o estoque após a primeira confirmação. A ordem de chegada ao bloqueio pode variar."
+      ],
+      "access": [
+        "Autorização por recurso",
+        "Uma conta da mesa pode consultar outra comanda?",
+        "Escolha a conta de uma mesa e tente consultar o pedido da mesa A ou B.",
+        "O serviço verifica o vínculo persistido entre o usuário autenticado e a mesa do pedido. A permissão de navegar na interface é insuficiente para autorizar a consulta."
+      ],
+      "transaction": [
+        "Transações e integridade",
+        "O que acontece se a inclusão falhar após alterar o estoque?",
+        "Parta de uma unidade disponível e uma comanda vazia. Prepare a inclusão e escolha confirmar ou provocar uma falha intermediária.",
+        "A inclusão no pedido e a baixa de estoque compartilham uma transação. Uma falha que provoca rollback desfaz o conjunto de alterações."
+      ],
+      "preparation": [
+        "Estados dos itens",
+        "A cozinha pode desfazer uma conclusão?",
+        "Escolha o próximo estado de um item pendente em uma comanda aberta. Experimente também repetir ou retroceder.",
+        "O serviço aceita a conclusão direta ou após entrar em preparo. Repetir o estado é inofensivo em pedido aberto. Pedidos encerrados bloqueiam alterações, inclusive repetições."
+      ],
+      "checkout": [
+        "Encerramento da comanda",
+        "Pedir a conta já registra o recebimento?",
+        "Há um pedido aberto, um item pendente e uma forma de pagamento válida. Experimente solicitar e confirmar em momentos diferentes.",
+        "Todos os itens precisam estar prontos. A solicitação mantém a mesa ocupada. Só o caixa ou gerente confirma o recebimento, registra a data e libera a mesa. Não há operação bancária."
+      ]
+    },
+    "actions": {
+      "send": "Enviar um item",
+      "reserve": "Disputar a unidade",
+      "release": "Confirmar e liberar",
+      "tableA": "Consultar mesa A",
+      "tableB": "Consultar mesa B",
+      "stage": "Preparar inclusão",
+      "commit": "Confirmar transação",
+      "fail": "Simular falha",
+      "pending": "Pendente",
+      "cooking": "Em preparo",
+      "ready": "Pronto",
+      "finish": "Concluir o item",
+      "request": "Mesa: solicitar pagamento",
+      "receive": "Caixa: confirmar recebimento"
+    },
+    "results": {
+      "first": "Primeira adição registrada nos dois cenários.",
+      "repeat": "Repetição reconhecida pela chave. Apenas o cenário hipotético duplica o item.",
+      "locked": "Um pedido obteve o bloqueio. O outro aguarda; a unidade ainda não foi confirmada.",
+      "sold": "Uma inclusão confirmada. O segundo pedido encontra estoque zero. Nenhum vencedor foi predefinido.",
+      "allowed": "Consulta permitida: a mesa pertence à conta selecionada.",
+      "denied": "Consulta recusada: o vínculo aponta para outra mesa.",
+      "staged": "Alterações provisórias: estoque 1 → 0 e itens 0 → 1. Ainda sem confirmação.",
+      "committed": "Confirmação: estoque 0 e um item na comanda.",
+      "rolledBack": "Reversão: estoque 1 e comanda vazia.",
+      "unchanged": "Estado repetido. O item permanece como estava.",
+      "invalid": "Transição recusada. O estado foi preservado.",
+      "updated": "Transição aceita.",
+      "itemReady": "Item pronto. A comanda continua aberta.",
+      "waiting": "Aguardando pagamento. A mesa permanece ocupada.",
+      "cannotRequest": "Solicitação recusada: exige pedido aberto e itens prontos.",
+      "paid": "Recebimento registrado e mesa liberada.",
+      "cannotReceive": "Recebimento recusado: a comanda precisa estar aguardando pagamento."
+    }
+  },
+  "pizzaClosing": {"title": "Conheça outros projetos", "contact": "Entrar em contato", "home": "Voltar à página inicial", "email": "E-mail"},
+  "dg7Study": {
+    "mobile": "Celular",
+    "note": "As gravações mostram a navegação por imóveis, captações, contratos e administração. O código e o SQL documentam as permissões. A frequência de uso pela equipe não foi verificada.",
+    "context": "Projeto comercial de desenvolvimento full stack para uma equipe pequena, com catálogo público e gestão interna de imóveis, captações, contratos e mídias."
+  },
+  "pizzaMedia": {
+    "intro": "Explore como Mesa, Cozinha, Caixa e Gerência acompanham os pedidos.",
+    "previousFeature": "Funcionalidade anterior",
+    "nextFeature": "Próxima funcionalidade",
+    "library": {"title": "Demonstrações do sistema", "intro": "Acompanhe a experiência da mesa no tablet e no computador e veja como cozinha, caixa e gerência trabalham com os pedidos.", "tablet": "Tablet emulado", "desktop": "Computador"},
+    "explore": {
+      "headings": [
+        "Da escolha ao pedido",
+        "Do pedido ao preparo",
+        "Do consumo ao recebimento",
+        "Uma visão de toda a operação"
+      ],
+      "introductions": [
+        "À mesa, o cliente consulta o cardápio, acompanha a comanda e solicita o pagamento.",
+        "No monitor da cozinha, cada item recebido tem seu próprio tempo de preparo.",
+        "O caixa confere o consumo por mesa e consulta os recebimentos já registrados.",
+        "A gerência acompanha o salão e cruza a leitura das vendas com a manutenção do catálogo."
+      ],
+      "walkthrough": [
+        "O cliente abre a ficha no tablet para conferir ingredientes e preço antes de escolher a quantidade. A seleção fica no navegador até o envio, dando espaço para rever o pedido.",
+        "A comanda permite distinguir o que ainda pode ser ajustado no carrinho do que já foi enviado para preparo. A mesa acompanha os itens que a cozinha recebeu.",
+        "Com os itens prontos, a mesa pode pedir o encerramento da conta. O recorte em desktop mostra a solicitação que deixa a comanda aguardando recebimento.",
+        "A fila distribui os itens por tempo estimado de preparo. A equipe consulta o pedido e atualiza cada item à medida que fica pronto, mesmo quando outros itens da mesa continuam na fila.",
+        "O arquivo do caixa permite conferir comandas finalizadas e valores recebidos por dia. O recorte mostra a consulta ao histórico com dados de teste.",
+        "O painel combina indicadores e gráficos para que a gerência compare a distribuição das vendas no período. Os valores exibidos pertencem à sessão de teste.",
+        "A grade dá acesso à ficha de cada produto. No formulário, a equipe pode revisar preço, categoria, estoque e disponibilidade para manter o cardápio da mesa atualizado.",
+        "O mapa reúne as mesas e suas situações operacionais. A equipe pode identificar uma mesa e consultar suas opções de administração sem percorrer as comandas individualmente."
+      ],
+      "documented": [
+        "No envio, a API valida quantidades inteiras e positivas, disponibilidade e estoque.",
+        "Pedido e estoque são atualizados na mesma transação. Quando informada, a chave de idempotência permite reconhecer uma repetição do envio.",
+        "A confirmação posterior cabe ao caixa ou à gerência. Solicitar o pagamento e registrar o recebimento são operações distintas.",
+        "Concluir um item preserva a comanda aberta. Pedidos encerrados bloqueiam novas transições de preparo.",
+        "A confirmação do recebimento registra a data do pagamento. É esse registro que situa a venda no histórico financeiro.",
+        "A receita considera pedidos finalizados e a data de confirmação, com o dia de negócio definido pelo fuso de São Paulo.",
+        "A disponibilidade no catálogo orienta a escolha do cliente. A API volta a validar o estoque na inclusão do item no pedido.",
+        "A abertura de uma comanda exige mesa ativa e livre. Desativar uma mesa preserva seu histórico; a exclusão é bloqueada quando há registros dependentes."
+      ],
+      "ruleLabel": "Regra documentada"
+    },
+    "roleTopics": ["Desenvolvimento full stack", "Integração das interfaces", "Consistência dos dados", "Regras de negócio"],
+    "rooms": [
+      "Mesa",
+      "Cozinha",
+      "Caixa",
+      "Gerência"
+    ],
+    "captions": [
+      "Cardápio e ficha de produto no layout de tablet emulado.",
+      "Itens recebidos nas filas de preparo.",
+      "Consulta da comanda e do valor a receber.",
+      "Indicadores e gráficos com dados de teste."
+    ],
+    "operations": [
+      "Seleção no cardápio",
+      "Itens na comanda",
+      "Solicitação de pagamento",
+      "Estados de preparo",
+      "Histórico de recebimentos",
+      "Indicadores e gráficos",
+      "Manutenção do cardápio",
+      "Mapa de mesas"
+    ],
+    "descriptions": [
+      "A ficha apresenta o produto antes de incluí-lo na seleção.",
+      "A interface da mesa distingue a seleção local dos itens em preparo.",
+      "No desktop, os itens prontos permitem solicitar o pagamento. O caixa confirma o recebimento em outra operação.",
+      "A cozinha acompanha os itens e atualiza seu estado nas filas.",
+      "O caixa consulta registros e valores de comandas. Os recebimentos são fictícios.",
+      "A gerência compara indicadores e a distribuição das vendas de teste.",
+      "O formulário e a grade de produtos mostram a manutenção do catálogo.",
+      "O painel reúne a situação das mesas e as opções de administração."
+    ],
+    "note": "Sessões complementares com dados fictícios. A mesa usa o layout de tablet emulado; cozinha, caixa e gerência aparecem em desktop.",
+    "rules": [
+      "A seleção só passa a integrar o pedido após a confirmação da API. Na implementação documentada, estoque e itens são atualizados na mesma transação.",
+      "O preparo é controlado por item. Concluir um item não encerra a comanda.",
+      "A solicitação parte da mesa. A confirmação do recebimento cabe ao caixa ou à gerência, sem processamento bancário.",
+      "Os indicadores usam a data de confirmação do pagamento. Os valores desta demonstração são fictícios."
+    ]
+  }
+}

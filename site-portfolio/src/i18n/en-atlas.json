@@ -1,0 +1,266 @@
+{
+  "title": "Competency atlas",
+  "wheelSkills": [
+    ["Full Stack", "Frontend and UX", "Backend and APIs", "Automation"],
+    ["Requirements", "Architecture", "Data Modeling", "Security", "Testing and Quality"],
+    ["Algorithms and Logic", "Paradigms", "Systems and Networks", "Mathematical Reasoning"],
+    ["AI-Assisted Development", "Experimentation", "AI and Data"],
+    ["Process Modeling", "Agile Management", "Decision Support", "Financial Foundations"],
+    [
+      "Leadership and Collaboration",
+      "Communication and Teaching",
+      "Critical Thinking",
+      "Responsibility"
+    ]
+  ],
+  "nodes": ["Software", "Engineering", "Computing", "AI & innovation", "Business", "People"],
+  "detailLabels": ["Foundations", "In practice", "Evidence"],
+  "directions": ["Previous pillar", "Next pillar"],
+  "techTitle": "Technology ecosystem",
+  "ecosystem": {
+    "intro": "From planning to continuous software improvement.",
+    "cycle": "Software development cycle",
+    "phases": {
+      "plan": "Plan",
+      "design": "Design",
+      "develop": "Develop",
+      "integrate": "Integrate & validate",
+      "deliver": "Deliver",
+      "operate": "Operate and improve"
+    },
+    "pause": "Pause cycle animation",
+    "resume": "Resume cycle animation",
+    "expand": "View full technology list",
+    "collapse": "Collapse technology list",
+    "groups": {
+      "languages": "Programming languages",
+      "frontend": "Frontend development",
+      "backend": "Backend and desktop applications",
+      "databases": "Databases and tools",
+      "automation": "Automation, data and artificial intelligence",
+      "infrastructure": "Infrastructure and development tools",
+      "quality": "Quality and testing",
+      "design": "Design, engineering and productivity",
+      "formats": "Formats and documentation"
+    }
+  },
+  "training": "Further education",
+  "trainingCopy": {
+    "category": "Agile project management",
+    "scrum": "Scrum Master & Agile Project Management: Complete Course + Practice",
+    "intro": "I studied how Scrum teams plan work in short cycles, review what they deliver and improve how they work together.",
+    "finance": "Finance and business acumen",
+    "education": "Financial Education",
+    "math": "Financial Mathematics",
+    "currency": "Working with Monetary Values",
+    "financeIntro": "Budgeting, interest, discounts and currency conversion."
+  },
+  "map": "Competency map",
+  "explore": "Explore pillar",
+  "pillars": [
+    {
+      "title": "Software development",
+      "intro": "Building applications that connect user tasks, business rules and persistent data. Follow an operation from its interface to the service that completes it.",
+      "skills": [
+        {
+          "name": "Full-stack development",
+          "description": "Connect interfaces, services and storage so an operation works end to end.",
+          "foundations": "Layer boundaries, HTTP contracts, validation and persistence.",
+          "practice": "Trace a request from the form to the database and test what happens when input is incomplete.",
+          "evidence": "Commercial and academic applications."
+        },
+        {
+          "name": "Web interfaces and user experience",
+          "description": "Make tasks easy to follow and give users clear feedback across screen sizes.",
+          "foundations": "Components, forms, responsive layout, keyboard access and visual hierarchy.",
+          "practice": "Check focus order, error recovery and readability at narrow widths.",
+          "evidence": "Commercial websites and portfolio work. Mobile computing also appears in the curriculum."
+        },
+        {
+          "name": "Backend, APIs and integration",
+          "description": "Build services that enforce business rules and return predictable results.",
+          "foundations": "REST contracts, input validation, errors and module responsibilities.",
+          "practice": "Specify a request and test how its consumers handle a rejected operation.",
+          "evidence": "Academic Java services and commercial integration with managed data services."
+        },
+        {
+          "name": "Automation and information processing",
+          "description": "Turn repetitive work into routines whose inputs, rules and outputs can be checked.",
+          "foundations": "Scripts, data transformation, classification and traceability.",
+          "practice": "Separate extraction from processing and check missing values against reference examples.",
+          "evidence": "Spreadsheet automation is documented. PDF processing is reported in freelance work."
+        }
+      ]
+    },
+    {
+      "title": "Engineering and architecture",
+      "intro": "Engineering connects requirements with decisions about structure, integrity, access and the checks that support a release.",
+      "skills": [
+        {
+          "name": "Requirements engineering",
+          "description": "Translate needs into expected behaviour that a team can discuss and verify.",
+          "foundations": "Scope, domain modelling, exceptions and acceptance criteria.",
+          "practice": "Identify actors and link representative scenarios to a test or demonstration.",
+          "evidence": "Commercial and academic requirements work."
+        },
+        {
+          "name": "Software architecture and design",
+          "description": "Choose module boundaries that let a system change without obscuring responsibilities.",
+          "foundations": "Layers, dependencies, modularity and decision records.",
+          "practice": "Compare two structures and record the constraint that makes one appropriate.",
+          "evidence": "Commercial and academic systems."
+        },
+        {
+          "name": "Data modelling and integrity",
+          "description": "Represent entities and relationships so records retain their meaning across operations.",
+          "foundations": "Keys, constraints, indexes, transactions, concurrency and idempotency.",
+          "practice": "Test repeated submissions and concurrent changes against a domain rule.",
+          "evidence": "Relational data in commercial and academic applications."
+        },
+        {
+          "name": "Applied system security",
+          "description": "Define which identities may read data or carry out an operation.",
+          "foundations": "Authentication, resource-level permissions, least privilege and privacy.",
+          "practice": "Enforce the rule where the data is accessed and check denied cases.",
+          "evidence": "Scoped access controls in commercial and academic systems."
+        },
+        {
+          "name": "Quality, testing and delivery",
+          "description": "Derive checks from expected behaviour and make regressions reproducible.",
+          "foundations": "Automated tests, acceptance criteria, version control, builds and environments.",
+          "practice": "Isolate a failing case and record the environment and scope of the result.",
+          "evidence": "Academic testing and portfolio verification. Institutional deployment for Adogte is planned."
+        }
+      ]
+    },
+    {
+      "title": "Computing foundations",
+      "intro": "Logic, mathematics and systems concepts help explain how programs behave and guide the choice between competing solutions.",
+      "skills": [
+        {
+          "name": "Algorithms, data structures and logic",
+          "description": "Break a problem into verifiable operations and choose a suitable representation.",
+          "foundations": "Search, sorting, complexity, discrete mathematics and formal languages.",
+          "practice": "Compare data structures using boundary cases and the expected input size.",
+          "evidence": "Exercises and reported teaching. Formal languages are a curricular topic."
+        },
+        {
+          "name": "Programming paradigms and modelling",
+          "description": "Group behaviour into abstractions that can be explained and changed.",
+          "foundations": "Procedural and object-oriented programming, encapsulation and responsibilities.",
+          "practice": "Compare a procedural decomposition with an object model of the same task.",
+          "evidence": "Programming exercises and academic systems."
+        },
+        {
+          "name": "Systems, networks and concurrency",
+          "description": "Reason about how programs share memory, processing time and communication channels.",
+          "foundations": "Operating systems, threads, networks and distributed systems.",
+          "practice": "Trace whether a failure originates in execution, shared state or communication.",
+          "evidence": "Academic concurrency exercises. IoT and network management are curricular topics."
+        },
+        {
+          "name": "Mathematical reasoning and investigation",
+          "description": "State assumptions and interpret results in the context that produced them.",
+          "foundations": "Calculus, discrete maths, scientific method and simulation.",
+          "practice": "Compare scenarios with consistent units, denominators and evaluation criteria.",
+          "evidence": "Academic simulation. Statistical topics are inferred from the curriculum."
+        }
+      ]
+    },
+    {
+      "title": "Artificial intelligence and innovation",
+      "intro": "Use AI to support engineering decisions through clear context and human review. Evaluate new ideas against explicit criteria.",
+      "skills": [
+        {
+          "name": "AI-assisted development",
+          "description": "Use assistants to explore alternatives, review changes and prepare tests and documentation.",
+          "foundations": "Scope, acceptance criteria, source checking and human oversight.",
+          "practice": "Review generated changes against the requirements and reproduce the result.",
+          "evidence": "Reported use and a documented engineering workflow."
+        },
+        {
+          "name": "Experimentation and innovation",
+          "description": "Test a hypothesis before investing in an implementation.",
+          "foundations": "Prototyping, creativity, value hypotheses and technical feasibility.",
+          "practice": "Choose the smallest scenario that will distinguish between alternatives.",
+          "evidence": "Academic and commercial planning documents."
+        },
+        {
+          "name": "AI, data and applications in the curriculum",
+          "description": "Frame a problem in terms of available data, a method and a criterion for success.",
+          "foundations": "Artificial intelligence, data science and intelligent health technologies.",
+          "practice": "Examine data quality and the limits of a proposed method.",
+          "evidence": "Curricular topics. Quantitative analysis also appears in academic work."
+        }
+      ]
+    },
+    {
+      "title": "Management and business insight",
+      "intro": "Processes, priorities, costs and indicators connect software decisions to the work of an organisation.",
+      "skills": [
+        {
+          "name": "Business analysis and process modelling",
+          "description": "Map how people and systems participate in an operation and where work changes hands.",
+          "foundations": "BPMN, current and proposed processes, roles and exceptions.",
+          "practice": "Trace a handoff, validate it with stakeholders and identify an observable improvement.",
+          "evidence": "Documented academic modelling and reported retail support."
+        },
+        {
+          "name": "Agile management and project planning",
+          "description": "Organise delivery around goals, priorities and completion criteria that the team can revisit.",
+          "foundations": "MVP scope, workflow, collaboration, Scrum studies and continuous improvement.",
+          "practice": "Break down a delivery, identify dependencies and record blockers.",
+          "evidence": "Udemy course completion. Kanban and selected XP practices are documented in Adogte."
+        },
+        {
+          "name": "Decision support and operational improvement",
+          "description": "Use scenarios and indicators to discuss time, capacity and priorities.",
+          "foundations": "Simulation, optimisation, performance indicators and IT alignment.",
+          "practice": "Define the unit and assumptions before comparing alternatives.",
+          "evidence": "Academic simulation and application indicators. Governance is also a curricular topic."
+        },
+        {
+          "name": "Financial foundations and monetary rules",
+          "description": "Translate financial concepts into precise requirements for business software.",
+          "foundations": "Budgeting, interest, discounts, monetary conversion and accounting.",
+          "practice": "Specify the units, inputs and reference calculations used to check amounts.",
+          "evidence": "60 hours of IFRS courses and a separate Python accounting exercise."
+        }
+      ]
+    },
+    {
+      "title": "Interpersonal skills",
+      "intro": "Technical work also involves explaining decisions, listening to users and giving colleagues the context they need to contribute.",
+      "skills": [
+        {
+          "name": "Leadership and collaboration",
+          "description": "Coordinate responsibilities and make it clear how a team reviews and delivers work.",
+          "foundations": "Facilitation, feedback, autonomy and shared expectations.",
+          "practice": "Document priorities and help newcomers understand their responsibilities.",
+          "evidence": "Reported leadership and documented team organisation in Adogte."
+        },
+        {
+          "name": "Communication and teaching",
+          "description": "Adapt an explanation to what the listener already knows.",
+          "foundations": "Oral, written and visual communication, documentation and active listening.",
+          "practice": "Work through an example in steps and check the learner’s understanding.",
+          "evidence": "Reported academic tutoring, private lessons and user support."
+        },
+        {
+          "name": "Critical thinking and problem solving",
+          "description": "Investigate symptoms, compare hypotheses and explain what the evidence supports.",
+          "foundations": "Reproduction of failures, systems thinking and continuous learning.",
+          "practice": "Record the conditions of a failure and test competing explanations.",
+          "evidence": "Reported support work and documented tests and simulations."
+        },
+        {
+          "name": "User support, responsibility and inclusion",
+          "description": "Listen to users, align expectations and explain constraints in accessible terms.",
+          "foundations": "Customer success, ethics, accessibility, privacy and cultural context.",
+          "practice": "Record agreed next steps and adapt communication to the audience.",
+          "evidence": "Reported internships. Brazilian Sign Language and humanities are curricular subjects."
+        }
+      ]
+    }
+  ]
+}

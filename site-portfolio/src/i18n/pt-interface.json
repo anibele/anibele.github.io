@@ -1,0 +1,107 @@
+{
+  "skip": "Pular para o conteúdo",
+  "nav": "Navegação principal",
+  "lang": "Idioma",
+  "caseLink": "Ver detalhes",
+  "read": "Conhecer o projeto",
+  "back": "Voltar aos projetos",
+  "profile": {
+    "intro": "Sou de Jaguari, no interior do Rio Grande do Sul. Hoje moro em Santa Maria, onde curso Sistemas de Informação na Universidade Franciscana. Desde 2024, trabalho como desenvolvedor freelancer, criando aplicações web e sistemas de gestão.",
+    "story": "Trabalhando como freelancer, aprendi que o desenvolvimento de um sistema começa muito antes da primeira linha de código. Conversando com clientes e conhecendo as dificuldades do seu dia a dia, desenvolvi a capacidade de identificar necessidades, levantar requisitos e transformar problemas reais em soluções de software. Essa experiência também me ensinou a conciliar decisões técnicas com as prioridades de cada negócio.",
+    "location": "Santa Maria, RS · Brasil",
+    "work": "Disponível para trabalhos remotos",
+    "career": "Trajetória profissional",
+    "jobs": {
+      "freelance": {
+        "title": "Desenvolvedor Full Stack",
+        "org": "Freelancer",
+        "period": "2024 – atual",
+        "text": "Do levantamento de requisitos à implementação, desenvolvo aplicações web e desktop. Meus projetos incluem sistemas em Java ou Python para gestão de lojas, integração de caixas e processamento de PDFs."
+      },
+      "monitor": {
+        "title": "Monitor de Algoritmos A e B",
+        "org": "Universidade Franciscana",
+        "period": "2026",
+        "text": "Na monitoria, ajudei estudantes a entender a lógica dos algoritmos e a esclarecer dúvidas de programação."
+      },
+      "support": {
+        "title": "Estágio em suporte técnico",
+        "org": "Sistemas & Informação",
+        "period": "Out 2025 – mar 2026",
+        "text": "Atendi clientes por telefone e por chamados. Diagnostiquei problemas de uso, corrigi falhas e documentei os casos para a equipe de desenvolvimento."
+      },
+      "success": {
+        "title": "Estágio em Customer Success",
+        "org": "Get Commerce",
+        "period": "Abr – set 2025",
+        "text": "Orientei lojistas no onboarding e no uso da plataforma de e-commerce. Acompanhei o desempenho das lojas, sugeri melhorias e dei suporte pelo WhatsApp."
+      }
+    },
+    "education": "Formação acadêmica",
+    "degree": "Bacharelado em Sistemas de Informação",
+    "expected": "Conclusão prevista em 2028",
+    "since": "Início em 2024",
+    "languages": {
+      "pt": "Português",
+      "es": "Espanhol",
+      "en": "Inglês"
+    },
+    "native": "Nativo",
+    "intermediate": "Intermediário"
+  },
+  "groups": [
+    "Frontend",
+    "Backend",
+    "Dados",
+    "Engenharia e qualidade"
+  ],
+  "connect": "Conversar no LinkedIn",
+  "notFound": "Página não encontrada.",
+  "missing": "Este endereço não corresponde a uma página do portfólio.",
+  "home": "Página inicial",
+  "next": "Próximo projeto",
+  "switchLight": "Ativar tema claro",
+  "switchDark": "Ativar tema escuro",
+  "sections": [
+    "Contexto e contribuição",
+    "Solução e arquitetura",
+    "Decisões de engenharia",
+    "Galeria de interfaces",
+    "Verificação e limites",
+    "Demonstrações em vídeo"
+  ],
+  "languageNote": "As interfaces registradas estão em português.",
+  "galleryVideoOpen": "Ampliar vídeo",
+  "galleryOpen": "Ampliar imagem",
+  "close": "Fechar",
+  "previous": "Anterior",
+  "following": "Seguinte",
+  "demo": "Demonstração isolada · dados fictícios",
+  "videoLink": "Abrir vídeo",
+  "socialBody": "Lidero a equipe que está desenvolvendo uma plataforma para aproximar protetores de animais e pessoas interessadas em adotar em Santa Maria.",
+  "stage": "Documentação e requisitos",
+  "projectMeta": "Portfólio profissional",
+  "domains": [
+    "Banco de dados",
+    "Engenharia de software",
+    "Segurança e qualidade",
+    "Ferramentas e infraestrutura",
+    "Desenvolvimento assistido por IA"
+  ],
+  "descriptions": [
+    "POO · Estruturas de dados · Requisitos · UML · Documentação",
+    "Autorização por perfil · Transações · Idempotência · Testes automatizados · Revisão de código",
+    "Estudos em engenharia de software e uso de IA como apoio ao desenvolvimento."
+  ],
+  "homeContact": {
+    "title": "Vamos construir",
+    "accent": "algo juntos?",
+    "description": "Seja para integrar uma equipe, desenvolver um projeto ou simplesmente trocar ideias sobre tecnologia, estou aberto a novas conversas.",
+    "send": "Enviar e-mail",
+    "copy": "Copiar endereço de e-mail",
+    "copied": "Endereço copiado",
+    "failed": "Copie o e-mail manualmente.",
+    "top": "Voltar ao topo",
+    "art": "A face jovem de Janus voltada para a direita e a assinatura de Gustavo Anibele."
+  }
+}

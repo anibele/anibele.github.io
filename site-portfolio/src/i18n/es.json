@@ -1,0 +1,308 @@
+{
+  "janus": {
+    "identity": "Gustavo Anibele · Desarrollador Full Stack",
+    "greeting": "Detrás del código,",
+    "caption": "Jano (Janus), dios romano de las transiciones y los nuevos comienzos. Sus dos rostros representan aquí el encuentro entre los fundamentos del software y un futuro marcado por la IA.",
+    "quote": "“Debemos aprender del pasado para aprovechar el presente y vivir mejor en el futuro.”",
+    "author": "-William Wordsworth",
+    "reflection": "Creo que el futuro del desarrollo de sistemas está en combinar los fundamentos de la ingeniería de software con las nuevas posibilidades de la inteligencia artificial. Me apoyo en mis conocimientos de lógica, arquitectura, seguridad digital y buenas prácticas para aprovechar al máximo estas tecnologías y crear productos cada vez mejores.",
+    "welcome": "Te doy la bienvenida a mi portafolio. ¡Siéntete como en casa!",
+    "projects": "Conoce mis proyectos",
+    "contact": "Ponte en contacto",
+    "alt": "Escultura de Jano con un rostro anciano y otro joven sobre el que aparecen conexiones digitales."
+  },
+  "navWork": "Proyectos",
+  "navAbout": "Sobre mí",
+  "navContact": "Contacto",
+  "role": "Desarrollador\nFull Stack.",
+  "intro": "Desarrollo aplicaciones web y sistemas de gestión para necesidades reales. Freelance desde 2024 y estudiante de Sistemas de Información.",
+  "cta": "Explorar mis proyectos",
+  "workLabel": "01 / TRABAJOS DESTACADOS",
+  "workTitle": "Proyectos seleccionados",
+  "study": {
+    "nav": [
+      "Visión general",
+      "Funciones",
+      "Demostraciones",
+      "Ingeniería",
+      "Calidad"
+    ],
+    "features": {
+      "dg7": "La búsqueda combina filtros y paginación para recorrer los inmuebles publicados. Cada ficha reúne fotos, características y condiciones de la oferta. En el móvil se pueden abrir los filtros y volver a la lista.",
+      "pizzaria": "Desde la mesa se eligen los productos y se consulta la comanda. La cocina organiza los artículos en colas de preparación. En caja se revisa la comanda y se confirma el cobro cuando los artículos están listos. La gerencia mantiene la carta y consulta los indicadores."
+    },
+    "environment": {
+      "dg7": "Copia local del código y catálogo público publicado",
+      "pizzaria": "Copias aisladas del frontend y del backend, con pruebas en MySQL local"
+    }
+  },
+  "showMedia": {
+    "scrollBack": "Desplazar miniaturas hacia atrás",
+    "scrollForward": "Desplazar miniaturas hacia delante",
+    "watch": "Demostración",
+    "preview": "Vista previa",
+    "play": "Reproducir vista previa",
+    "pause": "Pausar vista previa",
+    "photos": {
+      "dg7": [
+        "Catálogo",
+        "Filtros",
+        "Ficha",
+        "En el móvil"
+      ],
+      "pizzaria": [
+        "Carta",
+        "Comanda",
+        "Cocina",
+        "Caja",
+        "Gerencia",
+        "En el móvil"
+      ]
+    },
+    "films": {
+      "dg7": [
+        "Recorrido por el catálogo",
+        "Filtros en el móvil"
+      ],
+      "pizzaria": [
+        "Mesa · Tableta",
+        "Mesa · Escritorio",
+        "Cocina",
+        "Caja",
+        "Gerencia"
+      ]
+    }
+  },
+  "complementary": {
+    "privateTitle": "Otros trabajos profesionales",
+    "privateBody": "Desarrollo aplicaciones locales en Java o Python para la gestión de tiendas, la integración de operaciones de caja y la automatización de documentos PDF.",
+    "subtitle": "Sitio web de fisioterapia"
+  },
+  "showcase": {
+    "updatesSoon": "Más novedades pronto",
+    "detailsSoon": "Más detalles pronto",
+    "contribution": "Mi aportación",
+    "dg7": {
+      "description": "Plataforma inmobiliaria con catálogo público y herramientas internas de gestión comercial.",
+      "role": "Participé en el desarrollo full stack para conectar la búsqueda pública de inmuebles con los datos que mantiene el equipo.",
+      "features": [
+        "Filtros de búsqueda y fichas de inmuebles",
+        "Registro de inmuebles y tratamiento de fotos",
+        "Permisos por perfil en la base de datos"
+      ],
+      "caption": "Catálogo publicado. La gestión interna está documentada en el código y en el SQL."
+    },
+    "pizzaria": {
+      "description": "Sistema académico de atención y gestión para una pizzería ficticia.",
+      "role": "Trabajé en la integración de las interfaces con la API y en las reglas que mantienen la coherencia entre pedidos y existencias.",
+      "features": [
+        "Menú digital y cuentas por mesa",
+        "Cola de cocina y estados de preparación",
+        "Registro de cobros e indicadores de gestión"
+      ],
+      "caption": "Carta digital desde la vista de la mesa."
+    },
+    "adogte": "Lidero el equipo y la planificación de una plataforma de adopción responsable de animales. Estamos documentando los requisitos y aún no se ha implementado el software.",
+    "gabriel": "Desarrollo de un sitio web adaptable para presentar al fisioterapeuta y sus servicios."
+  },
+  "commercial": "COMERCIAL · PUBLICADO",
+  "academic": "ACADÉMICO · FINALIZADO",
+  "dg": "Plataforma inmobiliaria con catálogo público y gestión comercial. React, TypeScript y Supabase.",
+  "pizza": "Sistema integrado de atención, pedidos, cocina, caja y gestión. Java, Spring Boot, React y MySQL.",
+  "visit": "Visitar sitio",
+  "social": "PROYECTO SOCIAL",
+  "ongoing": "En desarrollo",
+  "adogte": "Liderazgo y planificación de una plataforma de adopción responsable de animales. MVP previsto para marzo de 2027.",
+  "landing": "Gabriel Conterato · Fisioterapia",
+  "landingDesc": "Sitio institucional para presentar al profesional y difundir sus servicios.",
+  "aboutLabel": "04 / SOBRE MÍ",
+  "skills": "Competencias",
+  "languages": "Idiomas",
+  "contactLabel": "06 / CONTACTO",
+  "contactTitle": "¿Conversamos?",
+  "contactDesc": "Abierto a oportunidades remotas de desarrollo y proyectos freelance.",
+  "theme": "Cambiar tema",
+  "dgAlt": "Captura real del catálogo de inmuebles DG7",
+  "pizzaAlt": "Captura real del menú de Pizzaria Mauá",
+  "pizzaEngineering": {
+    "labels": {
+      "simulation": "Simulación técnica local",
+      "back": "Volver a las decisiones",
+      "next": "Siguiente decisión",
+      "explore": "Explorar escenario",
+      "account": "Cuenta vinculada a la mesa",
+      "hypothetical": "Sin protección (hipótesis)",
+      "keyed": "Con la misma clave",
+      "items": "Artículos",
+      "solution": "Solución en el sistema",
+      "state": "Estado del artículo"
+    },
+    "layers": [
+      "Interfaces operativas",
+      "Comunicación",
+      "Seguridad",
+      "Capas de la aplicación",
+      "Persistencia"
+    ],
+    "cards": {
+      "replay": [
+        "Idempotencia",
+        "¿Qué ocurre si se pierde la respuesta al añadir un artículo?",
+        "Envía dos veces la misma solicitud con existencias suficientes. Compara las cantidades registradas.",
+        "La clave se vincula al usuario y al pedido y se comprueba el contenido. Al repetir la operación se recupera la respuesta guardada en la transacción. La vía sin clave carece de esa garantía."
+      ],
+      "contention": [
+        "Concurrencia",
+        "Dos pedidos compiten por la última unidad.",
+        "Inicia la disputa y libera el bloqueo para observar la segunda consulta de existencias.",
+        "El servicio coordina las escrituras con bloqueos pesimistas. Tras la primera confirmación, la segunda operación vuelve a comprobar las existencias. El orden de adquisición puede variar."
+      ],
+      "access": [
+        "Autorización por recurso",
+        "¿Puede una cuenta de mesa consultar otra cuenta de consumo?",
+        "Selecciona el usuario de una mesa e intenta consultar el pedido de la mesa A o B.",
+        "El servicio comprueba el vínculo registrado entre el usuario autenticado y la mesa del pedido. El acceso a una pantalla no basta para autorizar la consulta."
+      ],
+      "transaction": [
+        "Transacciones e integridad",
+        "¿Qué ocurre si falla la adición tras descontar existencias?",
+        "Empieza con una unidad disponible y una cuenta vacía. Prepara la adición y elige confirmarla o provocar un fallo.",
+        "La incorporación del artículo y la reducción de existencias comparten una transacción. Un fallo que provoca una reversión deshace ambos cambios."
+      ],
+      "preparation": [
+        "Estados de los artículos",
+        "¿Puede la cocina deshacer la finalización de un artículo?",
+        "Elige el siguiente estado de un artículo pendiente en un pedido abierto. Prueba a repetir un estado o retroceder.",
+        "El servicio permite marcar el artículo como listo directamente o después de iniciar la preparación. Repetir el estado en un pedido abierto no lo altera. Los pedidos cerrados bloquean incluso las repeticiones."
+      ],
+      "checkout": [
+        "Cierre de la cuenta",
+        "¿Pedir la cuenta ya registra el cobro?",
+        "Hay un pedido abierto, un artículo pendiente y una forma de pago válida. Prueba a solicitar el pago y confirmar el cobro en distintos momentos.",
+        "Todos los artículos deben estar listos. La solicitud mantiene la mesa ocupada. Solo caja o gerencia confirma el cobro, registra la fecha y libera la mesa. No hay transacción bancaria."
+      ]
+    },
+    "actions": {
+      "send": "Enviar un artículo",
+      "reserve": "Disputar la unidad",
+      "release": "Confirmar y liberar",
+      "tableA": "Consultar mesa A",
+      "tableB": "Consultar mesa B",
+      "stage": "Preparar adición",
+      "commit": "Confirmar transacción",
+      "fail": "Simular fallo",
+      "pending": "Pendiente",
+      "cooking": "En preparación",
+      "ready": "Listo",
+      "finish": "Terminar el artículo",
+      "request": "Mesa: solicitar pago",
+      "receive": "Caja: confirmar cobro"
+    },
+    "results": {
+      "first": "Primera adición registrada en ambos escenarios.",
+      "repeat": "La clave reconoce la repetición. Solo el escenario hipotético duplica el artículo.",
+      "locked": "Un pedido obtuvo el bloqueo. El otro espera mientras el cambio sigue sin confirmar.",
+      "sold": "Una adición confirmada. El segundo pedido encuentra cero existencias. No se predeterminó el ganador.",
+      "allowed": "Consulta permitida: la mesa pertenece a la cuenta seleccionada.",
+      "denied": "Consulta denegada: la cuenta está vinculada a otra mesa.",
+      "staged": "Cambios provisionales: existencias 1 → 0 y artículos 0 → 1. Aún sin confirmar.",
+      "committed": "Confirmación: cero existencias y un artículo en la cuenta.",
+      "rolledBack": "Reversión: una unidad disponible y la cuenta vacía.",
+      "unchanged": "Estado repetido. El artículo sigue como estaba.",
+      "invalid": "Transición denegada. Se conserva el estado.",
+      "updated": "Transición aceptada.",
+      "itemReady": "Artículo listo. La cuenta sigue abierta.",
+      "waiting": "Pendiente de cobro. La mesa sigue ocupada.",
+      "cannotRequest": "Solicitud denegada: requiere pedido abierto y artículos listos.",
+      "paid": "Cobro registrado y mesa liberada.",
+      "cannotReceive": "Cobro denegado: la cuenta debe estar pendiente de pago."
+    }
+  },
+  "pizzaClosing": {"title": "Descubre otros proyectos", "contact": "Contactar", "home": "Volver al inicio", "email": "Correo electrónico"},
+  "dg7Study": {
+    "mobile": "Móvil",
+    "note": "Las grabaciones muestran la navegación por inmuebles, captaciones, contratos y administración. El código y el SQL documentan los permisos. No se ha verificado la frecuencia de uso por el equipo.",
+    "context": "Proyecto comercial de desarrollo full stack para un equipo pequeño, con catálogo público y gestión interna de inmuebles, captaciones, contratos y archivos."
+  },
+  "pizzaMedia": {
+    "intro": "Explora cómo Mesa, Cocina, Caja y Gerencia hacen el seguimiento de los pedidos.",
+    "previousFeature": "Funcionalidad anterior",
+    "nextFeature": "Siguiente funcionalidad",
+    "library": {"title": "Demostraciones del sistema", "intro": "Recorre la experiencia de la mesa en tableta y computadora y descubre cómo cocina, caja y gerencia trabajan con los pedidos.", "tablet": "Tableta emulada", "desktop": "Computadora"},
+    "explore": {
+      "headings": [
+        "De la elección al pedido",
+        "Del pedido a la preparación",
+        "Del consumo al cobro",
+        "Una visión de toda la operación"
+      ],
+      "introductions": [
+        "En la mesa, el cliente consulta la carta, sigue su pedido y solicita el pago.",
+        "En el monitor de cocina, cada artículo recibido tiene su propio tiempo de preparación.",
+        "El personal de caja revisa el consumo por mesa y consulta los cobros registrados.",
+        "La gerencia supervisa el salón, analiza las ventas y mantiene la carta al día."
+      ],
+      "walkthrough": [
+        "El cliente abre la ficha en la tableta para consultar los ingredientes y el precio antes de elegir la cantidad. La selección permanece en el navegador hasta el envío, lo que permite revisarla.",
+        "La cuenta distingue los artículos que aún se pueden ajustar en el carrito de los ya enviados a preparación. El cliente puede seguir los artículos que ha recibido la cocina.",
+        "Cuando los artículos están listos, el cliente puede pedir la cuenta. El fragmento de escritorio muestra la solicitud que deja el pedido pendiente de cobro.",
+        "La cola agrupa los artículos por tiempo estimado de preparación. El personal consulta el pedido y actualiza cada artículo cuando está listo, aunque otros de la misma mesa sigan pendientes.",
+        "El archivo de caja permite consultar las cuentas cerradas y los importes cobrados por día. El fragmento muestra la consulta del historial con datos de prueba.",
+        "Los indicadores y gráficos permiten comparar la distribución de las ventas del período. Los importes proceden de la sesión de prueba.",
+        "La lista de productos da acceso a sus fichas. En el formulario, el equipo puede revisar el precio, la categoría, las existencias y la disponibilidad para mantener la carta actualizada.",
+        "El mapa reúne las mesas y su estado operativo. El equipo puede localizar una mesa y consultar sus opciones de gestión sin abrir cada cuenta por separado."
+      ],
+      "documented": [
+        "Al enviar, la API valida que las cantidades sean enteras y positivas y comprueba la disponibilidad y las existencias.",
+        "El pedido y las existencias se actualizan en la misma transacción. Si se incluye una clave de idempotencia, la API puede reconocer un envío repetido.",
+        "El cobro lo confirma después el personal de caja o de gerencia. Pedir la cuenta y registrar el cobro son operaciones distintas.",
+        "Marcar un artículo como listo deja la cuenta abierta. Un pedido cerrado impide nuevos cambios de preparación.",
+        "La confirmación del cobro registra la fecha del pago, que sitúa la venta en el historial financiero.",
+        "Los ingresos se calculan a partir de los pedidos finalizados y la fecha de confirmación del pago. El día de negocio sigue el horario de São Paulo.",
+        "La disponibilidad en la carta orienta al cliente. La API vuelve a comprobar las existencias al añadir el artículo al pedido.",
+        "Abrir una cuenta exige una mesa activa y libre. Desactivarla conserva su historial y los registros vinculados impiden eliminarla."
+      ],
+      "ruleLabel": "Regla documentada"
+    },
+    "roleTopics": ["Desarrollo full stack", "Integración de interfaces", "Consistencia de los datos", "Reglas de negocio"],
+    "rooms": [
+      "Mesa",
+      "Cocina",
+      "Caja",
+      "Gerencia"
+    ],
+    "captions": [
+      "Carta y ficha de producto en la vista de tableta emulada.",
+      "Artículos recibidos en las colas de preparación.",
+      "Consulta de la cuenta y del importe pendiente.",
+      "Indicadores y gráficos con datos de prueba."
+    ],
+    "operations": [
+      "Selección en la carta",
+      "Artículos de la cuenta",
+      "Solicitud de pago",
+      "Estados de preparación",
+      "Historial de cobros",
+      "Indicadores y gráficos",
+      "Mantenimiento de la carta",
+      "Mapa de mesas"
+    ],
+    "descriptions": [
+      "El cliente consulta la ficha antes de añadir el producto a su selección.",
+      "La vista de mesa distingue la selección local de los artículos en preparación.",
+      "En escritorio, los artículos listos permiten solicitar el pago. Caja confirma el cobro por separado.",
+      "Cocina consulta los artículos y actualiza sus estados de preparación.",
+      "Caja consulta cuentas e importes. Los cobros mostrados son ficticios.",
+      "Gerencia compara indicadores y la distribución de las ventas de prueba.",
+      "El formulario y la cuadrícula de productos muestran el mantenimiento de la carta.",
+      "El mapa reúne el estado de las mesas y las opciones de administración."
+    ],
+    "note": "Sesiones independientes con datos ficticios. La mesa utiliza una vista de tableta emulada; cocina, caja y gerencia se muestran en escritorio.",
+    "rules": [
+      "La selección se incorpora al pedido tras la confirmación de la API. La implementación documentada actualiza existencias y artículos en una misma transacción.",
+      "El estado de preparación se controla por artículo. Completarlo deja abierta la cuenta.",
+      "La mesa solicita el pago. Caja o gerencia confirma el cobro sin procesar una operación bancaria.",
+      "Los indicadores utilizan la fecha de confirmación del cobro. Las cifras de esta demostración son ficticias."
+    ]
+  }
+}

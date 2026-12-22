@@ -1,0 +1,35 @@
+{
+  "title": "Lo que estoy aprendiendo ahora",
+  "label": "Aprendizaje continuo",
+  "heading": "Ingeniería de software",
+  "accent": "con IA",
+  "intro": "Estoy estudiando cómo usar la inteligencia artificial en cada etapa del desarrollo de software, desde la definición de requisitos y las decisiones de arquitectura hasta la implementación, las pruebas y la revisión del código.",
+  "extra": "También exploro cómo incorporar modelos de lenguaje y agentes inteligentes a las aplicaciones que desarrollo.",
+  "tools": "Herramientas que utilizo",
+  "pause": "Pausar las animaciones de aprendizaje",
+  "resume": "Reanudar las animaciones de aprendizaje",
+  "editor": {
+    "demo": "Simulación",
+    "agent": "Agente de IA",
+    "prompt": "Impide que se cierre una cuenta vacía.",
+    "states": [
+      "Recibiendo instrucciones",
+      "Analizando el contexto",
+      "Aplicando cambios",
+      "Ejecutando pruebas",
+      "3 pruebas aprobadas",
+      "Esperando revisión",
+      "Cambio aprobado"
+    ],
+    "checks": ["Cuenta vacía", "Pago pendiente", "Cuenta pagada"]
+  },
+  "inProgress": "En curso",
+  "courses": {
+    "dev": [
+      "Fundamentos y agentes",
+      "Automatización y calidad",
+      "Contexto y orquestación",
+      "Desarrollo autónomo"
+    ]
+  }
+}

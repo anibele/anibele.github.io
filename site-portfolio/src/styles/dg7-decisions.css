@@ -1,0 +1,68 @@
+.dg-principles {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.12fr;
+  list-style: none;
+  padding: 0;
+  margin: 36px 0 0;
+  --gutter: clamp(20px, 2.5vw, 38px);
+}
+.dg-principles > li {
+  padding-right: var(--gutter);
+}
+.dg-principles > li + li {
+  padding-left: var(--gutter);
+  border-left: 1px solid var(--line);
+}
+.dg-principles > li:last-child {
+  padding-right: 0;
+}
+.dg-principles .eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.dg-principles h3 {
+  margin: 16px 0 0;
+  font-size: clamp(1.31rem, 2vw, 1.56rem);
+  text-wrap: balance;
+}
+.dg-principles h4 {
+  font-size: 1.02rem;
+  line-height: 1.35;
+  letter-spacing: -0.02em;
+  margin: 24px 0 7px;
+}
+.dg-principles li p {
+  font-size: 0.95rem;
+  color: var(--muted);
+  line-height: 1.6;
+}
+@media (max-width: 950px) {
+  .dg-principles {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+  .dg-principles > li,
+  .dg-principles > li + li {
+    padding: 0;
+    border-left: none;
+  }
+  .dg-principles > li + li {
+    border-top: 1px solid var(--line);
+    padding-top: 24px;
+  }
+  .dg-principles h4 {
+    margin-top: 16px;
+  }
+}
+@media (min-width: 650px) and (max-width: 950px) {
+  .dg-principles li {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 28px;
+  }
+  .dg-principles :is(.eyebrow, h3),
+  .dg-principles li:last-child div:last-child {
+    grid-column: 1/-1;
+  }
+}

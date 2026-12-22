@@ -1,0 +1,329 @@
+.dg-grid {
+  margin-top: 32px;
+  row-gap: 32px;
+}
+.dg-grid figure {
+  display: grid;
+  grid-row: span 4;
+  grid-template-rows: subgrid;
+  row-gap: 0;
+  min-width: 0;
+}
+.dg-grid figcaption {
+  display: contents;
+}
+.dg-window {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--frame);
+  align-self: start;
+  box-shadow: 0 6px 15px var(--shadow);
+  overflow: hidden;
+  padding: 0 3px 3px;
+  width: 100%;
+}
+.dg-bezel {
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--muted);
+  padding-inline: 10px;
+}
+.dg-bezel i {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: currentColor;
+  box-shadow:
+    10px 0,
+    20px 0;
+  opacity: 0.6;
+}
+.dg-frame {
+  aspect-ratio: 16/9;
+  overflow: hidden;
+  border-radius: 4px 4px 7px 7px;
+  position: relative;
+}
+.dg-frame video {
+  max-height: none;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+[data-theme='dark']
+  :is(.dg-admin, .dg-estate, .dg-commercial, .dg-library)
+  figure:not([data-started])
+  .dg-frame:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: #1925350c;
+  pointer-events: none;
+}
+.dg-handset .dg-window {
+  max-width: 275px;
+  margin-inline: auto;
+  background: #121920;
+  padding: 5px;
+  border: 1px solid #647282;
+  border-radius: 12%/6%;
+  position: relative;
+}
+.dg-handset .dg-frame {
+  aspect-ratio: 352/762;
+  border-radius: 10%/5%;
+}
+.dg-handset .dg-bezel {
+  display: none;
+}
+.dg-controls {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 46px;
+  color: var(--accent);
+  margin: 1px 0 6px;
+}
+.dg-controls button:not([hidden]),
+.dg-open {
+  display: grid;
+  place-items: center;
+  min-width: 38px;
+  min-height: 42px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  color: inherit;
+  border-radius: 6px;
+}
+.dg-controls button:hover,
+.dg-open:hover {
+  background: var(--surface);
+}
+.dg-controls button:not([data-playing='true']) > span:nth-child(2),
+.dg-controls button[data-playing='true'] > span:first-child {
+  display: none;
+}
+.dg-toggle span {
+  display: flex;
+}
+.dg-sr {
+  position: absolute;
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.dg-controls input {
+  cursor: pointer;
+  min-width: 24px;
+  width: 0;
+  flex: 1;
+  appearance: none;
+  height: 38px;
+  background: transparent;
+  margin: 0 5px;
+  accent-color: var(--accent);
+}
+.dg-controls input::-webkit-slider-runnable-track {
+  height: 3px;
+  border-radius: 4px;
+  background: linear-gradient(
+    to right,
+    var(--accent) var(--played, 0%),
+    var(--line) var(--played, 0%)
+  );
+}
+.dg-controls input::-webkit-slider-thumb {
+  appearance: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent);
+  margin-top: -3.5px;
+}
+.dg-controls input::-moz-range-track {
+  background: var(--line);
+  height: 3px;
+}
+.dg-controls input::-moz-range-progress {
+  background: var(--accent);
+}
+.dg-controls time {
+  font:
+    0.82rem ui-monospace,
+    monospace;
+  color: var(--muted);
+  margin-inline: 4px auto;
+}
+.dg-grid h3 small {
+  font: 600 0.84rem monospace;
+  color: var(--accent);
+  margin-right: 10px;
+}
+.dg-commercial figure {
+  grid-row: span 5;
+}
+.dg-pair {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.dg-pair:after {
+  content: '';
+  height: 1px;
+  flex: 1;
+  background: var(--line);
+}
+.dg-commercial figure:nth-child(even) .dg-pair {
+  font-size: 0;
+  gap: 0;
+}
+.dg-commercial figure:nth-child(even) .dg-pair:after {
+  margin-left: -7%;
+}
+.dg-preview {
+  isolation: isolate;
+  position: relative;
+}
+.dg-preview:before {
+  content: '';
+  position: absolute;
+  inset: -4% 0;
+  z-index: -1;
+  background: radial-gradient(ellipse, #578cc62b, transparent 72%);
+}
+.dg-preview figure {
+  grid-row: span 3;
+}
+.dg-preview h3 {
+  margin: 0;
+}
+@media (min-width: 761px) {
+  .dg-preview {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px 3%;
+  }
+  .dg-preview figure:first-child {
+    grid-column: span 2;
+  }
+  .dg-preview .dg-handset {
+    grid-column: 3;
+    grid-row: 1/7;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .dg-preview .dg-handset .dg-window {
+    max-width: none;
+  }
+  .dg-visitor {
+    grid-template-columns: 48.5% 20.5% 25%;
+  }
+  .dg-visitor figure:first-child {
+    grid-column: span 2;
+  }
+  .dg-visitor figure:nth-child(4) {
+    grid-column: span 2;
+  }
+  .dg-visitor .dg-handset .dg-window {
+    width: 83.5%;
+  }
+  .dg-library {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    column-gap: 2%;
+  }
+  .dg-library figure {
+    grid-column: span 2;
+  }
+  .dg-library figure:nth-child(-n + 2) {
+    grid-column: span 3;
+  }
+}
+@media (min-width: 761px) and (max-width: 980px) {
+  .dg-controls {
+    gap: 0;
+  }
+  .dg-controls button:not([hidden]),
+  .dg-open {
+    min-width: 32px;
+  }
+  .dg-controls time {
+    margin-inline: 1px;
+  }
+}
+@media (max-width: 760px) {
+  .dg-grid {
+    margin-top: 22px;
+    row-gap: 25px;
+  }
+  .dg-grid figure {
+    display: block;
+    grid-row: auto;
+  }
+  .dg-controls {
+    margin-bottom: 2px;
+  }
+  .dg-handset .dg-window {
+    width: min(68%, 224px);
+  }
+  .dg-commercial figure:nth-child(even) .dg-pair {
+    display: none;
+  }
+  .dg-grid h3 {
+    font-size: 1.13rem;
+    margin-bottom: 5px;
+  }
+  .dg-grid p {
+    font-size: 0.94rem;
+  }
+  .dg-controls button:not([hidden]),
+  .dg-open {
+    min-width: 42px;
+    min-height: 44px;
+  }
+}
+
+.dg-zoom {
+  width: min(95vw, 1350px);
+  max-height: 96dvh;
+  border: 0;
+  border-radius: 10px;
+  padding: 0 10px 10px;
+  background: var(--media-bed);
+  color: #f5f7fa;
+}
+.dg-zoom::backdrop {
+  background: var(--backdrop);
+}
+.dg-zoom button {
+  display: grid;
+  place-items: center;
+  margin-left: auto;
+}
+.dg-zoom video {
+  height: min(80dvh, 76vw);
+  max-height: none;
+  background: var(--media-bed);
+  object-fit: contain;
+}
+.dg-zoom video:fullscreen {
+  height: 100%;
+  width: 100%;
+}
+@media (max-width: 760px) {
+  .dg-zoom video {
+    height: 76dvh;
+  }
+}
+@media (scripting: enabled) {
+  .dg-controls :is(button, input)[hidden] {
+    display: block;
+    visibility: hidden;
+    min-height: 42px;
+  }
+}

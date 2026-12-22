@@ -1,0 +1,11 @@
+# Allow only public application sources and the Pages workflow at the root.
+/*
+!/.gitignore
+!/README.md
+!/.github/
+!/.github/workflows/
+/.github/*
+!/.github/workflows/
+/.github/workflows/*
+!/.github/workflows/pages.yml
+!/site-portfolio/

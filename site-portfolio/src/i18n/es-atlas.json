@@ -1,0 +1,273 @@
+{
+  "title": "Atlas de competencias",
+  "wheelSkills": [
+    ["Full Stack", "Frontend y UX", "Backend y API", "Automatización"],
+    ["Requisitos", "Arquitectura", "Modelado de datos", "Seguridad", "Pruebas y calidad"],
+    ["Algoritmos y lógica", "Paradigmas", "Sistemas y redes", "Razonamiento matemático"],
+    ["Desarrollo asistido por IA", "Experimentación", "IA y datos"],
+    ["Modelado de procesos", "Gestión ágil", "Apoyo a la decisión", "Fundamentos financieros"],
+    [
+      "Liderazgo y colaboración",
+      "Comunicación y didáctica",
+      "Pensamiento crítico",
+      "Responsabilidad"
+    ]
+  ],
+  "nodes": [
+    "Software",
+    "Ingeniería",
+    "Computación",
+    "IA e innovación",
+    "Negocios",
+    "Relaciones humanas"
+  ],
+  "detailLabels": ["Fundamentos", "En la práctica", "Contexto de evidencia"],
+  "directions": ["Pilar anterior", "Pilar siguiente"],
+  "techTitle": "Ecosistema tecnológico",
+  "ecosystem": {
+    "intro": "De la planificación a la evolución continua del software.",
+    "cycle": "Ciclo de desarrollo de software",
+    "phases": {
+      "plan": "Planificar",
+      "design": "Diseñar",
+      "develop": "Desarrollar",
+      "integrate": "Integrar y validar",
+      "deliver": "Entregar",
+      "operate": "Operar y mejorar"
+    },
+    "pause": "Pausar la animación del ciclo",
+    "resume": "Reanudar la animación del ciclo",
+    "expand": "Ver repertorio tecnológico completo",
+    "collapse": "Ocultar repertorio tecnológico",
+    "groups": {
+      "languages": "Lenguajes de programación",
+      "frontend": "Desarrollo frontend",
+      "backend": "Backend y aplicaciones de escritorio",
+      "databases": "Bases de datos y herramientas",
+      "automation": "Automatización, datos e inteligencia artificial",
+      "infrastructure": "Infraestructura y herramientas de desarrollo",
+      "quality": "Calidad y pruebas",
+      "design": "Diseño, ingeniería y productividad",
+      "formats": "Formatos y documentación"
+    }
+  },
+  "training": "Formación complementaria",
+  "trainingCopy": {
+    "category": "Gestión ágil de proyectos",
+    "scrum": "Scrum Master y Gestión Ágil de Proyectos: Curso Completo + Práctica",
+    "intro": "Estudié cómo Scrum organiza el trabajo en ciclos cortos, con planificación en equipo, revisión de las entregas y mejora continua.",
+    "finance": "Finanzas y visión de negocio",
+    "education": "Educación Financiera",
+    "math": "Matemática Financiera",
+    "currency": "Operaciones con Valores Monetarios",
+    "financeIntro": "Presupuesto, intereses, descuentos y conversión de valores monetarios."
+  },
+  "map": "Mapa de competencias",
+  "explore": "Explorar pilar",
+  "pillars": [
+    {
+      "title": "Desarrollo de software",
+      "intro": "Construir aplicaciones que conectan las tareas del usuario, las reglas de negocio y los datos. Cada operación se puede seguir desde la interfaz hasta el servicio.",
+      "skills": [
+        {
+          "name": "Desarrollo full stack",
+          "description": "Integrar interfaz, servicios y persistencia para completar una operación de principio a fin.",
+          "foundations": "Capas, contratos HTTP, validación y persistencia.",
+          "practice": "Seguir una solicitud desde el formulario hasta la base de datos y probar entradas inválidas.",
+          "evidence": "Aplicación comercial y académica."
+        },
+        {
+          "name": "Interfaces web y experiencia de usuario",
+          "description": "Convertir tareas en recorridos claros con respuestas comprensibles en distintas pantallas.",
+          "foundations": "Componentes, formularios, diseño adaptable, acceso por teclado y jerarquía visual.",
+          "practice": "Revisar el foco, los mensajes de error y la lectura en pantallas estrechas.",
+          "evidence": "Sitios comerciales y portafolio. La computación móvil también figura en el plan de estudios."
+        },
+        {
+          "name": "Backend, API e integración",
+          "description": "Construir servicios que aplican reglas y devuelven resultados previsibles.",
+          "foundations": "Contratos REST, validación, errores y responsabilidades entre módulos.",
+          "practice": "Especificar una operación y comprobar cómo reaccionan sus consumidores ante un rechazo.",
+          "evidence": "Servicios Java académicos e integración comercial con servicios de datos gestionados."
+        },
+        {
+          "name": "Automatización y procesamiento de información",
+          "description": "Convertir tareas repetitivas en rutinas con entradas y resultados verificables.",
+          "foundations": "Scripts, transformación de datos, clasificación y trazabilidad.",
+          "practice": "Separar la extracción del procesamiento y contrastar valores ausentes con ejemplos de referencia.",
+          "evidence": "Automatización documentada de hojas de cálculo y procesamiento de PDF referido en trabajos independientes."
+        }
+      ]
+    },
+    {
+      "title": "Ingeniería y arquitectura",
+      "intro": "La ingeniería conecta las necesidades con decisiones de estructura, integridad, acceso y validación de las entregas.",
+      "skills": [
+        {
+          "name": "Ingeniería de requisitos",
+          "description": "Traducir necesidades en comportamientos esperados que el equipo pueda comprobar.",
+          "foundations": "Alcance, modelado del dominio, excepciones y criterios de aceptación.",
+          "practice": "Identificar actores y vincular escenarios representativos con pruebas o demostraciones.",
+          "evidence": "Requisitos en proyectos comerciales y académicos."
+        },
+        {
+          "name": "Arquitectura y diseño de software",
+          "description": "Definir módulos y dependencias para facilitar cambios con responsabilidades claras.",
+          "foundations": "Capas, modularidad, patrones y registro de decisiones.",
+          "practice": "Comparar dos estructuras y documentar las restricciones que justifican la elección.",
+          "evidence": "Sistemas comerciales y académicos."
+        },
+        {
+          "name": "Modelado de datos e integridad",
+          "description": "Representar entidades y relaciones de forma que los datos conserven su significado.",
+          "foundations": "Claves, restricciones, índices, transacciones, concurrencia e idempotencia.",
+          "practice": "Comprobar qué ocurre al repetir una solicitud o modificar un registro de forma concurrente.",
+          "evidence": "Datos relacionales en aplicaciones comerciales y académicas."
+        },
+        {
+          "name": "Seguridad aplicada a sistemas",
+          "description": "Delimitar quién puede consultar información o ejecutar una operación.",
+          "foundations": "Autenticación, permisos por recurso, mínimo privilegio y privacidad.",
+          "practice": "Aplicar la regla en la capa responsable y comprobar los casos de acceso denegado.",
+          "evidence": "Controles de acceso concretos en sistemas comerciales y académicos."
+        },
+        {
+          "name": "Calidad, pruebas y entrega",
+          "description": "Derivar comprobaciones del comportamiento esperado y reproducir regresiones.",
+          "foundations": "Pruebas automatizadas, criterios de aceptación, control de versiones y entornos.",
+          "practice": "Aislar el fallo y registrar el entorno y el alcance de la verificación.",
+          "evidence": "Pruebas académicas y del portafolio. El despliegue institucional de Adogte está planificado."
+        }
+      ]
+    },
+    {
+      "title": "Fundamentos computacionales",
+      "intro": "La lógica, las matemáticas y los sistemas ayudan a explicar el comportamiento de los programas y a comparar posibles soluciones.",
+      "skills": [
+        {
+          "name": "Algoritmos, estructuras de datos y lógica",
+          "description": "Descomponer un problema en operaciones verificables y elegir su representación.",
+          "foundations": "Búsqueda, ordenación, complejidad, matemática discreta y lenguajes formales.",
+          "practice": "Comparar estructuras con casos límite y distintos tamaños de entrada.",
+          "evidence": "Ejercicios y experiencia docente declarada. Los lenguajes formales figuran en el plan de estudios."
+        },
+        {
+          "name": "Paradigmas y modelado computacional",
+          "description": "Agrupar comportamientos en abstracciones que se puedan explicar y modificar.",
+          "foundations": "Programación procedimental y orientada a objetos, encapsulación y responsabilidades.",
+          "practice": "Comparar ambos modelos al representar una misma tarea.",
+          "evidence": "Ejercicios de programación y sistemas académicos."
+        },
+        {
+          "name": "Sistemas, redes y concurrencia",
+          "description": "Razonar sobre los recursos de procesamiento, memoria y comunicación que comparten los programas.",
+          "foundations": "Sistemas operativos, hilos, redes y sistemas distribuidos.",
+          "practice": "Investigar si un fallo se origina en la ejecución, el estado compartido o la comunicación.",
+          "evidence": "Concurrencia en ejercicios académicos. IoT y gestión de redes son temas curriculares."
+        },
+        {
+          "name": "Razonamiento matemático e investigación",
+          "description": "Explicitar los supuestos e interpretar los resultados dentro de su contexto.",
+          "foundations": "Cálculo, matemática discreta, método científico y simulación.",
+          "practice": "Comparar escenarios con unidades, denominadores y criterios coherentes.",
+          "evidence": "Simulación académica. El vínculo con la estadística se infiere del plan de estudios."
+        }
+      ]
+    },
+    {
+      "title": "Inteligencia artificial e innovación",
+      "intro": "Utilizar la IA como apoyo a la ingeniería con contexto claro y revisión humana. Contrastar nuevas ideas con criterios explícitos.",
+      "skills": [
+        {
+          "name": "Desarrollo asistido por IA",
+          "description": "Usar asistentes para explorar alternativas, revisar código y preparar pruebas y documentación.",
+          "foundations": "Alcance, criterios de aceptación, contraste de fuentes y supervisión humana.",
+          "practice": "Revisar los cambios propuestos y reproducir el resultado frente a los requisitos.",
+          "evidence": "Uso declarado y flujo de trabajo documentado."
+        },
+        {
+          "name": "Experimentación e innovación",
+          "description": "Contrastar una hipótesis antes de consolidar una solución.",
+          "foundations": "Prototipado, creatividad, hipótesis de valor y viabilidad técnica.",
+          "practice": "Elegir un escenario acotado que permita distinguir entre alternativas.",
+          "evidence": "Documentación de planificación académica y comercial."
+        },
+        {
+          "name": "IA, datos y aplicaciones en la formación",
+          "description": "Formular problemas en términos de datos disponibles, método y criterio de evaluación.",
+          "foundations": "Inteligencia artificial, ciencia de datos y tecnologías inteligentes aplicadas a la salud.",
+          "practice": "Examinar la calidad de los datos y los límites del método propuesto.",
+          "evidence": "Temas curriculares. También hay análisis cuantitativo en trabajos académicos."
+        }
+      ]
+    },
+    {
+      "title": "Gestión y visión de negocio",
+      "intro": "Los procesos, las prioridades, los costes y los indicadores conectan el software con la operación de una organización.",
+      "skills": [
+        {
+          "name": "Visión de negocio y modelado de procesos",
+          "description": "Representar cómo participan las personas y los sistemas y dónde cambia la responsabilidad.",
+          "foundations": "BPMN, procesos actuales y propuestos, roles y excepciones.",
+          "practice": "Revisar los traspasos de trabajo con las partes interesadas y definir una mejora observable.",
+          "evidence": "Modelado académico documentado y atención a comercios declarada."
+        },
+        {
+          "name": "Gestión ágil y planificación de proyectos",
+          "description": "Organizar las entregas con objetivos, prioridades y criterios de finalización revisables.",
+          "foundations": "Alcance del MVP, flujo de trabajo, colaboración, estudios de Scrum y mejora continua.",
+          "practice": "Desglosar entregas, identificar dependencias y registrar bloqueos.",
+          "evidence": "Curso de Udemy completado. Adogte documenta Kanban y prácticas seleccionadas de XP."
+        },
+        {
+          "name": "Apoyo a la decisión y mejora operativa",
+          "description": "Comparar escenarios e indicadores para discutir capacidad, tiempo y prioridades.",
+          "foundations": "Simulación, optimización, indicadores y alineación de TI con el negocio.",
+          "practice": "Definir unidades y supuestos antes de evaluar alternativas.",
+          "evidence": "Simulación académica e indicadores de sistemas. La gobernanza también figura en el plan de estudios."
+        },
+        {
+          "name": "Fundamentos financieros y reglas monetarias",
+          "description": "Traducir conceptos financieros en requisitos precisos para sistemas de gestión.",
+          "foundations": "Presupuesto, intereses, descuentos, conversión monetaria y contabilidad.",
+          "practice": "Especificar entradas, unidades y cálculos de referencia para comprobar importes.",
+          "evidence": "60 horas de cursos del IFRS y un ejercicio independiente de contabilidad en Python."
+        }
+      ]
+    },
+    {
+      "title": "Competencias interpersonales",
+      "intro": "El trabajo técnico requiere explicar decisiones, escuchar y compartir el contexto que permite a otras personas contribuir.",
+      "skills": [
+        {
+          "name": "Liderazgo y colaboración",
+          "description": "Coordinar responsabilidades y aclarar cómo el equipo revisa y entrega su trabajo.",
+          "foundations": "Facilitación, retroalimentación, autonomía y expectativas compartidas.",
+          "practice": "Documentar prioridades y orientar a quienes se incorporan al equipo.",
+          "evidence": "Liderazgo declarado y organización documentada en Adogte."
+        },
+        {
+          "name": "Comunicación y didáctica",
+          "description": "Adaptar la explicación de un problema a los conocimientos de quien escucha.",
+          "foundations": "Comunicación oral, escrita y visual, documentación y escucha activa.",
+          "practice": "Desarrollar un ejemplo paso a paso y comprobar la comprensión.",
+          "evidence": "Tutorías académicas, clases particulares y soporte declarados."
+        },
+        {
+          "name": "Pensamiento crítico y resolución de problemas",
+          "description": "Investigar síntomas, contrastar hipótesis y explicar qué conclusiones admite la evidencia.",
+          "foundations": "Reproducción de fallos, pensamiento sistémico y aprendizaje continuo.",
+          "practice": "Registrar las condiciones de un fallo y contrastar posibles explicaciones.",
+          "evidence": "Soporte declarado y pruebas y simulaciones documentadas."
+        },
+        {
+          "name": "Atención, responsabilidad e inclusión",
+          "description": "Escuchar necesidades, acordar expectativas y comunicar límites de forma accesible.",
+          "foundations": "Atención al usuario, ética, accesibilidad, privacidad y contexto cultural.",
+          "practice": "Registrar los siguientes pasos y adaptar la comunicación al público.",
+          "evidence": "Prácticas profesionales declaradas. La lengua de signos brasileña y las humanidades son temas curriculares."
+        }
+      ]
+    }
+  ]
+}

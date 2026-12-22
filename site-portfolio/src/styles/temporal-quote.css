@@ -1,0 +1,72 @@
+.temporal-quote {
+  position: relative;
+  container-type: inline-size;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+}
+.temporal-quote canvas {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1080/440;
+  height: auto;
+  visibility: hidden;
+}
+@container (max-width:620px) {
+  .temporal-quote canvas {
+    aspect-ratio: 640/642;
+  }
+}
+
+.temporal-quote blockquote {
+  position: absolute;
+  left: 0;
+  right: 0;
+  margin: 0;
+  top: 40%;
+  transform: translateY(-50%);
+  font-size: clamp(17px, 4.25cqw, 47px);
+  font-weight: 700;
+  line-height: 1.18;
+  text-wrap: balance;
+  letter-spacing: -0.035em;
+}
+.temporal-quote figcaption {
+  margin: 0;
+  color: light-dark(#45566a, #a6b5c4);
+}
+/* Match the baseline and scale of the supplied credit on both artboards. */
+.temporal-quote figcaption svg {
+  position: absolute;
+  left: 50%;
+  top: calc(365 / 440 * 100%);
+  width: calc(167.05 * 1.08 / 1080 * 100%);
+  transform: translate(-50%, -80%);
+  overflow: visible;
+}
+@container (max-width:620px) {
+  .temporal-quote blockquote {
+    font-size: 6.2cqw;
+    top: 44%;
+  }
+  .temporal-quote figcaption svg {
+    top: calc(578 / 642 * 100%);
+    width: calc(167.05 * 1.42 / 640 * 100%);
+  }
+}
+.temporal-quote.tq-ready canvas {
+  visibility: visible;
+}
+.temporal-quote.tq-ready blockquote,
+.temporal-quote figcaption span {
+  position: absolute;
+  left: 0;
+  top: 0;
+  clip-path: inset(50%);
+  overflow: hidden;
+  width: 1px;
+  height: 1px;
+  white-space: nowrap;
+  transform: none;
+}

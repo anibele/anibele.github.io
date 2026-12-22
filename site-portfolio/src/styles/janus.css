@@ -1,0 +1,309 @@
+.janus {
+  text-align: center;
+  padding: clamp(32px, 4.7vw, 72px) 0 clamp(44px, 7vw, 92px);
+}
+.janus h1 {
+  font-size: clamp(25px, 3.1vw, 44px);
+  margin: 0 0 18px;
+  line-height: 1.13;
+  letter-spacing: -0.05em;
+}
+.janus h1 small {
+  font-size: 0.57em;
+  color: var(--muted);
+  font-weight: 500;
+  letter-spacing: -0.025em;
+}
+.janus-visual {
+  position: relative;
+  max-width: 1040px;
+  margin: auto;
+}
+.janus-stage {
+  position: relative;
+  isolation: isolate;
+  aspect-ratio: 3/2;
+  max-width: 744px;
+  margin: auto;
+  overflow: hidden;
+  mask-image: linear-gradient(to top, transparent, #000 19%);
+}
+.janus-stage img,
+.janus-stage svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.janus-stage .link,
+.janus-stage .node {
+  --q: clamp(0, (var(--janus-progress, 1) - var(--start)) / 0.42, 1);
+  opacity: calc(var(--a) * var(--q));
+}
+.janus-stage .link {
+  fill: none;
+  stroke: #efb477;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: calc((1 - var(--q)) * 1px);
+}
+.janus-stage .halo {
+  fill: #ffb45e;
+  filter: url(#glow);
+  opacity: 0.48;
+}
+.janus-stage .core {
+  fill: #ffe2aa;
+}
+:root:not([data-theme='dark']) .janus-stage .link {
+  stroke: #925a28;
+}
+.janus-visual figcaption {
+  max-width: 640px;
+  margin: auto;
+  font-size: 0.875rem;
+  line-height: 1.65;
+}
+.janus-visual figcaption strong {
+  color: var(--fg);
+}
+.janus-reflection {
+  color: var(--muted);
+  margin: auto;
+  max-width: 740px;
+  font-size: clamp(1rem, 1.55vw, 1.25rem);
+  line-height: 1.7;
+}
+.janus-actions {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  max-width: 640px;
+  margin: 32px auto 0;
+}
+.janus-actions a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 56px;
+  padding: 14px 20px;
+  border: 1px solid var(--accent);
+  border-radius: 5px;
+  font-weight: 650;
+  text-align: left;
+}
+.janus-actions a:hover {
+  box-shadow: 0 4px 12px var(--shadow);
+}
+
+@media (max-width: 650px) {
+  .janus h1 small {
+    display: block;
+    margin-top: 7px;
+  }
+  .janus-actions {
+    grid-template-columns: 1fr;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .janus h1,
+  .janus-stage {
+    animation: janus-enter 1s ease-out both;
+  }
+  .janus-stage[data-moving='true'] .halo {
+    animation: janus-shine 3s ease-in-out var(--phase) infinite alternate;
+  }
+  .janus-actions a {
+    transition:
+      transform 0.2s,
+      box-shadow 0.2s;
+  }
+  .janus-actions a:hover {
+    transform: translateY(-2px);
+  }
+  .janus-actions a:active {
+    transform: none;
+  }
+  @supports (animation-timeline: view()) {
+    .janus-visual figcaption,
+    .janus-reflection,
+    .janus-actions {
+      animation: janus-enter linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 95%;
+    }
+  }
+}
+@keyframes janus-enter {
+  from {
+    opacity: 0.72;
+    transform: translateY(7px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes janus-shine {
+  to {
+    opacity: 0.68;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .janus-stage {
+    --janus-progress: 1 !important;
+  }
+  .janus-stage #light {
+    opacity: 0;
+  }
+}
+
+@property --janus-progress {
+  syntax: '<number>';
+  inherits: true;
+  initial-value: 1;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .janus-stage .mesh {
+    animation: janus-cycle 12s ease-in-out infinite;
+    animation-play-state: paused;
+  }
+  .janus-stage[data-moving='true'] .mesh {
+    animation-play-state: running;
+  }
+  .janus-stage #light {
+    filter: opacity(var(--janus-progress));
+  }
+}
+@keyframes janus-cycle {
+  0%,
+  16.6667%,
+  100% {
+    --janus-progress: 0;
+  }
+  41.6667%,
+  75% {
+    --janus-progress: 1;
+  }
+}
+
+.janus-fragments {
+  display: none;
+}
+@media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
+  .janus-fragments {
+    display: block;
+    position: absolute;
+    inset: 0 0 auto;
+    width: 100%;
+    height: 496px;
+    pointer-events: none;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .janus-fragments path {
+    opacity: 0;
+    animation: janus-drift 14s linear infinite paused;
+    --travel: 258px;
+    --rise: -16px;
+    color: var(--muted);
+  }
+  .janus-fragments .future-fragment {
+    --travel: -250px;
+    --rise: 14px;
+    animation-duration: 17s;
+    color: light-dark(#806343, #d6af82);
+  }
+  .janus-stage[data-moving='true'] + .janus-fragments path {
+    animation-play-state: running;
+  }
+  .janus-fragments g:nth-child(even) path {
+    --rise: 22px;
+    --bend: -12px;
+  }
+  .janus-fragments g:nth-child(3n) path {
+    --rise: -30px;
+    --bend: 10px;
+    --scale: 1.07;
+  }
+  @keyframes janus-drift {
+    0% {
+      opacity: 0;
+      transform: translate(0, 0) scale(0.84);
+    }
+    8% {
+      opacity: 0.48;
+    }
+    18% {
+      opacity: 0.6;
+      transform: translate(calc(var(--travel) * 0.56), var(--bend, 4px)) scale(var(--scale, 1));
+    }
+    28% {
+      opacity: 0.45;
+    }
+    35%,
+    100% {
+      opacity: 0;
+      transform: translate(var(--travel), var(--rise)) scale(0.94);
+    }
+  }
+}
+
+.janus-salute {
+  margin: 1.1rem auto 0;
+  font-size: clamp(1rem, 1.55vw, 1.25rem);
+  font-weight: 550;
+  text-wrap: balance;
+}
+.janus-salute svg {
+  display: inline-block;
+  height: 1em;
+  width: 2.144em;
+  vertical-align: -0.15em;
+  color: #000;
+}
+[data-theme='dark'] .janus-salute svg {
+  color: #f5f4ec;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .janus-salute:not([data-visible]) :is(rect, .janus-smile) {
+    animation-play-state: paused;
+  }
+  .janus-salute rect {
+    transform-origin: 85px 24px;
+    animation: janus-wink 12s ease-in-out infinite;
+  }
+  .janus-smile {
+    animation: janus-smile 12s ease-in-out infinite;
+  }
+}
+@keyframes janus-wink {
+  0%,
+  9%,
+  12%,
+  100% {
+    transform: scaleY(1);
+  }
+  10%,
+  10.8% {
+    transform: scaleY(0.18);
+  }
+}
+@keyframes janus-smile {
+  0%,
+  6%,
+  17%,
+  100% {
+    d: path('M58 36Q64.5 36 71 36');
+  }
+  9%,
+  13% {
+    d: path('M57 32Q64.5 43 72 32');
+  }
+}

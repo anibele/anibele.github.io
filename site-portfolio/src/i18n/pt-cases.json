@@ -1,0 +1,72 @@
+{
+  "dg7": {
+    "context": "A DG7 Imóveis precisava apresentar imóveis ao público e organizar as informações que sustentam cada anúncio. O projeto reúne a jornada de busca do visitante e as rotinas internas de captação, cadastro e publicação.",
+    "solution": "A interface React consulta o Supabase por serviços TypeScript. Na vitrine, o visitante filtra ofertas e abre a ficha pelo código público. No sistema interno, o modelo relaciona pessoas, proprietários, mídias, negociações, propostas, contratos e documentos.",
+    "decisions": [
+      [
+        "Acesso por perfil",
+        "Políticas de linha no PostgreSQL e permissões de objetos delimitam os dados acessíveis. O catálogo lê projeções públicas; documentos privados têm acesso temporário por URL assinada."
+      ],
+      [
+        "Uma aprovação por imóvel",
+        "Um índice único parcial permite várias negociações abertas e garante apenas uma negociação ativa e aprovada por imóvel, inclusive com acessos concorrentes."
+      ],
+      [
+        "Fotos e documentos",
+        "Antes do envio, as fotos são redimensionadas, convertidas para WebP e recebem marca-d’água. Nos documentos, preparação e confirmação do upload permitem tratar envios interrompidos."
+      ]
+    ],
+    "quality": "Na coleta de 24/11/2026, tipagem e lint passaram. Foram inventariados 42 arquivos SQL de testes e um roteiro integrado, sem execução das suítes de banco. A vitrine foi observada no endereço publicado. A área interna foi examinada pelo código e pelo SQL. A revisão implantada e o uso operacional regular não foram confirmados.",
+    "images": [
+      "Página inicial com busca, categorias e imóveis em destaque.",
+      "Catálogo público com filtros laterais, fotos e preços.",
+      "Ficha de imóvel com galeria e condições de negócio.",
+      "Cartão de oferta e busca no catálogo mobile.",
+      "Filtros avançados abertos no celular.",
+      "Galeria e características do imóvel em uma coluna."
+    ],
+    "videos": [
+      "Rolagem do catálogo público, da busca aos cartões de oferta.",
+      "Abertura e fechamento dos filtros no celular e retorno aos imóveis."
+    ]
+  },
+  "pizzaria": {
+    "context": "Projeto acadêmico para uma pizzaria fictícia. Desenvolvi o sistema em torno de uma comanda compartilhada: a mesa escolhe os produtos, a cozinha prepara os itens, o caixa confirma o recebimento e a gerência acompanha o salão.",
+    "solution": "React e TypeScript coordenam a interface de cada perfil. Axios conecta o navegador à API REST em Java e Spring Boot. Serviços transacionais validam estado e estoque e persistem os pedidos com JPA e MySQL.",
+    "decisions": [
+      [
+        "Titularidade da mesa",
+        "A API identifica a mesa pelo vínculo persistido do usuário. A autorização é verificada de novo ao consultar ou alterar a comanda."
+      ],
+      [
+        "Estoque e concorrência",
+        "Transações e bloqueios em ordem estável coordenam atualizações de pedidos e produtos. A operação pode ser revertida quando uma condição de negócio falha."
+      ],
+      [
+        "Resposta perdida",
+        "Na adição de itens, o cliente preserva a intenção e a chave idempotente. O servidor associa conteúdo e resposta à operação para reconhecer uma repetição."
+      ],
+      [
+        "Receita por recebimento",
+        "O preparo precisa estar concluído para cobrar. A confirmação do caixa registra a data de pagamento usada nos indicadores financeiros."
+      ]
+    ],
+    "quality": "Na coleta de 24/11/2026, passaram 345/345 testes do frontend e 663/671 do backend. Foram oito falhas de asserção, zero erros e zero testes ignorados no backend. Seis casos de autorização esperavam HTTP 200 e receberam 409 no fechamento; dois casos de replay falharam antes de verificar a repetição. A relação com a exigência de itens prontos é plausível, mas a causa final permanece em aberto. Build, tipagem e lint passaram. Nos roteiros de navegador com fixtures, responsividade e rotas passaram; acessibilidade falhou na avaliação do DOM e o dashboard na asserção de data para Tóquio.",
+    "images": [
+      "Entrada do cardápio digital com as primeiras pizzas.",
+      "Visão geral da gerência com vendas, salão e produção.",
+      "Grade de produtos para manutenção do cardápio.",
+      "Ficha mobile de pizza com preço e ingredientes.",
+      "Uma pizza e uma bebida distribuídas entre duas filas de preparo.",
+      "Comanda no caixa aguardando confirmação de recebimento.",
+      "Comanda da mesa com itens enviados para preparo."
+    ],
+    "videos": [
+      "A ficha apresenta o produto antes de incluí-lo na seleção. A interface da mesa distingue a seleção local dos itens em preparo.",
+      "A ficha apresenta o produto antes de incluí-lo na seleção.",
+      "A cozinha acompanha os itens e atualiza seu estado nas filas.",
+      "O caixa consulta registros e valores de comandas. Os recebimentos são fictícios.",
+      "A gerência compara indicadores e a distribuição das vendas de teste. O painel reúne a situação das mesas e as opções de administração."
+    ]
+  }
+}
