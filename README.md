@@ -9,7 +9,7 @@
 
 Sou desenvolvedor full stack e, neste portfólio, apresento meus projetos, decisões de engenharia, repertório tecnológico e trajetória profissional. Os estudos de caso demonstram minha atuação no desenvolvimento de software e na construção de soluções para diferentes contextos.
 
-**Status** — versão preparada para avaliação local. A publicação no GitHub Pages está prevista para depois da aprovação.
+**Site oficial** — [anibele.github.io](https://anibele.github.io/)
 
 ## Projetos
 
