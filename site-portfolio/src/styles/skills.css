@@ -5,6 +5,7 @@
   --wheel-quiet-opacity: 0.88;
   --wheel-wall-neutral: #424c55;
   --wheel-shadow-rgb: 29 37 43;
+  overflow-wrap: anywhere;
 }
 .atlas :is(.wheel-piece, .atlas-highlight) {
   --pillar: var(--pillar-light);
@@ -405,6 +406,10 @@
   padding-top: 0.7rem;
 }
 @media (max-width: 480px) {
+  .competency-wheel {
+    overflow-clip-margin: 0;
+  }
+
   .atlas-dialog #atlas-dialog-title {
     min-height: 3lh;
   }
@@ -472,7 +477,10 @@
   }
   .atlas-highlight-cards,
   .atlas-reading dl {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .atlas-all {
+    max-width: 100%;
   }
   .wheel-core {
     gap: 0.12rem;

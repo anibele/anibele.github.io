@@ -22,15 +22,12 @@ for (const lang of languages)
       page.evaluate(() => [
         scrollX,
         scrollY,
-        ...[
-          '.competency-wheel',
-          '.atlas-highlights',
-          '#technology-ecosystem',
-          '#contact',
-        ].flatMap((selector) => {
-          const r = document.querySelector(selector)!.getBoundingClientRect();
-          return [r.x, r.y, r.width, r.height];
-        }),
+        ...['.competency-wheel', '.atlas-highlights', '#technology-ecosystem', '#contact'].flatMap(
+          (selector) => {
+            const r = document.querySelector(selector)!.getBoundingClientRect();
+            return [r.x, r.y, r.width, r.height];
+          },
+        ),
       ]);
     const stable = (before: number[], after: number[]) =>
       expect(Math.max(...before.map((n, i) => Math.abs(n - after[i])))).toBeLessThanOrEqual(0.5);
@@ -87,7 +84,17 @@ for (const lang of languages)
       ).toEqual([]);
       for (const width of [320, 360, 390, 414, 768, 1024, 1440, 1920]) {
         await page.setViewportSize({ width, height: 900 });
-        expect(await section.evaluate((el) => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
+        const { overflow, children } = await section.evaluate((el) => ({
+          overflow: el.scrollWidth - el.clientWidth,
+          children: Array.from(el.children, (item) => [
+            item.id || item.className,
+            item.scrollWidth - item.clientWidth,
+          ]),
+        }));
+        expect(
+          overflow,
+          lang + ' ' + theme + ' ' + width + ' ' + JSON.stringify(children),
+        ).toBeLessThanOrEqual(1);
         const boxes = () =>
           panel.locator('.atlas-highlight-cards button').evaluateAll((nodes) =>
             nodes.flatMap((node) => {
@@ -108,7 +115,7 @@ for (const lang of languages)
     await summary.click();
     await expect(summary).toHaveAccessibleName(t.ecosystem.collapse);
     await expect(repertoire.locator('li > span:last-child')).toHaveText(
-      technologyGroups.flatMap(group => group.items.map(item => item.name)),
+      technologyGroups.flatMap((group) => group.items.map((item) => item.name)),
     );
     await summary.press('Enter');
     await expect(summary).toHaveAccessibleName(t.ecosystem.expand);

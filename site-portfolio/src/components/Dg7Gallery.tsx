@@ -148,6 +148,8 @@ export function useFilmQueue(root: RefObject<HTMLElement | null>, enabled = true
       const link = e.target.closest<HTMLAnchorElement>('a.dg-open');
       if (!link || !dialog.showModal) return;
       e.preventDefault();
+      if (dialog.open) return;
+      if (expanded) close();
       const v = link.closest('figure')!.querySelector('video')!;
       expanded = v;
       large.poster = v.poster;
@@ -160,6 +162,8 @@ export function useFilmQueue(root: RefObject<HTMLElement | null>, enabled = true
       void large.play().catch(() => {});
     }
     function close() {
+      // A queued close event can arrive after another film has opened.
+      if (dialog.open) return;
       if (expanded && large.readyState >= 1) {
         if (large.paused || large.ended) stopped.add(expanded);
         if (expanded.readyState >= 1) expanded.currentTime = large.currentTime;

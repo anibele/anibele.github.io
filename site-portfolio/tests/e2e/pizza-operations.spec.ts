@@ -39,6 +39,17 @@ test('all films and independent covers load, keyboard enlargement restores focus
     expect(meta.slice(0, 2)).toEqual(meta.slice(4, 6));
     expect(Math.abs(meta[6] - meta[7])).toBeLessThan(0.15);
   }
+  const videoLinks = page.locator('.dg-open');
+  await videoLinks.first().evaluate((first) => {
+    const dialog = document.querySelector<HTMLDialogElement>('.dg-zoom')!;
+    (first as HTMLAnchorElement).click();
+    dialog.close();
+    document.querySelectorAll<HTMLAnchorElement>('.dg-open')[1].click();
+  });
+  const enlargedVideo = page.locator('dialog.dg-zoom[open] video');
+  const secondPath = (await videoLinks.nth(1).getAttribute('href'))!;
+  await expect(enlargedVideo).toHaveJSProperty('src', new URL(secondPath, page.url()).href);
+  await page.keyboard.press('Escape');
   for (const link of await page.locator('.dg-open, .ma-stills a').all()) {
     await link.focus();
     await page.keyboard.press('Enter');
