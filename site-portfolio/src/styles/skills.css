@@ -34,6 +34,8 @@
   width: min(100%, 704px);
   aspect-ratio: 900/780;
   margin: 0 auto;
+  overflow: clip;
+  overflow-clip-margin: 24px;
   --wheel-travel: clamp(12px, 3vw, 25px);
 }
 .wheel-piece {
@@ -308,6 +310,8 @@
   display: grid;
   gap: 0.6rem;
   align-content: start;
+  min-width: 0;
+  overflow-wrap: anywhere;
   text-align: start;
   border: var(--atlas-rule);
   border-top: 3px solid var(--pillar);

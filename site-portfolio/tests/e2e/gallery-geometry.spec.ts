@@ -12,7 +12,9 @@ for (const lang of languages)
       for (const route of ['', 'projetos/dg7-imoveis', 'projetos/pizzaria-maua']) {
         await page.goto('/' + lang + '/' + route);
         await page
-          .locator(route.endsWith('maua') ? '.dg-frame' : '.show-thumbs')
+          .locator(
+            route.endsWith('maua') ? '.dg-frame' : route ? '#features video' : '.show-thumbs',
+          )
           .first()
           .waitFor();
         for (const width of [320, 360, 390, 414, 441, 480, 768, 1024, 1440, 1920]) {
@@ -45,6 +47,19 @@ for (const lang of languages)
               });
               expect(delta, route + ' ' + width).toBeLessThanOrEqual(1);
               maximum = Math.max(delta, maximum);
+              continue;
+            }
+            if (route.endsWith('dg7-imoveis')) {
+              const panels = page.locator('#features .dg-grid figure');
+              await expect(panels).toHaveCount(2);
+              for (const panel of await panels.all()) {
+                await expect(panel.locator('video[controls]')).toBeVisible();
+                const overflow = await panel.evaluate(
+                  (item) => item.scrollWidth - item.clientWidth,
+                );
+                expect(overflow, route + ' ' + width).toBeLessThanOrEqual(1);
+                maximum = Math.max(overflow, maximum);
+              }
               continue;
             }
             const result = await page.locator('figure.show-media').evaluateAll(async (figures) => {

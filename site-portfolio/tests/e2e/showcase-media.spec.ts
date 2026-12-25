@@ -78,9 +78,10 @@ test('selection waits for the surface and uses the shared transition duration', 
   page,
 }) => {
   await page.emulateMedia({ reducedMotion: 'no-preference' });
-  await page.goto('/en/projetos/dg7-imoveis/');
-  const stage = page.locator('.show-stage');
-  const thumbs = page.locator('.product-hero .show-thumbs button');
+  await page.goto('/en/#work');
+  const showcase = page.locator('.show-dg7');
+  const stage = showcase.locator('.show-stage');
+  const thumbs = showcase.locator('.show-thumbs button');
   await stage.locator('button').focus();
   await page.waitForTimeout(2200);
   await expect(thumbs.first()).toHaveAttribute('aria-pressed', 'true');
@@ -94,7 +95,7 @@ test('selection waits for the surface and uses the shared transition duration', 
   });
   await thumbs.nth(1).click();
   await expect(stage.locator('.gallery-layer[data-visible=true] img').first()).toBeVisible();
-  const marker = page.locator('.product-hero .thumb-marker');
+  const marker = showcase.locator('.thumb-marker');
   expect(await marker.evaluate((el) => getComputedStyle(el).transitionDuration)).toBe('0.3s');
   release();
   await thumbs.nth(2).click();
@@ -110,8 +111,9 @@ test('enlarging the automatic preview hands off playback and permanently stops r
 }) => {
   await page.emulateMedia({ reducedMotion: 'no-preference' });
   await page.setViewportSize({ width: 390, height: 844 });
-  await page.goto('/es/projetos/dg7-imoveis/');
-  const stage = page.locator('.show-stage');
+  await page.goto('/es/#work');
+  const showcase = page.locator('.show-dg7');
+  const stage = showcase.locator('.show-stage');
   await stage.scrollIntoViewIfNeeded();
   const inline = stage.locator('video');
   await expect(inline).toBeVisible({ timeout: 14000 });
@@ -128,5 +130,8 @@ test('enlarging the automatic preview hands off playback and permanently stops r
   });
   await expect.poll(() => inline.evaluate((v) => v.currentTime < 2 && !v.paused)).toBe(true);
   await page.waitForTimeout(2200);
-  await expect(page.locator('.product-hero .show-thumbs button').last()).toHaveAttribute('aria-pressed', 'true');
+  await expect(showcase.locator('.show-thumbs button').last()).toHaveAttribute(
+    'aria-pressed',
+    'true',
+  );
 });

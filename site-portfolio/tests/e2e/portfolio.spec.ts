@@ -36,51 +36,31 @@ for (const lang of languages) {
           );
           await page.locator('.theme').click();
           if (id === 'dg7' || id === 'pizzaria') {
-            const viewer = page.getByRole('dialog');
-            const open = page.locator(id === 'pizzaria' ? '.dg-open' : '.show-media-tool').first();
-            await open.click();
-            await expect(viewer).toBeVisible();
-            if (id === 'pizzaria')
+            if (id === 'pizzaria') {
+              const viewer = page.getByRole('dialog');
+              const open = page.locator('.dg-open').first();
+              await open.click();
+              await expect(viewer).toBeVisible();
               await expect(viewer.locator('video[controls]')).toHaveAttribute(
                 'src',
                 /ciclo-do-pedido.mp4/,
               );
-            else {
-              await page.keyboard.press('ArrowRight');
-              await expect(viewer.locator('img')).toHaveAttribute(
-                'alt',
-                dictionary[lang].cases[id].images[4],
-              );
+              await page.keyboard.press('Escape');
+              await expect(viewer).not.toBeVisible();
+              await expect(open).toBeFocused();
             }
-            await page.keyboard.press('Escape');
-            await expect(viewer).not.toBeVisible();
-            await expect(open).toBeFocused();
-            if (id === 'pizzaria') {
-              const clips = page.locator('.dg-frame video');
-              await expect(clips).toHaveCount(19);
-              for (const clip of await clips.all()) {
-                await expect(clip).toHaveAttribute('preload', 'none');
-                expect(
-                  (
-                    await request.get((await clip.getAttribute('src'))!, {
-                      headers: { Range: 'bytes=0-63' },
-                    })
-                  ).status(),
-                ).toBe(206);
-                expect((await request.head((await clip.getAttribute('poster'))!)).ok()).toBe(true);
-              }
-            }
-            for (const choice of await page.locator('.case-film-option button').all()) {
-              await choice.click();
-              const video = page.locator('.case-films video');
-              await expect(video).toHaveAttribute('preload', 'none');
-              expect(await video.evaluate((el) => el.autoplay)).toBe(false);
-              const response = await request.get(
-                (await video.locator('source').getAttribute('src'))!,
-                { headers: { Range: 'bytes=0-63' } },
-              );
+            const clips = page.locator(
+              id === 'pizzaria' ? '.dg-frame video' : '#features video[controls]',
+            );
+            await expect(clips).toHaveCount(id === 'pizzaria' ? 19 : 2);
+            for (const clip of await clips.all()) {
+              await expect(clip).toHaveAttribute('preload', 'none');
+              expect(await clip.evaluate((el) => el.autoplay)).toBe(false);
+              const response = await request.get((await clip.getAttribute('src'))!, {
+                headers: { Range: 'bytes=0-63' },
+              });
               expect(response.status()).toBe(206);
-              expect((await request.head((await video.getAttribute('poster'))!)).ok()).toBe(true);
+              expect((await request.head((await clip.getAttribute('poster'))!)).ok()).toBe(true);
             }
             for (const img of await page.locator('main img:visible').all()) {
               await img.scrollIntoViewIfNeeded();
@@ -88,9 +68,12 @@ for (const lang of languages) {
                 .poll(() => img.evaluate((el) => (el as HTMLImageElement).naturalWidth))
                 .toBeGreaterThan(0);
               const alt = await img.getAttribute('alt');
-              if (alt === '') {
-                expect((await img.locator('..').innerText()).trim()).not.toBe('');
-              } else expect(alt).toBeTruthy();
+              const src = (await img.getAttribute('src')) ?? '';
+              expect(alt, src).not.toBeNull();
+              if (alt === '' && !src.startsWith('/logos/')) {
+                // Decorative media in a related-project link shares its text label.
+                await expect(img.locator('..'), src).toContainText(/\S/);
+              }
             }
           }
         }

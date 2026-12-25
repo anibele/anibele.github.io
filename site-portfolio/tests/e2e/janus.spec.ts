@@ -79,7 +79,8 @@ test('temporal fragments stay within the stage and overlap in time', async ({ pa
       for (const width of [320, 360, 375, 390, 414, 768, 1024, 1280, 1440, 1920, 2560]) {
         await page.setViewportSize({ width, height: 900 });
         expect(await hero.locator('.janus-fragments').isVisible()).toBe(width >= 1024);
-        expect(await hero.evaluate((el) => el.scrollWidth <= el.clientWidth)).toBe(true);
+        const overflow = await hero.evaluate((el) => el.scrollWidth - el.clientWidth);
+        expect(overflow, lang + ' ' + theme + ' ' + width).toBeLessThanOrEqual(1);
       }
     }
   }

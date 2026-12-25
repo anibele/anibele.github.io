@@ -84,7 +84,7 @@
 .dg-scene:after {
   content: '';
   position: absolute;
-  inset: -10% -4%;
+  inset: -10% 0;
   z-index: -1;
   background: radial-gradient(ellipse, #538cca55, transparent 70%);
 }

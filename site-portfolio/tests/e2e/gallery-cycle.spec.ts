@@ -6,9 +6,10 @@ for (const [slug, count] of [
   test('automatic gallery completes real recording · ' + slug, async ({ page }) => {
     await page.emulateMedia({ reducedMotion: 'no-preference' });
     await page.setViewportSize({ width: 390, height: 844 });
-    await page.goto('/pt/projetos/' + slug + '/');
-    const stage = page.locator('.show-stage'),
-      buttons = page.locator('.product-hero .show-thumbs button');
+    await page.goto(slug === 'dg7-imoveis' ? '/pt/#work' : '/pt/projetos/' + slug + '/');
+    const showcase = page.locator('.show-dg7');
+    const stage = showcase.locator('.show-stage'),
+      buttons = showcase.locator('.show-thumbs button');
     if (slug === 'pizzaria-maua') {
       const video = page.locator('#features video');
       await video.scrollIntoViewIfNeeded();
