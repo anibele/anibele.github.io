@@ -116,15 +116,7 @@ export function Showcase({ lang, t }: Props) {
       <Feature id="dg7" lang={lang} t={t} />
       <Feature id="pizzaria" lang={lang} t={t} />
       <article className="show-feature show-gabriel" aria-labelledby="work-gabriel">
-        {dg7Review ? (
-          <MediaPanel id="gabriel" t={t} />
-        ) : (
-          <div className="gabriel-wordmark" aria-hidden="true">
-            Gabriel
-            <br />
-            Conterato
-          </div>
-        )}
+        <MediaPanel id="gabriel" t={t} />
         <div className="show-copy">
           <div className="eyebrow">{t.commercial}</div>
           <h3 id="work-gabriel">{projects.gabriel.title}</h3>

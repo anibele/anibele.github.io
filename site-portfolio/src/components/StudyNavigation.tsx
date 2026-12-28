@@ -83,10 +83,6 @@ export function RelatedStudies({
           <a key={id} href={href(lang, id)}>
             {id === 'adogte' ? (
               <AdogteArt thumbnail />
-            ) : id === 'gabriel' && !dg7Review ? (
-              <div className="related-wordmark" aria-hidden="true">
-                Gabriel Conterato
-              </div>
             ) : (
               <img alt="" src={previews[id]} width="480" height="270" />
             )}

@@ -2,7 +2,7 @@ import { dictionary, type Copy } from '../i18n';
 
 function film(device: 'desktop' | 'mobile') {
   const id = device + '-preview';
-  const base = '/gabriel-review/' + id;
+  const base = '/media/gabriel/' + id;
   const mobile = device === 'mobile';
   return {
     id,

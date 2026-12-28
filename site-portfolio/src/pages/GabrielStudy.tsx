@@ -12,7 +12,8 @@ import { RelatedStudies } from '../components/StudyNavigation';
 import { Contact } from '../components/ProfileSections';
 import privateStyles from '../styles/gabriel.css?inline';
 
-const base = '/gabriel-review/v2/';
+const base = '/media/gabriel/';
+const reviewIcons = '/gabriel-review/v2/';
 const screens = [
   ['desktop', 1440, 900],
   ['tablet', 768, 1024],
@@ -21,10 +22,10 @@ const screens = [
 const tools = [
   ['React 19', '/logos/react.svg'],
   ['Vite', '/logos/vitejs.svg'],
-  ['Tailwind CSS', base + 'tailwind.svg'],
-  ['Motion', base + 'motion.svg'],
-  ['Lucide React', base + 'lucide.svg'],
-  ['Embla Carousel', base + 'embla.svg'],
+  ['Tailwind CSS', reviewIcons + 'tailwind.svg'],
+  ['Motion', reviewIcons + 'motion.svg'],
+  ['Lucide React', reviewIcons + 'lucide.svg'],
+  ['Embla Carousel', reviewIcons + 'embla.svg'],
 ];
 const colors = ['#071B1E', '#286957', '#B9F1D4', '#F5F8F5'];
 const duration = 26.56;
@@ -283,18 +284,10 @@ export function GabrielStudy({ t, lang }: { t: Copy; lang: Language }) {
               </a>
             </div>
           </div>
-          {dg7Review ? (
-            <div className="gc-art">
-              <img src={base + 'wide.webp'} width="1440" height="900" alt={c.alt[0]} />
-              <img src={base + 'phone.webp'} width="390" height="844" alt={c.alt[1]} />
-            </div>
-          ) : (
-            <div className="gabriel-wordmark" aria-hidden="true">
-              Gabriel
-              <br />
-              Conterato
-            </div>
-          )}
+          <div className="gc-art">
+            <img src={base + 'wide.webp'} width="1440" height="900" alt={c.alt[0]} />
+            <img src={base + 'phone.webp'} width="390" height="844" alt={c.alt[1]} />
+          </div>
         </section>
         <section id="overview" className="gc-two">
           {c.context.map(([title, body]) => (
@@ -306,7 +299,7 @@ export function GabrielStudy({ t, lang }: { t: Copy; lang: Language }) {
         </section>
         <section id="telas">
           {heading(0)}
-          {dg7Review ? <Journey lang={lang} /> : <p role="note">{publicMediaNote[lang]}</p>}
+          <Journey lang={lang} />
           <Columns items={c.screens} />
         </section>
         <section>
@@ -326,29 +319,28 @@ export function GabrielStudy({ t, lang }: { t: Copy; lang: Language }) {
           <div className="gc-gallery">
             {c.gallery.map(([title, body], i) => (
               <figure key={title}>
-                {dg7Review &&
-                  (i === 3 ? (
-                    <img
-                      loading="lazy"
-                      src={base + 'map.webp'}
-                      alt={c.alt[2]}
-                      width="1440"
-                      height="944"
-                    />
-                  ) : (
-                    <video
-                      controls
-                      muted
-                      playsInline
-                      preload="none"
-                      width="1440"
-                      height="900"
-                      aria-label={title}
-                      aria-describedby={'gc-' + i}
-                      src={base + (i + 2) + '.mp4'}
-                      poster={base + (i + 2) + '.webp'}
-                    />
-                  ))}
+                {i === 3 ? (
+                  <img
+                    loading="lazy"
+                    src={base + 'map.webp'}
+                    alt={c.alt[2]}
+                    width="1440"
+                    height="944"
+                  />
+                ) : (
+                  <video
+                    controls
+                    muted
+                    playsInline
+                    preload="none"
+                    width="1440"
+                    height="900"
+                    aria-label={title}
+                    aria-describedby={'gc-' + i}
+                    src={base + (i + 2) + '.mp4'}
+                    poster={base + (i + 2) + '.webp'}
+                  />
+                )}
                 <figcaption>
                   <h3>{title}</h3>
                   <p id={'gc-' + i}>{body}</p>
@@ -356,19 +348,17 @@ export function GabrielStudy({ t, lang }: { t: Copy; lang: Language }) {
               </figure>
             ))}
           </div>
-          {dg7Review && (
-            <p className="gc-note">
-              {c.credit[0]} <a href="https://www.geonames.org/">GeoNames ↗</a> (
-              <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), {c.credit[1]}
-            </p>
-          )}
+          <p className="gc-note">
+            {c.credit[0]} <a href="https://www.geonames.org/">GeoNames ↗</a> (
+            <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), {c.credit[1]}
+          </p>
         </section>
         <section id="engineering">
           {heading(3)}
           <ul className="gc-tech">
             {tools.map(([label, url]) => (
               <li key={label}>
-                {(dg7Review || !url.startsWith(base)) && (
+                {(dg7Review || !url.startsWith(reviewIcons)) && (
                   <img width="27" height="27" src={url} alt="" />
                 )}
                 {label}
