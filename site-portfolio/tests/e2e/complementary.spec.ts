@@ -16,8 +16,15 @@ for (const lang of languages) {
     await expect(page.locator('h1')).toHaveText('Gabriel Conterato');
     await expect(page.locator('.gc-actions a').first()).toHaveAttribute('href', links.gabriel);
     await expect(page.locator('.gc-study > .quiet')).toHaveAttribute('href', href(lang) + '#work');
-    await expect(page.locator('#telas [role="note"]')).toBeVisible();
-    await expect(page.locator('.gc-stage video')).toHaveCount(0);
+    await expect(page.locator('#telas [role="note"]')).toHaveCount(0);
+    await expect(page.locator('.gc-art img')).toHaveCount(2);
+    await expect(page.locator('.gc-stage video')).toHaveCount(3);
+    await expect(page.locator('.gc-gallery video')).toHaveCount(3);
+    await expect(page.locator('.gc-gallery img')).toHaveAttribute('src', '/media/gabriel/map.webp');
+    for (const video of await page.locator('.gc-stage video, .gc-gallery video').all()) {
+      await expect(video).toHaveAttribute('src', /^\/media\/gabriel\/.+\.mp4$/);
+      await expect(video).toHaveAttribute('poster', /^\/media\/gabriel\/.+\.webp$/);
+    }
     await page.locator('.dg-related a[href="' + href(lang, 'adogte') + '"]').click();
     await expect(page.locator('.ado-hero')).toContainText(t.socialBody);
     await expect(page.locator('.ado-line li')).toHaveCount(3);

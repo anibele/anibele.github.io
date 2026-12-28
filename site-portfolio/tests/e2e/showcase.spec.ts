@@ -35,7 +35,7 @@ for (const lang of languages) {
     for (const width of [320, 360, 390, 414, 441, 480, 768, 1024, 1440, 1920]) {
       await page.setViewportSize({ width, height: 900 });
       for (const [index, article] of (await work.locator('.show-feature').all()).entries()) {
-        const image = (await article.locator(index === 2 ? '.gabriel-wordmark' : 'figure').boundingBox())!;
+        const image = (await article.locator('figure').boundingBox())!;
         const copy = (await article.locator('.show-copy').boundingBox())!;
         expect(Math.min(image.x, copy.x)).toBeGreaterThanOrEqual(0);
         expect(Math.max(image.x + image.width, copy.x + copy.width)).toBeLessThanOrEqual(width);

@@ -15,6 +15,13 @@ for (const lang of languages)
         const next = panel.getByRole('button', { name: labels.scrollForward }),
           back = panel.getByRole('button', { name: labels.scrollBack });
         await expect(row).toHaveCSS('scrollbar-width', 'none');
+        if (await panel.evaluate((el) => !!el.closest('.show-gabriel'))) {
+          await expect(row.locator('[aria-pressed]')).toHaveCount(2);
+          if (await row.evaluate((el) => el.scrollWidth <= el.clientWidth + 1)) {
+            await expect(panel.locator('.thumb-controls')).toHaveCount(0);
+            continue;
+          }
+        }
         await expect(back).toBeDisabled();
         await expect(next).toBeEnabled();
         const before = (await panel.boundingBox())!.height;
