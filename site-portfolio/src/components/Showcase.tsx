@@ -1,7 +1,6 @@
 import '../styles/complementary.css';
 import { adogteStudy } from '../content/adogteStudy';
 import { AdogteArt } from './AdogteArt';
-import { dg7Review } from '../content/dg7Review';
 import { useState } from 'react';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import { href } from '../app/routes';

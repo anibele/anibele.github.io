@@ -6,7 +6,6 @@ import { href } from '../app/routes';
 import { study } from '../content/dg7Study';
 import { projects } from '../content/projects';
 import { media } from '../content/media';
-import { dg7Review } from '../content/dg7Review';
 import { gabrielPreviews } from '../content/gabrielReview';
 export function ReturnLink({ t }: { t: Copy }) {
   return (

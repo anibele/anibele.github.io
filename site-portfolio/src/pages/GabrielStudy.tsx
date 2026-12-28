@@ -5,7 +5,6 @@ import type { Copy, Language } from '../i18n';
 import { links } from '../content/projects';
 import { study } from '../content/dg7Study';
 import { dg7Review } from '../content/dg7Review';
-import { publicMediaNote } from '../content/publicMediaNote';
 import { gabrielStudy } from '../content/gabrielStudy';
 import { ProjectReflection } from '../components/ProjectReflection';
 import { RelatedStudies } from '../components/StudyNavigation';
